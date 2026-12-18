@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Resourcefulness | Dashboard preview</title>
+<style>
+  :root{--ink:#142c3e;--muted:#60717c;--teal:#087a73;--teal-soft:#e5f2ee;--orange:#b76329;--orange-soft:#fcf0e5;--paper:#f7f6f1;--white:#fff;--line:#e0e6e4;--navy-soft:#eaf0f5;--radius:18px;--shadow:0 9px 32px rgba(20,44,62,.045)}
+  *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}button,input,textarea{font:inherit}button,a,input,textarea{touch-action:manipulation}button,a{-webkit-tap-highlight-color:transparent}a{color:var(--teal);text-underline-offset:3px}button{cursor:pointer}button:disabled{cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #e29b4b;outline-offset:4px}h1,h2,h3,h4,p{margin-top:0}h1,h2,h3{line-height:1.18;letter-spacing:-.035em}h1{font-size:clamp(30px,3.5vw,46px);margin-bottom:18px}h2{font-size:28px;margin-bottom:12px}h3{font-size:19px;margin-bottom:10px}p{margin-bottom:15px}small,.small{font-size:12px}strong{font-weight:650}[hidden]{display:none!important}.skip-link{position:absolute;left:16px;top:-70px;background:var(--ink);color:#fff;padding:12px 18px;z-index:100}.skip-link:focus{top:12px}.app-shell{display:grid;grid-template-columns:236px minmax(0,1fr);min-height:100vh}.sidebar{background:#fff;border-right:1px solid var(--line);padding:34px 22px 24px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:28px}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}.brand-mark{width:38px;height:38px;background:var(--ink);border-radius:12px;color:#fff;font-weight:750;font-size:27px;display:grid;place-items:center;line-height:1}.brand-name{font-size:17px;letter-spacing:-.04em;font-weight:720}.brand-sub{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-top:3px}.navigation{display:flex;flex-direction:column;gap:7px}.nav-button{display:flex;align-items:center;gap:12px;border:0;background:transparent;color:var(--muted);padding:12px 13px;text-align:left;border-radius:11px;font-size:14px;font-weight:550;white-space:nowrap}.nav-button:hover{background:var(--paper);color:var(--ink)}.nav-button[aria-selected="true"]{background:var(--teal-soft);color:#07665f}.nav-index{font-size:10px;letter-spacing:.08em;min-width:18px;opacity:.8}.sidebar-note{padding:17px 13px;border:1px solid var(--line);border-radius:13px;margin-top:auto;font-size:12px;color:var(--muted)}.sidebar-note strong{display:block;color:var(--ink);margin-bottom:6px}.sidebar-links{font-size:12px;display:grid;gap:10px;padding:0 10px}.sidebar-foot{font-size:11px;color:var(--muted);padding:0 10px}.main{padding:0 42px 32px;min-width:0}.preview-banner{display:flex;align-items:center;gap:10px;background:var(--orange-soft);border:1px solid #edd4bc;color:#7f4521;padding:11px 16px;border-radius:0 0 12px 12px;font-size:12px}.preview-banner svg{flex:0 0 auto}.preview-banner strong{font-weight:700}.topbar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:28px 0 24px}.eyebrow{text-transform:uppercase;letter-spacing:.15em;color:var(--teal);font-size:10px;font-weight:750;margin:0 0 9px}.topbar-title{font-size:14px;font-weight:650}.date{font-size:12px;color:var(--muted)}.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy-soft);font-size:11px;font-weight:700}.topbar-right{display:flex;align-items:center;gap:13px}.panel{max-width:1160px;margin:0 auto;animation:appear .2s ease-out}@keyframes appear{from{opacity:.5;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.hero{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(245px,1fr);gap:25px;align-items:start;margin:15px 0 26px}.hero-copy{max-width:640px}.hero-copy p{color:var(--muted);font-size:16px;max-width:570px}.hero-meta{padding-top:8px}.hero-meta .card{background:var(--ink);color:#fff;border:0}.hero-meta p{color:#ccdae1;font-size:13px}.hero-meta h3{font-size:21px}.hero-meta a{color:#92d7c6}.status-dot{width:7px;height:7px;border-radius:50%;background:currentColor;display:inline-block;margin-right:5px}.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:23px;box-shadow:var(--shadow);min-width:0}.card.slim{padding:18px 21px}.card p:last-child{margin-bottom:0}.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:13px}.badge{display:inline-flex;align-items:center;gap:5px;border-radius:6px;padding:4px 8px;font-size:10px;font-weight:700;letter-spacing:.025em;line-height:1.45;background:var(--navy-soft);color:#3a5264;white-space:normal}.badge.teal{background:var(--teal-soft);color:#056b61}.badge.orange{background:var(--orange-soft);color:#93511d}.badge.outline{background:#fff;border:1px solid var(--line);color:var(--muted)}.badge.on-dark{background:#29485a;color:#c6e8df}.section-title{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:27px 0 14px}.section-title h2{font-size:20px;margin:0}.section-title .small{color:var(--muted)}.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card-number{font-size:11px;font-weight:750;color:var(--teal);letter-spacing:.09em}.action-card{display:flex;flex-direction:column;min-height:260px}.action-card p{font-size:13px;color:var(--muted)}.card-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:17px;align-items:center}.action-card .card-actions{margin-top:auto;padding-top:10px}.button{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);padding:9px 13px;font-size:12px;font-weight:650;text-decoration:none;line-height:1.35;min-height:38px}.button:hover{background:#f2f5f4;border-color:#becfc9}.button.primary{background:var(--teal);border-color:var(--teal);color:#fff}.button.primary:hover{background:#06685f}.button.ghost{border:0;padding-left:0;background:transparent;color:var(--teal)}.button.on-dark{border-color:#56717e;color:#fff;background:transparent}.button.small-button{padding:7px 10px;font-size:11px;min-height:32px}.muted{color:var(--muted)}.metric-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0}.metric{background:#eef1ed;border-radius:12px;padding:16px 18px}.metric strong{display:block;font-size:25px;line-height:1.2;letter-spacing:-.04em}.metric span{display:block;font-size:11px;color:var(--muted);margin-top:5px}.muted-note{font-size:12px;color:var(--muted);padding:12px 0}.status-list{display:grid;gap:0}.status-row{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid var(--line);font-size:13px}.status-row:last-child{border-bottom:0}.status-row span:last-child{text-align:right;font-size:12px;max-width:60%;color:var(--muted)}.callout{background:var(--teal-soft);border-left:3px solid var(--teal);padding:16px 19px;border-radius:0 10px 10px 0;font-size:13px}.callout.orange{background:var(--orange-soft);border-color:#c88441}.callout strong{display:block;margin-bottom:4px}.view-heading{max-width:750px;margin:12px 0 24px}.view-heading h1{font-size:36px;margin-bottom:11px}.view-heading p{color:var(--muted);font-size:14px}.content-layout{display:grid;grid-template-columns:minmax(300px,.95fr) minmax(340px,1.15fr);gap:21px;align-items:start}.chart-container{width:100%;border-radius:12px;overflow:hidden;background:#f6f4ee;border:1px solid #e1e4dc}.chart-container svg{display:block;width:100%;height:auto}.asset-description{font-size:12px;color:var(--muted);margin-top:13px}.asset-meta{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:13px}.platform-tabs{display:flex;gap:5px;padding:4px;background:var(--paper);border:1px solid var(--line);border-radius:10px;margin:0 0 18px}.platform-tab{flex:1;border:0;background:transparent;padding:9px 11px;border-radius:7px;color:var(--muted);font-weight:650;font-size:13px}.platform-tab[aria-selected="true"]{background:#fff;color:var(--ink);box-shadow:0 2px 6px #142c3e0b}.draft-text{width:100%;resize:vertical;min-height:430px;max-height:700px;line-height:1.68;border:1px solid var(--line);border-radius:10px;background:#fcfcf9;padding:18px;color:var(--ink);font-size:13px}.draft-caption{font-size:12px;color:var(--muted);margin-bottom:13px}.review-footer{border-top:1px solid var(--line);margin-top:18px;padding-top:17px}.review-note{font-size:11px;color:var(--muted);margin:9px 0 0}.details-box{border:1px solid var(--line);border-radius:11px;padding:13px 15px;margin-top:13px;font-size:12px}.details-box summary{cursor:pointer;font-weight:650;color:var(--ink)}.details-box p{color:var(--muted);margin-top:11px}.details-box ul{padding-left:18px;color:var(--muted)}.toolbar{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;align-items:center;margin:22px 0 18px}.filter-group{display:flex;gap:7px;flex-wrap:wrap}.filter-button{border:1px solid var(--line);background:#fff;border-radius:30px;color:var(--muted);font-size:12px;padding:7px 12px}.filter-button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}.search-input{border:1px solid var(--line);border-radius:9px;padding:9px 12px;min-width:230px;max-width:100%;background:#fff;font-size:12px}.example-card{display:flex;flex-direction:column;gap:3px}.example-card h3{margin-bottom:6px}.example-card .location{font-size:12px;color:var(--muted);margin-bottom:17px}.example-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:13px 0 17px}.field-label{font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}.field-value{font-size:12px}.draft-mini{font-size:12px;background:var(--paper);border-left:3px solid #b7cbc4;padding:13px 14px;border-radius:0 8px 8px 0;white-space:pre-line;line-height:1.65;margin:0}.example-card .draft-mini{margin-top:6px}.example-card .card-actions{margin-top:auto;padding-top:17px}.inline-warning{font-size:11px;color:#8b5424;background:var(--orange-soft);padding:9px 11px;border-radius:8px;margin-bottom:12px}.empty-result{padding:35px;text-align:center;border:1px dashed #bccbc5;border-radius:12px;color:var(--muted)}.strategy-banner{background:var(--ink);color:#fff;border-radius:var(--radius);padding:29px;margin-bottom:21px}.strategy-banner h2{max-width:780px;font-size:28px}.strategy-banner p{max-width:800px;color:#c6d5dc;font-size:14px;margin-bottom:0}.strategy-lists{padding-left:18px;font-size:13px;color:var(--muted);margin-bottom:0}.strategy-lists li{margin:9px 0}.experiment{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.experiment div{padding:17px 14px;border-radius:11px;background:var(--paper);border:1px solid var(--line)}.experiment strong{display:block;font-size:25px;color:var(--teal);line-height:1.1}.experiment span{font-size:11px;color:var(--muted);display:block;margin-top:7px}.contribution{display:grid;grid-template-columns:45px minmax(0,1fr);gap:16px}.assistant-mark{width:42px;height:42px;border-radius:12px;background:var(--navy-soft);display:grid;place-items:center;font-size:14px;font-weight:750}.assistant-mark.teal{background:var(--teal-soft);color:var(--teal)}.contribution h3{font-size:17px;margin:0 0 4px}.contribution p{font-size:12px;color:var(--muted);margin-bottom:10px}.contribution .card-actions{margin-top:11px}.source-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:13px;background:white}.source-table{width:100%;border-collapse:collapse;font-size:12px;min-width:560px}.source-table th{text-align:left;background:#f0f2ed;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.07em;padding:13px 17px}.source-table td{padding:16px 17px;border-top:1px solid var(--line);vertical-align:top}.source-table th:first-child{width:25%}.source-table td:last-child{color:var(--muted)}.footer{max-width:1160px;margin:34px auto 0;padding-top:17px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:11px;color:var(--muted)}.footer p{margin:0}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:white;border-radius:12px;padding:13px 20px;font-size:12px;max-width:calc(100vw - 28px);box-shadow:0 8px 30px #10233033;z-index:99;opacity:0;pointer-events:none;transition:opacity .15s,transform .15s}.toast.show{opacity:1;transform:translate(-50%,0)}.screen-reader-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.rule-list{display:grid;gap:12px;font-size:13px}.rule-item{display:flex;gap:11px;color:var(--muted)}.rule-item span:first-child{color:var(--teal);font-weight:700;min-width:20px}.rule-item strong{color:var(--ink)}
+  @media(min-width:1600px){.main{padding-left:65px;padding-right:65px}}
+  @media(max-width:1190px){.app-shell{grid-template-columns:205px minmax(0,1fr)}.sidebar{padding:28px 15px 22px}.main{padding:0 27px 28px}.hero{grid-template-columns:1.4fr 1fr;gap:18px}.grid-3{gap:12px}.card{padding:20px}.content-layout{grid-template-columns:1fr 1.12fr;gap:16px}.draft-text{min-height:430px}}
+  @media(max-width:960px){.app-shell{display:block}.sidebar{height:auto;position:relative;padding:19px 24px 13px;gap:18px;border-right:0;border-bottom:1px solid var(--line)}.brand{align-self:flex-start}.brand-mark{width:34px;height:34px;font-size:24px}.navigation{flex-direction:row;overflow-x:auto;gap:5px;padding-bottom:2px}.nav-button{padding:10px 13px;flex:0 0 auto}.nav-index{display:none}.sidebar-note,.sidebar-links,.sidebar-foot{display:none}.main{padding:0 24px 25px}.preview-banner{font-size:11px;border-radius:0 0 10px 10px}.topbar{padding-top:22px}.hero{margin-top:7px;grid-template-columns:1.4fr 1fr}.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.action-card{min-height:290px}.content-layout{grid-template-columns:minmax(265px,.9fr) minmax(310px,1.1fr)}.view-heading h1{font-size:32px}}
+  @media(max-width:700px){.sidebar{padding:16px 16px 9px;gap:15px}.main{padding:0 16px 22px}.brand-name{font-size:17px}.preview-banner{padding:10px 12px;align-items:flex-start}.topbar{padding:20px 0 15px}.topbar-title{font-size:12px}.date{font-size:11px}.avatar{display:none}.hero{display:block;margin:10px 0 22px}.hero-copy h1{font-size:36px;max-width:410px}.hero-copy p{font-size:14px}.hero-meta{padding-top:10px}.hero-meta .card{padding:20px}.hero-meta .card h3{font-size:19px}.grid-3,.grid-2{grid-template-columns:1fr;gap:13px}.action-card{min-height:0}.action-card .card-actions{margin-top:7px}.metric-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:22px 0}.metric{padding:14px 16px}.metric strong{font-size:23px}.section-title{align-items:flex-start;margin-top:24px}.section-title h2{font-size:19px}.section-title .small{font-size:10px;text-align:right}.card{padding:20px}.content-layout{display:flex;flex-direction:column}.content-layout>.card{width:100%}.draft-text{min-height:430px}.view-heading h1{font-size:32px}.view-heading{margin-top:11px}.experiment{grid-template-columns:repeat(2,1fr)}.strategy-banner{padding:23px}.strategy-banner h2{font-size:24px}.toolbar{align-items:stretch;gap:12px}.search-input{width:100%;min-width:0}.filter-group{gap:6px}.filter-button{font-size:11px;padding:7px 11px}.footer{flex-direction:column;gap:7px;margin-top:28px}.status-row{gap:12px}.status-row span:last-child{max-width:55%}.example-grid{gap:11px}.content-layout .asset-card{order:2}.content-layout .draft-card{order:1}.draft-text{font-size:13px}.contribution{grid-template-columns:37px minmax(0,1fr);gap:13px}.assistant-mark{width:36px;height:36px}.nav-button{font-size:12px}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+  @media print{.sidebar,.preview-banner,.topbar,.toolbar,.button,.platform-tabs,.toast,.footer{display:none!important}.main{padding:0}.app-shell{display:block}.panel[hidden]{display:none!important}.card{break-inside:avoid;box-shadow:none}.draft-text{height:540px;border:0;resize:none}.hero{display:block}.grid-3{grid-template-columns:1fr}.content-layout{display:block}.content-layout>.card{margin-bottom:15px}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to briefing</a>
+<div class="app-shell">
+  <aside class="sidebar" aria-label="Resourcefulness navigation">
+    <a href="#today" class="brand" data-view-link="today"><span class="brand-mark" aria-hidden="true">r.</span><span><span class="brand-name">Resourcefulness</span><span class="brand-sub" style="display:block">Daily work briefing</span></span></a>
+    <nav class="navigation" role="tablist" aria-label="Dashboard sections" aria-orientation="vertical">
+      <button type="button" class="nav-button" role="tab" id="tab-today" aria-controls="panel-today" aria-selected="true" data-view="today"><span class="nav-index">01</span>Today</button>
+      <button type="button" class="nav-button" role="tab" id="tab-content" aria-controls="panel-content" aria-selected="false" tabindex="-1" data-view="content"><span class="nav-index">02</span>Ready to review</button>
+      <button type="button" class="nav-button" role="tab" id="tab-prospects" aria-controls="panel-prospects" aria-selected="false" tabindex="-1" data-view="prospects"><span class="nav-index">03</span>Companies</button>
+      <button type="button" class="nav-button" role="tab" id="tab-work" aria-controls="panel-work" aria-selected="false" tabindex="-1" data-view="work"><span class="nav-index">04</span>Paid work</button>
+      <button type="button" class="nav-button" role="tab" id="tab-direction" aria-controls="panel-direction" aria-selected="false" tabindex="-1" data-view="direction"><span class="nav-index">05</span>Direction</button>
+      <button type="button" class="nav-button" role="tab" id="tab-sources" aria-controls="panel-sources" aria-selected="false" tabindex="-1" data-view="sources"><span class="nav-index">06</span>Contributions &amp; sources</button>
+    </nav>
+    <div class="sidebar-note"><strong>The right resources.<br>Used better.</strong>A few useful decisions, supported by evidence and ready for your review.</div>
+    <div class="sidebar-links"><a href="#content" data-view-link="content">Explore the content example →</a><a href="#sources" data-view-link="sources">About contributions and sources →</a></div><div class="sidebar-foot">Public dashboard preview · v1<br>Last updated 18 December 2026</div></aside>
+
+  <main class="main" id="main-content">
+    <div class="preview-banner" role="note"><svg width="15" height="17" viewbox="0 0 15 17" fill="none" aria-hidden="true"><rect x="2.5" y="7" width="10" height="8" rx="2" stroke="currentColor" stroke-width="1.5"></rect><path d="M4.5 7V5a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.5"></path></svg><span><strong>Dashboard preview. Example data. No live feeds connected.</strong> Copy drafts and download assets. Review controls change this preview only.</span></div>
+    <header class="topbar"><div class="topbar-title">Your business, in focus.</div><div class="topbar-right"><time class="date" datetime="2026-12-18">Last updated 18 December 2026 · Example data</time><span class="avatar" aria-label="Resourcefulness">R</span></div></header>
+
+    <section class="panel" id="panel-today" role="tabpanel" aria-labelledby="tab-today" tabindex="0">
+      <div class="hero">
+        <div class="hero-copy"><p class="eyebrow">A clear next step</p><h1>Less to sift through.<br>More to act on.</h1><p>Your research, content and commercial opportunities in one place. This preview shows the proposed daily workflow, using one illustrative content pack and clearly labelled layout examples.</p><div class="card-actions"><button class="button primary" data-go="content">Review the content pack <span aria-hidden="true">→</span></button><button class="button ghost" data-go="sources">See the proposed workflow →</button></div></div>
+        <div class="hero-meta"><div class="card"><div class="card-top"><span class="badge on-dark"><span class="status-dot"></span>Proposed workflow</span></div><h3>Research that leads to action.</h3><p>This public preview demonstrates the layout, draft formats and original image assets. It is not a current lead list, contract feed or daily news service.</p><button class="button on-dark small-button" data-go="sources">See the planned roles →</button></div></div></div>
+      <div class="metric-row" aria-label="Prototype contents"><div class="metric"><strong>1</strong><span>Illustrative content pack</span></div><div class="metric"><strong>2</strong><span>Fictional prospect examples</span></div><div class="metric"><strong>1</strong><span>Fictional contract example</span></div><div class="metric"><strong>0</strong><span>Live feeds in this preview</span></div></div>
+      <div class="section-title"><h2>Your next decisions</h2><span class="small">Proposed daily format</span></div>
+      <div class="grid-3">
+        <article class="card action-card"><div class="card-top"><span class="card-number">01 · CONTENT</span><span class="badge teal">Draft to review</span></div><h3>What happens after the enquiry?</h3><p>A complete LinkedIn and Facebook content example, with an original comparison graphic. All campaign figures are illustrative.</p><div class="card-actions"><button class="button" data-go="content">Read drafts &amp; download image →</button></div></article>
+        <article class="card action-card"><div class="card-top"><span class="card-number">02 · CONVERSATIONS</span><span class="badge orange">Layout examples</span></div><h3>A reason to approach someone.</h3><p>See how a verified local signal, a suitable buyer and a useful opening message would fit together. No live prospects are supplied here.</p><div class="card-actions"><button class="button" data-go="prospects">Explore prospect cards →</button></div></article>
+        <article class="card action-card"><div class="card-top"><span class="card-number">03 · DIRECTION</span><span class="badge outline">Demand unproven</span></div><h3>Test a problem before an offer.</h3><p>Explore an illustrative research theme. Look for buyer evidence and keep a clear reason to stop before treating an idea as an offer.</p><div class="card-actions"><button class="button" data-go="direction">Review the hypothesis →</button></div></article>
+      </div>
+      <div class="section-title"><h2>What this should help you do</h2></div>
+      <div class="grid-2"><div class="card"><h3>Start useful conversations.</h3><p class="muted small">Local companies and paid assignments should appear with dated evidence, an explanation of fit and a message you can review. Track replies and outcomes so the next briefing learns from what happened.</p><button class="button ghost" data-go="work">View the paid-work format →</button></div><div class="card"><h3>Keep the evidence visible.</h3><div class="status-list"><div class="status-row"><strong>Source checks</strong><span>Show the date and any access gap.</span></div><div class="status-row"><strong>Assistant contributions</strong><span>Attribute actual submissions.</span></div><div class="status-row"><strong>Sending and posting</strong><span>Require your separate approval.</span></div></div></div></div>
+    </section>
+
+    <section class="panel" id="panel-content" role="tabpanel" aria-labelledby="tab-content" tabindex="0" hidden>
+      <div class="view-heading"><p class="eyebrow">Ready to review</p><h1>One idea. Two useful versions.</h1><p>Original draft copy and a downloadable graphic. This pack uses a hypothetical example, not campaign results or a client case study.</p></div>
+      <div class="content-layout">
+        <article class="card asset-card"><div class="card-top"><h3>Campaign comparison</h3><span class="badge orange">Illustrative</span></div><div class="asset-meta"><span class="badge outline">Original chart</span><span class="badge outline">1200 × 1200 PNG</span></div><div class="chart-container" id="chart-container"></div><div class="card-actions"><button type="button" class="button primary" id="download-png">Download PNG</button><button type="button" class="button" id="download-svg">Download SVG</button></div><p class="asset-description">The graphic uses exact values from the hypothetical example below. A higher number of sales does not establish higher profit without margins and delivery costs.</p><details class="details-box"><summary>Alt text and image notes</summary><p id="chart-alt">Illustrative comparison of two campaigns, each costing £1,000. Campaign A generates 100 enquiries, six completed sales and 25 hours of staff time. Campaign B generates 60 enquiries, nine completed sales and 12 hours of staff time. Profit also depends on margins and delivery costs.</p><button class="button small-button" data-copy="chart-alt">Copy alt text</button><p>Original Resourcefulness comparison graphic. No third-party photograph or news image is used. Figures are illustrative and must remain labelled as such.</p></details></article>
+        <article class="card draft-card"><div class="card-top"><h3>The post pack</h3><span class="badge teal" id="content-review-state">Draft awaiting review</span></div><div class="platform-tabs" role="tablist" aria-label="Social platform"><button class="platform-tab" role="tab" id="platform-linkedin" aria-controls="draft-linkedin-panel" aria-selected="true" data-platform="linkedin">LinkedIn</button><button class="platform-tab" role="tab" id="platform-facebook" aria-controls="draft-facebook-panel" aria-selected="false" tabindex="-1" data-platform="facebook">Facebook</button></div>
+          <div role="tabpanel" id="draft-linkedin-panel" aria-labelledby="platform-linkedin"><p class="draft-caption"><strong>Audience:</strong> SME owners and marketing managers.<br><strong>Purpose:</strong> Open a conversation about the work an enquiry creates.</p><label class="screen-reader-only" for="linkedin-draft">LinkedIn post draft</label><textarea class="draft-text" id="linkedin-draft" readonly>100 enquiries can look better than 60.
+
+Until you follow them through the business.
+
+Imagine two campaigns, each costing £1,000.
+
+Campaign A generates 100 enquiries, six sales and 25 hours of staff time.
+
+Campaign B generates 60 enquiries, nine sales and 12 hours of staff time.
+
+The first has the cheaper enquiry. The second has the lower advertising cost per sale and takes less staff time.
+
+These are hypothetical figures. We still need margins and delivery costs before saying which campaign is more profitable.
+
+But they show why the marketing report is only part of the picture.
+
+What did customers expect? How much clarification was needed? What work did the enquiry create for everyone else?
+
+At Resourcefulness, I'm exploring what happens between the advert and the completed sale.
+
+What do you measure once the enquiry arrives?</textarea><div class="card-actions"><button class="button primary" data-copy="linkedin-draft">Copy LinkedIn draft</button></div></div>
+          <div role="tabpanel" id="draft-facebook-panel" aria-labelledby="platform-facebook" hidden><p class="draft-caption"><strong>Audience:</strong> Local business owners.<br><strong>Purpose:</strong> Invite a practical discussion without making a sales claim.</p><label class="screen-reader-only" for="facebook-draft">Facebook post draft</label><textarea class="draft-text" id="facebook-draft" readonly>If you run a small business, would you rather receive 100 enquiries or 60?
+
+It depends on what happens next.
+
+Here's a made-up example. Two campaigns each cost £1,000:
+
+• 100 enquiries lead to six sales and 25 hours of staff time.
+• 60 enquiries lead to nine sales and 12 hours of staff time.
+
+The cheaper enquiry isn't automatically the better result. We still need to know the margins and delivery costs to compare profit.
+
+I'm interested in the work that comes after the advert: answering questions, explaining the offer, preparing quotes and correcting expectations.
+
+Do you track that time in your business? Or does it disappear into an already busy week?
+
+Resourcefulness
+The right resources. Used better.
+
+Illustrative figures, not client results.</textarea><div class="card-actions"><button class="button primary" data-copy="facebook-draft">Copy Facebook draft</button></div></div>
+          <div class="review-footer"><button class="button" id="mark-content-reviewed">Mark reviewed locally</button><p class="review-note">Preview-only status. This does not approve, schedule or publish a post.</p></div>
+        </article>
+      </div>
+      <div class="section-title"><h2>What a real pack must pass</h2></div><div class="card"><div class="rule-list"><div class="rule-item"><span>01</span><div><strong>Evidence:</strong> Claims have sources. Hypothetical figures stay clearly labelled.</div></div><div class="rule-item"><span>02</span><div><strong>Usefulness:</strong> The picture explains the point. A decorative image is optional.</div></div><div class="rule-item"><span>03</span><div><strong>Approval:</strong> Your review is separate from any action to publish.</div></div></div></div>
+    </section>
+
+    <section class="panel" id="panel-prospects" role="tabpanel" aria-labelledby="tab-prospects" tabindex="0" hidden>
+      <div class="view-heading"><p class="eyebrow">Companies to approach</p><h1>A relevant reason to get in touch.</h1><p>The proposed view combines a local signal, a possible buyer and a message to review. Finding a company is the start of qualification, not proof that it needs help.</p></div>
+      <div class="callout orange" id="prospect-example-note"><strong>Fictional layout examples only.</strong>No businesses or people below have been identified, researched or recommended. Draft placeholders must be replaced with verified information.</div>
+      <div class="toolbar"><div class="filter-group" role="group" aria-label="Filter prospect examples"><button class="filter-button" aria-pressed="true" data-filter-group="prospects" data-filter="all">All examples</button><button class="filter-button" aria-pressed="false" data-filter-group="prospects" data-filter="needs-evidence">Needs evidence</button><button class="filter-button" aria-pressed="false" data-filter-group="prospects" data-filter="review-format">Review format</button></div><label><span class="screen-reader-only">Search fictional prospect examples</span><input type="search" id="prospect-search" class="search-input" placeholder="Search these layout examples"></label></div>
+      <div class="grid-2" id="prospect-cards" aria-describedby="prospect-example-note">
+        <article class="card example-card" data-filter-card="prospects" data-status="needs-evidence" data-search="installer norfolk home improvements"><div class="card-top"><span class="badge orange">Fictional example</span><span class="badge outline">Needs evidence</span></div><h3>Example Norfolk installer</h3><div class="location">Placeholder company · Norfolk</div><div class="inline-warning">No actual company, buying need or contact has been verified.</div><div class="example-grid"><div><div class="field-label">Possible contact</div><div class="field-value">Owner or sales manager. Identity needed.</div></div><div><div class="field-label">Evidence required</div><div class="field-value">A dated, relevant public development.</div></div><div><div class="field-label">Question to test</div><div class="field-value">Do enquiries create avoidable clarification or quotation work?</div></div><div><div class="field-label">Before approaching</div><div class="field-value">Check source, fit and previous correspondence.</div></div></div><div class="field-label">Sales Navigator opening template</div><p class="draft-mini" id="prospect-draft-1">Hi [Name], I saw [specific development] in [verified source]. I'm exploring how businesses keep customer expectations clear between an enquiry and a quote. Is that a live issue for [Company], or does your current process already handle it well?</p><div class="card-actions"><button class="button" data-copy="prospect-draft-1">Copy placeholder draft</button><button class="button small-button" data-local-review>Mark reviewed locally</button></div></article>
+        <article class="card example-card" data-filter-card="prospects" data-status="review-format" data-search="consultancy norwich associate partner"><div class="card-top"><span class="badge orange">Fictional example</span><span class="badge outline">Review format</span></div><h3>Example Norwich consultancy</h3><div class="location">Placeholder company · Norwich</div><div class="inline-warning">No partner, associate requirement or budget has been verified.</div><div class="example-grid"><div><div class="field-label">Possible contact</div><div class="field-value">Delivery lead. Identity needed.</div></div><div><div class="field-label">Evidence required</div><div class="field-value">A current, explicit request for delivery support.</div></div><div><div class="field-label">Question to test</div><div class="field-value">Does the requested work fit the consultant's experience and capacity?</div></div><div><div class="field-label">Before approaching</div><div class="field-value">Confirm paid scope, dates and existing contact.</div></div></div><div class="field-label">Sales Navigator opening template</div><p class="draft-mini" id="prospect-draft-2">Hi [Name], your [verified request] caught my attention. My background includes [relevant experience that matches the request]. Could you share the delivery scope and whether you are looking for a paid associate?</p><div class="card-actions"><button class="button" data-copy="prospect-draft-2">Copy placeholder draft</button><button class="button small-button" data-local-review>Mark reviewed locally</button></div></article>
+      </div><p class="empty-result" id="prospect-empty" hidden>No fictional examples match that filter. No live prospect search has been performed.</p>
+      <div class="section-title"><h2>Qualification before volume</h2></div><div class="card"><div class="rule-list"><div class="rule-item"><span>01</span><div><strong>Why this company, now?</strong> A specific dated signal and a plausible buyer.</div></div><div class="rule-item"><span>02</span><div><strong>What might make it unsuitable?</strong> Existing support, no recurring problem or a simpler fix.</div></div><div class="rule-item"><span>03</span><div><strong>What has already happened?</strong> Check prior sends, replies and outcomes before suggesting another message.</div></div></div></div>
+    </section>
+
+    <section class="panel" id="panel-work" role="tabpanel" aria-labelledby="tab-work" tabindex="0" hidden>
+      <div class="view-heading"><p class="eyebrow">Paid work</p><h1>Assignments worth a closer look.</h1><p>A focused place for contract, associate and subcontracting opportunities. Each item should explain fit, evidence, dates and the next response.</p></div>
+      <div class="callout orange"><strong>No live assignments are connected in this prototype.</strong>The card below is a fictional format example. It is not a job advertisement or a recommendation to apply.</div>
+      <div class="grid-2" style="margin-top:22px"><article class="card example-card"><div class="card-top"><span class="badge orange">Fictional assignment</span><span class="badge outline">Evidence required</span></div><h3>Example associate delivery assignment</h3><p class="location">Placeholder organisation · Delivery format unverified</p><div class="example-grid"><div><div class="field-label">Source and date</div><div class="field-value">No live source supplied.</div></div><div><div class="field-label">Rate or budget</div><div class="field-value">Not provided.</div></div><div><div class="field-label">Deadline</div><div class="field-value">Not provided.</div></div><div><div class="field-label">Fit</div><div class="field-value">Depends on the actual delivery requirements.</div></div></div><div class="field-label">Response template</div><p class="draft-mini" id="contract-draft">Hi [Name], I'm interested in the [verified assignment]. My experience includes [relevant experience that matches the assignment]. Could you share the expected outcomes, delivery dates and budget range? I'd like to establish the fit before suggesting an approach.</p><div class="card-actions"><button class="button primary" data-copy="contract-draft">Copy placeholder response</button></div><p class="review-note">No application or message will be sent.</p></article><div class="card"><p class="eyebrow">What belongs here</p><h3>Clear commercial relevance.</h3><ul class="strategy-lists"><li>Paid associate and subcontracting work.</li><li>Defined consultancy projects and contract delivery.</li><li>Current requests from approved LinkedIn groups and relationships.</li><li>Relevant tenders or supplier routes with explicit eligibility.</li></ul><div class="callout" style="margin-top:23px"><strong>Keep the distinction visible.</strong>An invitation to discuss work, a live assignment and a confirmed commission are different stages.</div><p class="muted-note">A real feed should preserve the source, original date and review limits. An unread or inaccessible group cannot be labelled checked.</p></div></div>
+    </section>
+
+    <section class="panel" id="panel-direction" role="tabpanel" aria-labelledby="tab-direction" tabindex="0" hidden>
+<div class="view-heading"><p class="eyebrow">Direction</p><h1>An illustrative research theme.</h1><p>This shows how a dashboard could connect a business question to a practical test. It is an example, not a validated USP, strategic recommendation or approved service.</p></div>
+<div class="strategy-banner"><div class="card-top"><span class="badge on-dark">Illustrative theme · Demand unproven</span></div><h2>What work happens between an advert and a completed sale?</h2><p>A research theme could examine clarification, corrections and staff effort after an enquiry arrives. AI-generated marketing is one possible contributor. Ordinary process problems may explain the same issue.</p></div>
+<div class="grid-2"><div class="card"><p class="eyebrow">Questions to explore</p><h3>Connect the marketing decision to delivery.</h3><ul class="strategy-lists"><li>What did the customer expect?</li><li>What did staff need to clarify before preparing a quote?</li><li>How much effort was needed after the enquiry arrived?</li><li>What evidence would justify a change?</li></ul></div><div class="card"><p class="eyebrow">Alternative explanations</p><h3>A simpler fix may be enough.</h3><ul class="strategy-lists"><li>An existing agency or sales manager may already handle it.</li><li>A clearer promotion, price list or script may solve the problem.</li><li>The issue may not recur often enough to justify paid support.</li><li>Customer evidence and willingness to pay would need testing.</li></ul></div></div>
+<div class="section-title"><h2>An example validation sequence</h2><span class="small">Illustrative criteria, not achieved results</span></div><div class="card"><h3>Define what would support or weaken the idea.</h3><div class="experiment"><div><strong>1</strong><span>Choose a specific audience and question</span></div><div><strong>2</strong><span>Examine suitable real examples with permission</span></div><div><strong>3</strong><span>Compare simpler existing alternatives</span></div><div><strong>4</strong><span>Test whether a buyer values a paid intervention</span></div></div><p class="small muted">Set an evidence threshold before beginning. Keep actual costs, staff time and profit separate. An interesting topic alone does not demonstrate customer demand.</p></div>
+<div class="section-title"><h2>What should change a direction?</h2></div><div class="callout"><strong>New evidence, not a new headline.</strong>A useful briefing should distinguish a new signal from a proven opportunity. Review actual conversations, alternatives and outcomes before changing an offer.</div>
+</section><section class="panel" id="panel-sources" role="tabpanel" aria-labelledby="tab-sources" tabindex="0" hidden>
+<div class="view-heading"><p class="eyebrow">Contributions and sources</p><h1>Know what informed the advice.</h1><p>These are proposed editorial roles and source categories. No live research feeds or independent assistant submissions are connected to this public preview.</p></div>
+<div class="grid-3"><article class="card contribution"><div class="assistant-mark teal" aria-hidden="true">W</div><div><h3>ChatGPT Work</h3><p>Proposed role: gather evidence, reconcile earlier actions and edit the final briefing.</p><span class="badge outline">Proposed editor</span><p style="margin-top:11px">Future reports should show the sources and limits behind each recommendation.</p></div></article><article class="card contribution"><div class="assistant-mark" aria-hidden="true">C</div><div><h3>Claude</h3><p>Proposed role: challenge the buyer, willingness to pay and clarity of the copy.</p><span class="badge outline">Proposed reviewer</span><p style="margin-top:11px">A contribution should be attributed only when an actual dated submission is available.</p></div></article><article class="card contribution"><div class="assistant-mark" aria-hidden="true">G</div><div><h3>SCOUT via Grok Bot</h3><p>Proposed role: seek alternative explanations, competing approaches and missed evidence.</p><span class="badge outline">Proposed reviewer</span><p style="margin-top:11px">Underlying model not verified. No fresh contribution is included in this preview.</p></div></article></div>
+<div class="callout" style="margin-top:21px"><strong>Separate contributions. One accountable editor.</strong>A working system should explain what was accepted, challenged or left unresolved. Agreement between assistants does not establish customer demand.</div>
+<div class="section-title"><h2>Source categories for a future briefing</h2><span class="small">Design examples only</span></div>
+<div class="source-table-wrap"><table class="source-table"><thead><tr><th scope="col">Source category</th><th scope="col">Preview status</th><th scope="col">What a useful report would show</th></tr></thead><tbody><tr><td><strong>Business and industry news</strong></td><td><span class="badge outline">Not connected</span></td><td>Publication date, source link, relevant evidence and the commercial implication.</td></tr><tr><td><strong>Local company developments</strong></td><td><span class="badge outline">Not connected</span></td><td>A dated public signal and a distinction between a research candidate and a qualified prospect.</td></tr><tr><td><strong>Contract and associate work</strong></td><td><span class="badge outline">Not connected</span></td><td>Current scope, application route, deadline and budget when stated.</td></tr><tr><td><strong>Funding and procurement</strong></td><td><span class="badge outline">Not connected</span></td><td>Official eligibility, delivery requirements and what remains uncertain.</td></tr><tr><td><strong>Assistant contributions</strong></td><td><span class="badge outline">Not connected</span></td><td>Named contributor, actual submission date, evidence and editorial decision.</td></tr><tr><td><strong>Outcomes and follow-ups</strong></td><td><span class="badge outline">Example format only</span></td><td>What was reviewed or acted on and the resulting learning, rather than a count of generated ideas.</td></tr></tbody></table></div>
+<div class="card-actions"><button class="button primary" data-go="content">Explore the draft and image example →</button><button class="button" data-go="today">Return to Today →</button></div>
+<p class="muted-note">This public preview contains example data and original draft assets. It does not include account credentials, messages, customer records or source article bodies. Daily research automation remains separate.</p>
+</section><footer class="footer"><p>Resourcefulness · The right resources. Used better.</p><p>Example data · No live feeds connected · Review before use</p></footer>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+<script>
+(() => {
+  'use strict';
+  const views = ['today','content','prospects','work','direction','sources'];
+  const navButtons = Array.from(document.querySelectorAll('[data-view]'));
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  function notify(message) {
+    window.clearTimeout(toastTimer);
+    toast.textContent = message;
+    toast.classList.add('show');
+    toastTimer = window.setTimeout(() => toast.classList.remove('show'), 5000);
+  }
+  function setView(name, focusPanel) {
+    if (!views.includes(name)) name = 'today';
+    navButtons.forEach(button => {
+      const active = button.dataset.view === name;
+      button.setAttribute('aria-selected', String(active));
+      button.tabIndex = active ? 0 : -1;
+    });
+    views.forEach(view => { document.getElementById('panel-' + view).hidden = view !== name; });
+    try { history.replaceState(null, '', '#' + name); } catch (error) { /* A file viewer may disallow history. Navigation still works. */ }
+    if (focusPanel) {
+      document.getElementById('panel-' + name).focus({preventScroll:true});
+      document.getElementById('main-content').scrollIntoView({block:'start',behavior:'instant'});
+    }
+  }
+  navButtons.forEach(button => button.addEventListener('click', () => setView(button.dataset.view, false)));
+  document.querySelectorAll('[data-go]').forEach(button => button.addEventListener('click', () => setView(button.dataset.go, true)));
+  document.querySelectorAll('[data-view-link]').forEach(link => link.addEventListener('click', event => {event.preventDefault();setView(link.dataset.viewLink, true);}));
+  document.querySelector('.navigation').addEventListener('keydown', event => {
+    const index = navButtons.indexOf(document.activeElement);
+    if (index < 0) return;
+    let next = index;
+    if (event.key === 'ArrowDown' || event.key === 'ArrowRight') next = (index + 1) % navButtons.length;
+    else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') next = (index - 1 + navButtons.length) % navButtons.length;
+    else if (event.key === 'Home') next = 0;
+    else if (event.key === 'End') next = navButtons.length - 1;
+    else return;
+    event.preventDefault();
+    navButtons[next].focus();
+    setView(navButtons[next].dataset.view, false);
+  });
+  const navigation = document.querySelector('.navigation');
+  const navQuery = window.matchMedia('(max-width:960px)');
+  const orientNav = () => navigation.setAttribute('aria-orientation', navQuery.matches ? 'horizontal' : 'vertical');
+  orientNav();
+  if (navQuery.addEventListener) navQuery.addEventListener('change',orientNav);
+  const platformButtons = Array.from(document.querySelectorAll('[data-platform]'));
+  function setPlatform(name) {
+    platformButtons.forEach(button => {
+      const active = button.dataset.platform === name;
+      button.setAttribute('aria-selected',String(active));
+      button.tabIndex = active ? 0 : -1;
+      document.getElementById('draft-' + button.dataset.platform + '-panel').hidden = !active;
+    });
+  }
+  platformButtons.forEach(button => button.addEventListener('click', () => setPlatform(button.dataset.platform)));
+  document.querySelector('.platform-tabs').addEventListener('keydown',event => {
+    const current = platformButtons.indexOf(document.activeElement);
+    if (current < 0 || !['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+    event.preventDefault();
+    const next = event.key === 'Home' ? 0 : event.key === 'End' ? 1 : 1 - current;
+    setPlatform(platformButtons[next].dataset.platform);
+    platformButtons[next].focus();
+  });
+  async function copyText(text) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        notify('Copied. Nothing has been sent or published.');
+        return;
+      }
+    } catch (error) { /* Use the local-file fallback below. */ }
+    const temporary = document.createElement('textarea');
+    temporary.value = text;
+    temporary.setAttribute('aria-label','Text to copy');
+    temporary.style.cssText='position:fixed;left:0;top:0;width:2px;height:2px;opacity:0;';
+    document.body.appendChild(temporary);
+    temporary.focus();
+    temporary.select();
+    temporary.setSelectionRange(0,text.length);
+    let copied = false;
+    try { copied = document.execCommand('copy'); } catch (error) { copied = false; }
+    temporary.remove();
+    notify(copied ? 'Copied. Nothing has been sent or published.' : 'This viewer blocked clipboard access. Select the draft text and use Copy.');
+  }
+  document.querySelectorAll('[data-copy]').forEach(button => button.addEventListener('click', async () => {
+    const source = document.getElementById(button.dataset.copy);
+    await copyText(typeof source.value === 'string' ? source.value : source.textContent.trim());
+    button.focus({preventScroll:true});
+  }));
+  document.getElementById('mark-content-reviewed').addEventListener('click',event => {
+    document.getElementById('content-review-state').textContent='Reviewed in this preview only';
+    event.currentTarget.textContent='Reviewed locally';
+    notify('Preview status updated. Nothing approved, scheduled or published.');
+  });
+  document.querySelectorAll('[data-local-review]').forEach(button => button.addEventListener('click', () => {
+    button.textContent='Reviewed locally';
+    notify('Fictional example marked reviewed in this preview only.');
+  }));
+  let prospectFilter = 'all';
+  function filterProspects() {
+    const query = document.getElementById('prospect-search').value.toLocaleLowerCase('en-GB').trim();
+    let visible = 0;
+    document.querySelectorAll('[data-filter-card="prospects"]').forEach(card => {
+      const match = (prospectFilter === 'all' || card.dataset.status === prospectFilter) && card.dataset.search.toLocaleLowerCase('en-GB').includes(query);
+      card.hidden = !match;
+      if (match) visible++;
+    });
+    document.getElementById('prospect-empty').hidden = visible > 0;
+  }
+  document.querySelectorAll('[data-filter-group="prospects"]').forEach(button => button.addEventListener('click', () => {
+    prospectFilter = button.dataset.filter;
+    document.querySelectorAll('[data-filter-group="prospects"]').forEach(other => other.setAttribute('aria-pressed',String(other === button)));
+    filterProspects();
+  }));
+  document.getElementById('prospect-search').addEventListener('input',filterProspects);
+
+  const chartSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="chartTitle chartDesc">
+    <title id="chartTitle">More enquiries. Better outcome?</title>
+    <desc id="chartDesc">Illustrative comparison. Both campaigns cost £1,000. Campaign A produces 100 enquiries, six sales and 25 staff hours. Campaign B produces 60 enquiries, nine sales and 12 staff hours. Profit requires margins and delivery costs.</desc>
+    <rect width="1200" height="1200" fill="#f7f6f1"/>
+    <rect x="56" y="54" width="65" height="65" rx="18" fill="#142c3e"/>
+    <text x="76" y="99" fill="#fff" font-family="Arial, sans-serif" font-size="48" font-weight="700">r.</text>
+    <text x="141" y="83" fill="#142c3e" font-family="Arial, sans-serif" font-size="26" font-weight="700">Resourcefulness</text>
+    <text x="141" y="110" fill="#60717c" font-family="Arial, sans-serif" font-size="17">The right resources. Used better.</text>
+    <rect x="866" y="64" width="278" height="40" rx="20" fill="#fcf0e5"/>
+    <text x="1005" y="90" fill="#93511d" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">ILLUSTRATIVE EXAMPLE</text>
+    <text x="60" y="209" fill="#142c3e" font-family="Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">More enquiries.</text>
+    <text x="60" y="289" fill="#087a73" font-family="Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Better outcome?</text>
+    <text x="63" y="343" fill="#60717c" font-family="Arial, sans-serif" font-size="25">Both campaigns cost £1,000 in advertising.</text>
+    <rect x="60" y="386" width="1080" height="605" rx="24" fill="#fff" stroke="#e0e6e4"/>
+    <circle cx="91" cy="425" r="8" fill="#31566d"/><text x="111" y="433" fill="#31566d" font-family="Arial, sans-serif" font-size="22" font-weight="700">Campaign A</text>
+    <circle cx="329" cy="425" r="8" fill="#087a73"/><text x="349" y="433" fill="#087a73" font-family="Arial, sans-serif" font-size="22" font-weight="700">Campaign B</text>
+    <text x="90" y="492" fill="#60717c" font-family="Arial, sans-serif" font-size="20">Enquiries</text>
+    <rect x="90" y="513" width="875" height="41" rx="7" fill="#31566d"/><text x="988" y="542" fill="#142c3e" font-family="Arial, sans-serif" font-size="27" font-weight="700">100</text>
+    <rect x="90" y="567" width="525" height="41" rx="7" fill="#087a73"/><text x="637" y="596" fill="#142c3e" font-family="Arial, sans-serif" font-size="27" font-weight="700">60</text>
+    <line x1="90" y1="638" x2="1110" y2="638" stroke="#e0e6e4"/>
+    <text x="90" y="677" fill="#60717c" font-family="Arial, sans-serif" font-size="20">Completed sales</text>
+    <rect x="90" y="698" width="583.333" height="41" rx="7" fill="#31566d"/><text x="696" y="727" fill="#142c3e" font-family="Arial, sans-serif" font-size="27" font-weight="700">6</text>
+    <rect x="90" y="752" width="875" height="41" rx="7" fill="#087a73"/><text x="988" y="781" fill="#142c3e" font-family="Arial, sans-serif" font-size="27" font-weight="700">9</text>
+    <line x1="90" y1="823" x2="1110" y2="823" stroke="#e0e6e4"/>
+    <text x="90" y="862" fill="#60717c" font-family="Arial, sans-serif" font-size="20">Staff time handling enquiries</text>
+    <rect x="90" y="883" width="875" height="41" rx="7" fill="#31566d"/><text x="988" y="912" fill="#142c3e" font-family="Arial, sans-serif" font-size="27" font-weight="700">25 h</text>
+    <rect x="90" y="937" width="420" height="41" rx="7" fill="#087a73"/><text x="532" y="966" fill="#142c3e" font-family="Arial, sans-serif" font-size="27" font-weight="700">12 h</text>
+    <text x="64" y="1052" fill="#142c3e" font-family="Arial, sans-serif" font-size="27" font-weight="700">Follow the enquiry through the business.</text>
+    <text x="64" y="1094" fill="#60717c" font-family="Arial, sans-serif" font-size="20">Fictional figures, not client results. Each metric uses its own scale.</text>
+    <text x="64" y="1126" fill="#60717c" font-family="Arial, sans-serif" font-size="20">Profit also depends on margins and delivery costs.</text>
+  </svg>`;
+  document.getElementById('chart-container').innerHTML=chartSvg;
+  function downloadBlob(blob,name) {
+    const url=URL.createObjectURL(blob);
+    const link=document.createElement('a');
+    link.href=url;
+    link.download=name;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(()=>URL.revokeObjectURL(url),30000);
+  }
+  document.getElementById('download-svg').addEventListener('click',()=>{
+    downloadBlob(new Blob([chartSvg],{type:'image/svg+xml;charset=utf-8'}),'resourcefulness_campaign_comparison_illustrative.svg');
+    notify('SVG download started. The graphic is labelled as an illustrative example.');
+  });
+  document.getElementById('download-png').addEventListener('click',event=>{
+    const button=event.currentTarget;
+    button.disabled=true;
+    button.textContent='Preparing PNG…';
+    const url=URL.createObjectURL(new Blob([chartSvg],{type:'image/svg+xml;charset=utf-8'}));
+    const img=new Image();
+    const reset=()=>{button.disabled=false;button.textContent='Download PNG';URL.revokeObjectURL(url);};
+    img.onload=()=>{
+      try{
+        const canvas=document.createElement('canvas');
+        canvas.width=1200;canvas.height=1200;
+        const context=canvas.getContext('2d');
+        if(!context)throw new Error('Canvas unavailable');
+        context.drawImage(img,0,0,1200,1200);
+        canvas.toBlob(blob=>{
+          reset();
+          if(!blob){notify('PNG export is unavailable in this viewer. Try Download SVG or open the file in a browser.');return;}
+          downloadBlob(blob,'resourcefulness_campaign_comparison_illustrative_1200.png');
+          notify('1200 × 1200 PNG download started. Draft awaits your review.');
+        },'image/png');
+      }catch(error){reset();notify('This viewer blocked PNG export. The SVG download remains available.');}
+    };
+    img.onerror=()=>{reset();notify('Could not render the PNG in this viewer. Try the SVG download.');};
+    img.src=url;
+  });
+  window.addEventListener('hashchange',()=>setView(location.hash.slice(1),false));
+  setView(location.hash.slice(1) || 'today',false);
+})();
+</script>
+</body>
+</html>
