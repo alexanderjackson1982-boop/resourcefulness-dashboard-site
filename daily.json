@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "published",
   "briefing_date": "2026-12-18",
-  "published_at": "2026-12-18T14:31:33Z",
+  "published_at": "2026-12-18T17:26:19Z",
   "timezone": "Europe/London",
   "publication": {
     "method": "manual",
@@ -111,17 +111,17 @@
     {
       "name": "Claude",
       "role": "Independent commercial challenge",
-      "status": "not_received",
-      "submitted_at": null,
-      "contribution": "",
-      "note": "No fresh 18 December contribution is included. Earlier connection tests are not today's advice.",
+      "status": "complete",
+      "submitted_at": "2026-12-18T16:31:00Z",
+      "contribution": "Questioned whether small firms would pay for a recurring retainer, suggested checking whether local business grants can support bought-in advice, and challenged regulatory risk as the main reason to buy. Proposed asking prospects about current AI spending and experience of advice grants.",
+      "note": "Fresh contribution received in a manually triggered cloud test. Daily task active at 07:45 Europe/London, with recurring Notion updates approved. Its research claims remain subject to Work's source review. The first timed run is not yet verified.",
       "provenance": {
-        "source": "Not included in this snapshot",
+        "source": "Claude daily contribution task, manually triggered",
         "url": null,
-        "note": ""
+        "note": "Original response saved to its private Notion contribution page and independently read by Work. No private source content is reproduced here."
       },
       "source_ids": [],
-      "evidence_note": "No submission or source assessment is attributed to this contributor in this snapshot."
+      "evidence_note": "A summary of the actual Claude response. Receiving a submission does not independently validate every research claim in it."
     },
     {
       "name": "SCOUT via Grok Bot",
@@ -187,6 +187,12 @@
       "status": "not_checked",
       "checked_at": null,
       "note": "Private source material is not reproduced on this public site. This row describes the public snapshot, not the full private briefing."
+    },
+    {
+      "name": "Claude contribution delivery",
+      "status": "checked",
+      "checked_at": "2026-12-18T17:26:19Z",
+      "note": "Work independently read the fresh manual test submission in Notion and verified the saved 07:45 cloud task and recurring Notion permission. Timed execution remains unverified."
     }
   ],
   "sources": [
