@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "status": "published",
+  "briefing_date": "2026-12-18",
+  "published_at": "2026-12-18T14:31:33Z",
+  "timezone": "Europe/London",
+  "publication": {
+    "method": "manual",
+    "scheduled_run_verified_at": null
+  },
+  "summary": "Follow an enquiry through to a completed sale. Today's public evidence supports a practical research question about avoidable clarification and staff effort. It does not establish a paying customer, a new contract or a defensible USP.",
+  "priorities": [
+    {
+      "title": "Map one referral from enquiry to payment",
+      "why": "Cosy Carpets' public affiliate terms require referral information before order confirmation, followed by a qualifying order that is fitted and paid. This is an example of information passing between stages, not evidence that the business has a problem or needs help.",
+      "next_action": "Spend 20 minutes listing the information required at enquiry, quotation, fitting and payment. Establish which scheme applies before comparing it with another promotion.",
+      "source_ids": [
+        "cosy-terms"
+      ]
+    },
+    {
+      "title": "Separate avoidable work from legitimate changes",
+      "why": "Broadland Windows distinguishes guide prices from accurate quotations. Sanders Coaches allows extra charges for additional time or mileage. A changed quote can therefore reflect a changed requirement rather than a broken process.",
+      "next_action": "Use one hypothetical promotion to compare what marketing, sales and operations would tell the same customer. Count a correction as avoidable only after checking that the offer, eligibility and scope stayed the same.",
+      "source_ids": [
+        "broadland-faq",
+        "sanders-terms"
+      ]
+    },
+    {
+      "title": "Measure completed outcomes and handling effort",
+      "why": "Google Ads distinguishes qualified leads from converted leads, and a converted lead can mean a chosen step rather than a completed sale. A January 2025 AI advertising manuscript found click-rate benefits for some images but no statistically significant purchase-conversion effect in the subset examined. The study did not establish a profit effect.",
+      "next_action": "Review ten consecutive enquiries from one campaign, with the business's permission. Record the promise, information captured, changes, completed outcome, avoidable handling time and cash costs. Compare simpler fixes before proposing paid support.",
+      "source_ids": [
+        "google-leads",
+        "ai-ad-paper"
+      ]
+    }
+  ],
+  "social": [
+    {
+      "title": "What happens after the enquiry?",
+      "platform": "LinkedIn",
+      "draft": "100 enquiries can look better than 60.\n\nUntil you follow them through the business.\n\nImagine two campaigns, each costing £1,000.\n\nCampaign A generates 100 enquiries, six sales and 25 hours of staff time.\n\nCampaign B generates 60 enquiries, nine sales and 12 hours of staff time.\n\nThe first has the cheaper enquiry. The second has the lower advertising cost per sale and takes less staff time.\n\nThese are hypothetical figures. We still need margins and delivery costs before saying which campaign is more profitable.\n\nBut they show why the marketing report is only part of the picture.\n\nWhat did customers expect? How much clarification was needed? What work did the enquiry create for everyone else?\n\nAt Resourcefulness, I'm exploring what happens between the advert and the completed sale.\n\nWhat do you measure once the enquiry arrives?",
+      "audience": "SME owners and marketing managers",
+      "purpose": "Open a conversation about the work an enquiry creates.",
+      "review_status": "draft",
+      "source_ids": [],
+      "asset": {
+        "url": "campaign_comparison_illustrative_1200.png",
+        "alt_text": "Hypothetical campaigns, both costing £1,000. Campaign A: 100 enquiries, six sales and 25 staff hours. Campaign B: 60 enquiries, nine sales and 12 staff hours. Each metric has its own scale.",
+        "note": "Original illustrative chart, not client results. Profit also depends on margins and delivery costs."
+      },
+      "evidence_note": "Original hypothetical example. The campaign numbers are illustrative and are not measured client results."
+    },
+    {
+      "title": "What would you measure after an enquiry?",
+      "platform": "Facebook",
+      "draft": "If you run a small business, would you rather receive 100 enquiries or 60?\n\nIt depends on what happens next.\n\nHere's a made-up example. Two campaigns each cost £1,000:\n\n• 100 enquiries lead to six sales and 25 hours of staff time.\n• 60 enquiries lead to nine sales and 12 hours of staff time.\n\nThe cheaper enquiry isn't automatically the better result. We still need to know the margins and delivery costs to compare profit.\n\nI'm interested in the work that comes after the advert: answering questions, explaining the offer, preparing quotes and correcting expectations.\n\nDo you track that time in your business? Or does it disappear into an already busy week?\n\nResourcefulness\nThe right resources. Used better.\n\nIllustrative figures, not client results.",
+      "audience": "Local business owners",
+      "purpose": "Invite discussion about handling effort without claiming achieved savings.",
+      "review_status": "draft",
+      "source_ids": [],
+      "asset": {
+        "url": "campaign_comparison_illustrative_1200.png",
+        "alt_text": "Two hypothetical campaigns compare enquiries, completed sales and staff time. Figures are illustrative.",
+        "note": "Original hypothetical example. No client data or private group discussion is used."
+      },
+      "evidence_note": "Original hypothetical example. The campaign numbers are illustrative and are not measured client results."
+    }
+  ],
+  "prospects": [],
+  "opportunities": [],
+  "direction": [
+    {
+      "title": "Test the cost of avoidable clarification",
+      "hypothesis": "Some businesses may have recurring, costly clarification or correction between marketing, sales and delivery. An independent commercial review might be useful, but demand and willingness to pay remain unproven.",
+      "evidence": "Public terms and measurement tools show that the journey has several stages. They do not establish avoidable loss in any named business. AI-generated advertising is one possible contributor; ordinary marketing and process problems may explain the same issue.",
+      "counterargument": "A competent agency or sales manager may already do this. A clearer promotion, script or corrected field could solve the problem without recurring consultancy.",
+      "next_test": "Seek permission to examine a small set of real enquiries. Establish frequency, avoidable effort and the value of existing fixes before testing a paid intervention. Stop or revise the proposition if the problem is occasional or cheaply solved.",
+      "source_ids": [
+        "cosy-terms",
+        "broadland-faq",
+        "sanders-terms",
+        "google-leads",
+        "ai-ad-paper"
+      ]
+    }
+  ],
+  "contributors": [
+    {
+      "name": "ChatGPT Work",
+      "role": "Editor and public-source review",
+      "status": "complete",
+      "submitted_at": "2026-12-18T14:21:48Z",
+      "contribution": "Selected findings from the 18 December briefing, checked the linked primary sources, separated research examples from prospects and prepared the two draft posts.",
+      "note": "Manually prepared publication. Scheduled delivery to this website has not yet been verified.",
+      "provenance": {
+        "source": "Current Work session",
+        "url": null,
+        "note": "Public sources are linked below."
+      },
+      "source_ids": [
+        "cosy-terms",
+        "broadland-faq",
+        "sanders-terms",
+        "google-leads",
+        "ai-ad-paper"
+      ]
+    },
+    {
+      "name": "Claude",
+      "role": "Independent commercial challenge",
+      "status": "not_received",
+      "submitted_at": null,
+      "contribution": "",
+      "note": "No fresh 18 December contribution is included. Earlier connection tests are not today's advice.",
+      "provenance": {
+        "source": "Not included in this snapshot",
+        "url": null,
+        "note": ""
+      },
+      "source_ids": [],
+      "evidence_note": "No submission or source assessment is attributed to this contributor in this snapshot."
+    },
+    {
+      "name": "SCOUT via Grok Bot",
+      "role": "Alternative explanations and missed evidence",
+      "status": "not_received",
+      "submitted_at": null,
+      "contribution": "",
+      "note": "No fresh 18 December contribution is included. The underlying model has not been verified.",
+      "provenance": {
+        "source": "Not included in this snapshot",
+        "url": null,
+        "note": ""
+      },
+      "source_ids": [],
+      "evidence_note": "No submission or source assessment is attributed to this contributor in this snapshot."
+    }
+  ],
+  "coverage": [
+    {
+      "name": "Selected primary public sources",
+      "status": "checked",
+      "checked_at": "2026-12-18T14:21:48Z",
+      "note": "Relevant public webpage text and manuscript sections were checked. Original publication dates are distinct from today's review date."
+    },
+    {
+      "name": "LinkedIn, Sales Navigator and approved groups",
+      "status": "not_checked",
+      "checked_at": null,
+      "note": "No fresh signed-in check in this publication. No qualified buyer or current assignment is inferred."
+    },
+    {
+      "name": "Approved Facebook pages",
+      "status": "not_checked",
+      "checked_at": null,
+      "note": "No fresh signed-in review for this snapshot."
+    },
+    {
+      "name": "Financial Times",
+      "status": "not_checked",
+      "checked_at": null,
+      "note": "No fresh subscriber article-body check in this snapshot."
+    },
+    {
+      "name": "The Times (UK)",
+      "status": "not_checked",
+      "checked_at": null,
+      "note": "No fresh subscriber article-body check in this snapshot."
+    },
+    {
+      "name": "The Telegraph",
+      "status": "not_checked",
+      "checked_at": null,
+      "note": "No fresh subscriber article-body check in this snapshot."
+    },
+    {
+      "name": "Daily Mail / MailOnline",
+      "status": "not_checked",
+      "checked_at": null,
+      "note": "No fresh subscriber article-body check in this snapshot."
+    },
+    {
+      "name": "Private correspondence and recordings",
+      "status": "not_checked",
+      "checked_at": null,
+      "note": "Private source material is not reproduced on this public site. This row describes the public snapshot, not the full private briefing."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cosy-terms",
+      "title": "Cosy Carpets: affiliate terms",
+      "url": "https://www.cosycarpets.co.uk/terms-and-conditions",
+      "published_date": null,
+      "checked_at": "2026-12-18T14:21:48Z"
+    },
+    {
+      "id": "broadland-faq",
+      "title": "Broadland Windows: guide prices and accurate quotations",
+      "url": "https://www.broadlandwindows.co.uk/frequently-asked-questions/",
+      "published_date": null,
+      "checked_at": "2026-12-18T14:21:48Z"
+    },
+    {
+      "id": "sanders-terms",
+      "title": "Sanders Coaches: hire terms and scope changes",
+      "url": "https://www.sanderscoaches.com/private-hire-terms-conditions",
+      "published_date": null,
+      "checked_at": "2026-12-18T14:21:48Z"
+    },
+    {
+      "id": "google-leads",
+      "title": "Google Ads: qualified and converted leads",
+      "url": "https://support.google.com/google-ads/answer/11459091",
+      "published_date": null,
+      "checked_at": "2026-12-18T14:21:48Z"
+    },
+    {
+      "id": "ai-ad-paper",
+      "title": "AI in disguise: advertising performance manuscript",
+      "url": "https://business.columbia.edu/sites/default/files-efs/citation_file_upload/ssrn-5096969.pdf",
+      "published_date": "2025-01-14",
+      "checked_at": "2026-12-18T14:21:48Z"
+    }
+  ]
+}
