@@ -1,235 +1,412 @@
 {
   "schema_version": 1,
   "status": "published",
-  "briefing_date": "2026-12-18",
-  "published_at": "2026-12-18T17:26:19Z",
+  "briefing_date": "2026-12-19",
+  "published_at": "2026-12-19T08:42:34Z",
   "timezone": "Europe/London",
   "publication": {
-    "method": "manual",
+    "method": "scheduled",
     "scheduled_run_verified_at": null
   },
-  "summary": "Follow an enquiry through to a completed sale. Today's public evidence supports a practical research question about avoidable clarification and staff effort. It does not establish a paying customer, a new contract or a defensible USP.",
+  "summary": "A January consultancy brief has a firm travel requirement. Norfolk grant applications are paused. For businesses selling experiences, separate calls that complete a booking from calls that correct an expectation.",
   "priorities": [
     {
-      "title": "Map one referral from enquiry to payment",
-      "why": "Cosy Carpets' public affiliate terms require referral information before order confirmation, followed by a qualifying order that is fitted and paid. This is an example of information passing between stages, not evidence that the business has a problem or needs help.",
-      "next_action": "Spend 20 minutes listing the information required at enquiry, quotation, fitting and payment. Establish which scheme applies before comparing it with another promotion.",
+      "title": "Check the London requirement first",
+      "why": "A live freelance communications brief specifies two days on site each week. The estimated day rate is only one part of the decision.",
+      "next_action": "Confirm attendance, weekly volume and the January start before preparing a pitch.",
       "source_ids": [
-        "cosy-terms"
+        "job",
+        "open"
       ]
     },
     {
-      "title": "Separate avoidable work from legitimate changes",
-      "why": "Broadland Windows distinguishes guide prices from accurate quotations. Sanders Coaches allows extra charges for additional time or mileage. A changed quote can therefore reflect a changed requirement rather than a broken process.",
-      "next_action": "Use one hypothetical promotion to compare what marketing, sales and operations would tell the same customer. Count a correction as avoidable only after checking that the offer, eligibility and scope stayed the same.",
+      "title": "Check the local funding route before costing a course",
+      "why": "Broadland and South Norfolk intend to reopen applications in early January. Approval and reimbursement take time.",
+      "next_action": "Check current capacity, eligible costs, quotation requirements and who selects the trainer.",
       "source_ids": [
-        "broadland-faq",
-        "sanders-terms"
+        "grant",
+        "sng",
+        "aug"
       ]
     },
     {
-      "title": "Measure completed outcomes and handling effort",
-      "why": "Google Ads distinguishes qualified leads from converted leads, and a converted lead can mean a chosen step rather than a completed sale. A January 2025 AI advertising manuscript found click-rate benefits for some images but no statistically significant purchase-conversion effect in the subset examined. The study did not establish a profit effect.",
-      "next_action": "Review ten consecutive enquiries from one campaign, with the business's permission. Record the promise, information captured, changes, completed outcome, avoidable handling time and cash costs. Compare simpler fixes before proposing paid support.",
+      "title": "Ask what the call achieved",
+      "why": "A customer can call because the process requires it. Counting every call as a failure can penalise a good service.",
+      "next_action": "Compare the advertised promise with the receipt and the booking options for one type of voucher.",
       "source_ids": [
-        "google-leads",
-        "ai-ad-paper"
+        "asa",
+        "gift",
+        "redeem"
       ]
     }
   ],
   "social": [
     {
-      "title": "What happens after the enquiry?",
+      "title": "What did the customer think they bought?",
       "platform": "LinkedIn",
-      "draft": "100 enquiries can look better than 60.\n\nUntil you follow them through the business.\n\nImagine two campaigns, each costing £1,000.\n\nCampaign A generates 100 enquiries, six sales and 25 hours of staff time.\n\nCampaign B generates 60 enquiries, nine sales and 12 hours of staff time.\n\nThe first has the cheaper enquiry. The second has the lower advertising cost per sale and takes less staff time.\n\nThese are hypothetical figures. We still need margins and delivery costs before saying which campaign is more profitable.\n\nBut they show why the marketing report is only part of the picture.\n\nWhat did customers expect? How much clarification was needed? What work did the enquiry create for everyone else?\n\nAt Resourcefulness, I'm exploring what happens between the advert and the completed sale.\n\nWhat do you measure once the enquiry arrives?",
-      "audience": "SME owners and marketing managers",
-      "purpose": "Open a conversation about the work an enquiry creates.",
+      "audience": "Owners and marketing leads at visitor attractions and experience businesses",
+      "purpose": "Find out how teams distinguish booking calls from corrections.",
+      "draft": "Hypothetical example. Two attractions each sell 100 gift vouchers.\n\nOne takes 20 calls asking “Is my date booked?” The other takes five. At six minutes a call, that’s 90 minutes apart.\n\nI’d listen to the answer before rewriting the advert.\n\n“Let’s choose a date” might be exactly how the booking works. “Sorry, that date was never reserved” is a different conversation.\n\nPut the advert, the receipt and the booking screen side by side. Do they tell the same story?\n\nWhich calls would you want to keep?",
       "review_status": "draft",
       "source_ids": [],
+      "evidence_note": "Original hypothetical example. All figures are illustrative, not client results.",
       "asset": {
-        "url": "campaign_comparison_illustrative_1200.png",
-        "alt_text": "Hypothetical campaigns, both costing £1,000. Campaign A: 100 enquiries, six sales and 25 staff hours. Campaign B: 60 enquiries, nine sales and 12 staff hours. Each metric has its own scale.",
-        "note": "Original illustrative chart, not client results. Profit also depends on margins and delivery costs."
-      },
-      "evidence_note": "Original hypothetical example. The campaign numbers are illustrative and are not measured client results."
+        "url": "voucher-enquiries-2026-12-19.png",
+        "alt_text": "Two hypothetical businesses each sell 100 gift vouchers. At six minutes a call, 20 date enquiries take 120 minutes and five take 30 minutes. The 90-minute difference is unexplained.",
+        "note": "Original illustration. The time difference is not a cash saving."
+      }
     },
     {
-      "title": "What would you measure after an enquiry?",
+      "title": "A voucher or a booking?",
       "platform": "Facebook",
-      "draft": "If you run a small business, would you rather receive 100 enquiries or 60?\n\nIt depends on what happens next.\n\nHere's a made-up example. Two campaigns each cost £1,000:\n\n• 100 enquiries lead to six sales and 25 hours of staff time.\n• 60 enquiries lead to nine sales and 12 hours of staff time.\n\nThe cheaper enquiry isn't automatically the better result. We still need to know the margins and delivery costs to compare profit.\n\nI'm interested in the work that comes after the advert: answering questions, explaining the offer, preparing quotes and correcting expectations.\n\nDo you track that time in your business? Or does it disappear into an already busy week?\n\nResourcefulness\nThe right resources. Used better.\n\nIllustrative figures, not client results.",
-      "audience": "Local business owners",
-      "purpose": "Invite discussion about handling effort without claiming achieved savings.",
+      "audience": "Norfolk businesses selling experience gifts",
+      "purpose": "Invite examples of wording that helps gift recipients.",
+      "draft": "Imagine opening a gift voucher on Christmas morning. You can see what you’re doing. Can you tell whether a date is booked?\n\nIf you sell experiences, try handing a sample voucher to someone who hasn’t seen your website. Ask them what they’d do next.\n\nA phone call might be part of the treat. Having to ring twice because the instructions disagree probably isn’t.\n\nWhat’s the one line you’d want on the voucher?\n\nThis is a made-up example.",
       "review_status": "draft",
       "source_ids": [],
+      "evidence_note": "Original hypothetical example. All figures are illustrative, not client results.",
       "asset": {
-        "url": "campaign_comparison_illustrative_1200.png",
-        "alt_text": "Two hypothetical campaigns compare enquiries, completed sales and staff time. Figures are illustrative.",
-        "note": "Original hypothetical example. No client data or private group discussion is used."
-      },
-      "evidence_note": "Original hypothetical example. The campaign numbers are illustrative and are not measured client results."
+        "url": "voucher-enquiries-2026-12-19.png",
+        "alt_text": "Two hypothetical businesses each sell 100 gift vouchers. At six minutes a call, 20 date enquiries take 120 minutes and five take 30 minutes. The 90-minute difference is unexplained.",
+        "note": "Original illustration. The time difference is not a cash saving."
+      }
     }
   ],
-  "prospects": [],
-  "opportunities": [],
+  "prospects": [
+    {
+      "name": "North Norfolk Railway",
+      "location": "North Norfolk",
+      "signal": "The gift voucher page carries a 25 November 2026 timestamp. It anticipates 2027 dining and driver dates by year end. Redemption instructions distinguish two code formats.",
+      "fit": "A local example of the difference between buying a gift and choosing a date. No fault, buying need or budget established.",
+      "qualification": "candidate",
+      "next_action": "Use the published process as a comparison. A required phone booking belongs in a separate category from a correction.",
+      "outreach_draft": "",
+      "source_ids": [
+        "gift",
+        "redeem"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "title": "Freelance change and communications consultant",
+      "organisation": "Project Blackbook",
+      "scope": "January 2027, three months or more supporting a pharmaceutical Gemini rollout. Event logistics, staff guides, slides and internal communications. Two days on site in London each week.",
+      "rate": "Estimated £360 to £500 per day. Advertised outside IR35.",
+      "deadline": "No closing date shown. Check the start date as the form also says as soon as possible.",
+      "fit": "Suitable for an independent consultant with evidence of communications and event delivery. This is an advertised brief, not a confirmed engagement.",
+      "next_action": "Check attendance, dates, fee, expenses and preparation time. Draft for review only.",
+      "response_draft": "Hello, I’m interested in the communications work on the Gemini rollout, particularly turning use cases into short guides for staff. Is the January start still open, how many days a week do you need, and are both London days fixed every week? I’d like to check the practical fit before submitting a proposal.",
+      "source_ids": [
+        "job",
+        "open"
+      ]
+    }
+  ],
   "direction": [
     {
-      "title": "Test the cost of avoidable clarification",
-      "hypothesis": "Some businesses may have recurring, costly clarification or correction between marketing, sales and delivery. An independent commercial review might be useful, but demand and willingness to pay remain unproven.",
-      "evidence": "Public terms and measurement tools show that the journey has several stages. They do not establish avoidable loss in any named business. AI-generated advertising is one possible contributor; ordinary marketing and process problems may explain the same issue.",
-      "counterargument": "A competent agency or sales manager may already do this. A clearer promotion, script or corrected field could solve the problem without recurring consultancy.",
-      "next_test": "Seek permission to examine a small set of real enquiries. Establish frequency, avoidable effort and the value of existing fixes before testing a paid intervention. Stop or revise the proposition if the problem is occasional or cheaply solved.",
+      "title": "How much work follows a click?",
+      "hypothesis": "An experience operator could learn more by tracing an offer to redemption than by asking whether the advert looks machine-made.",
+      "evidence": "A 16 December ASA ruling examined what pre-booking meant to a consumer. Separately, a 14 December marketing study found no detectable average click disadvantage for AI images across 4,633 comparable ads. The related working paper is not a second independent result.",
+      "counterargument": "A click is not a completed booking. Extra calls can reflect necessary steps, availability or good service. Neither source establishes AI caused a service problem.",
+      "next_test": "With permission, compare ten similar purchases before and after a single wording change. Track necessary calls, corrections, repeat contacts, refunds, redemptions and handling time. Reject a change that cuts calls but reduces redemption.",
       "source_ids": [
-        "cosy-terms",
-        "broadland-faq",
-        "sanders-terms",
-        "google-leads",
-        "ai-ad-paper"
+        "asa",
+        "paper",
+        "wp",
+        "redeem"
+      ]
+    },
+    {
+      "title": "Would a private team day add anything?",
+      "hypothesis": "A Norfolk business might value a session where managers, marketing and bookings staff agree what happens when a customer requests an unavailable date.",
+      "evidence": "Broadland lists external advice and specialist training. It covers 50% of eligible expenditure up to £5,000, subject to approval. A provider case study or a published course price is a comparison, not proof of outcomes.",
+      "counterargument": "A free course, a booking system change or one line of clearer copy may solve the problem. TechFirst Local has separate implementation conditions. No entitlement to supply funded work is established.",
+      "next_test": "Ask which repeat problem needs the whole team. Confirm the buyer meets district, trading history and previous grant conditions. Obtain written approval before incurring expenditure.",
+      "source_ids": [
+        "grant",
+        "courses",
+        "examples",
+        "nb",
+        "results",
+        "tech"
+      ]
+    },
+    {
+      "title": "Do public course dates indicate freelance workload?",
+      "hypothesis": "An advertised tutor opening may lead to occasional paid delivery for a specialist with practical marketing skills.",
+      "evidence": "Media Training lists hands-on teaching, in person and online. Its core marketing course has a February 2027 date. The advert asks for London commuting distance.",
+      "counterargument": "A timetable does not establish unallocated days, an individual fee or permission for remote-only teaching.",
+      "next_test": "Confirm the specific teaching need, realistic volume, pay and preparation terms before designing a demo.",
+      "source_ids": [
+        "tutor",
+        "org",
+        "training"
       ]
     }
   ],
   "contributors": [
     {
       "name": "ChatGPT Work",
-      "role": "Editor and public-source review",
+      "role": "Research and editorial review",
       "status": "complete",
-      "submitted_at": "2026-12-18T14:21:48Z",
-      "contribution": "Selected findings from the 18 December briefing, checked the linked primary sources, separated research examples from prospects and prepared the two draft posts.",
-      "note": "Manually prepared publication. Scheduled delivery to this website has not yet been verified.",
+      "submitted_at": "2026-12-19T08:42:07Z",
+      "contribution": "Compared contract terms, council conditions, marketing research and a local voucher process. Separated routine booking calls from possible corrections.",
+      "note": "Public evidence and original hypotheses only.",
       "provenance": {
-        "source": "Current Work session",
-        "url": null,
-        "note": "Public sources are linked below."
+        "source": "Daily editorial review",
+        "url": "",
+        "note": "Checked the underlying public pages and limited the study claims to accessible abstracts."
       },
       "source_ids": [
-        "cosy-terms",
-        "broadland-faq",
-        "sanders-terms",
-        "google-leads",
-        "ai-ad-paper"
+        "job",
+        "grant",
+        "asa",
+        "paper",
+        "redeem"
       ]
     },
     {
       "name": "Claude",
-      "role": "Independent commercial challenge",
+      "role": "Commercial challenge",
       "status": "complete",
-      "submitted_at": "2026-12-18T16:31:00Z",
-      "contribution": "Questioned whether small firms would pay for a recurring retainer, suggested checking whether local business grants can support bought-in advice, and challenged regulatory risk as the main reason to buy. Proposed asking prospects about current AI spending and experience of advice grants.",
-      "note": "Fresh contribution received in a manually triggered cloud test. Daily task active at 07:45 Europe/London, with recurring Notion updates approved. Its research claims remain subject to Work's source review. The first timed run is not yet verified.",
+      "submitted_at": "2026-12-19T07:48:00Z",
+      "contribution": "Check likely teaching days and fees before investing in a demonstration. Free council courses can compete with private training. How external tutors are appointed deserves a separate enquiry.",
+      "note": "The council describes a pause. Remaining funds and future bookings are unknown.",
       "provenance": {
-        "source": "Claude daily contribution task, manually triggered",
-        "url": null,
-        "note": "Original response saved to its private Notion contribution page and independently read by Work. No private source content is reproduced here."
+        "source": "Dated editorial contribution reviewed by Work",
+        "url": "",
+        "note": "Public-source points independently checked. No private submission link included."
       },
-      "source_ids": [],
-      "evidence_note": "A summary of the actual Claude response. Receiving a submission does not independently validate every research claim in it."
+      "source_ids": [
+        "courses",
+        "examples",
+        "grant",
+        "training",
+        "tutor"
+      ]
     },
     {
       "name": "SCOUT via Grok Bot",
-      "role": "Alternative explanations and missed evidence",
+      "role": "Additional research",
       "status": "not_received",
       "submitted_at": null,
       "contribution": "",
-      "note": "No fresh 18 December contribution is included. The underlying model has not been verified.",
+      "note": "No fresh dated contribution received for this edition. Underlying model unverified.",
       "provenance": {
-        "source": "Not included in this snapshot",
-        "url": null,
-        "note": ""
+        "source": "Editorial check",
+        "url": "",
+        "note": "No contribution attributed."
       },
-      "source_ids": [],
-      "evidence_note": "No submission or source assessment is attributed to this contributor in this snapshot."
+      "source_ids": []
     }
   ],
   "coverage": [
     {
-      "name": "Selected primary public sources",
+      "name": "Council and programme pages",
       "status": "checked",
-      "checked_at": "2026-12-18T14:21:48Z",
-      "note": "Relevant public webpage text and manuscript sections were checked. Original publication dates are distinct from today's review date."
+      "note": "Read current district rules, case studies, free training and regional implementation terms. Capacity unconfirmed.",
+      "checked_at": "2026-12-19T08:42:07Z"
     },
     {
-      "name": "LinkedIn, Sales Navigator and approved groups",
-      "status": "not_checked",
-      "checked_at": null,
-      "note": "No fresh signed-in check in this publication. No qualified buyer or current assignment is inferred."
+      "name": "Public contract and teaching adverts",
+      "status": "checked",
+      "note": "Read role descriptions and provider material. No allocation of work inferred.",
+      "checked_at": "2026-12-19T08:42:07Z"
     },
     {
-      "name": "Approved Facebook pages",
-      "status": "not_checked",
-      "checked_at": null,
-      "note": "No fresh signed-in review for this snapshot."
+      "name": "Public local evidence and ASA",
+      "status": "checked",
+      "note": "Read voucher and redemption pages and the full ruling.",
+      "checked_at": "2026-12-19T08:42:07Z"
+    },
+    {
+      "name": "Marketing research",
+      "status": "partial",
+      "note": "Published abstract and related working paper summary only.",
+      "checked_at": "2026-12-19T08:42:07Z"
+    },
+    {
+      "name": "Competitor activity and procurement",
+      "status": "partial",
+      "note": "Provider pricing and results read. Public LinkedIn profiles unavailable. Local tender portal coverage incomplete.",
+      "checked_at": "2026-12-19T08:42:07Z"
+    },
+    {
+      "name": "Business mail, workspace and recording index",
+      "status": "checked",
+      "note": "Reviewed privately. Recording review limited to titles and dates. No private evidence published.",
+      "checked_at": "2026-12-19T08:42:07Z"
+    },
+    {
+      "name": "LinkedIn, Sales Navigator and Partners in Change",
+      "status": "unavailable",
+      "note": "Intended signed-in browser connection unavailable. No messages, group feed or alerts read. Public recruitment adverts checked separately.",
+      "checked_at": "2026-12-19T08:42:07Z"
+    },
+    {
+      "name": "Facebook",
+      "status": "unavailable",
+      "note": "No signed-in access to the four selected pages or the business feed.",
+      "checked_at": "2026-12-19T08:42:07Z"
+    },
+    {
+      "name": "WhatsApp",
+      "status": "unavailable",
+      "note": "Neither selected group was read.",
+      "checked_at": "2026-12-19T08:42:07Z"
     },
     {
       "name": "Financial Times",
-      "status": "not_checked",
-      "checked_at": null,
-      "note": "No fresh subscriber article-body check in this snapshot."
+      "status": "unavailable",
+      "note": "No signed-in browser connection. No article bodies read.",
+      "checked_at": "2026-12-19T08:42:07Z"
     },
     {
-      "name": "The Times (UK)",
-      "status": "not_checked",
-      "checked_at": null,
-      "note": "No fresh subscriber article-body check in this snapshot."
+      "name": "The Times UK",
+      "status": "unavailable",
+      "note": "No signed-in browser connection. No article bodies read.",
+      "checked_at": "2026-12-19T08:42:07Z"
     },
     {
       "name": "The Telegraph",
-      "status": "not_checked",
-      "checked_at": null,
-      "note": "No fresh subscriber article-body check in this snapshot."
+      "status": "unavailable",
+      "note": "No signed-in browser connection. No article bodies read.",
+      "checked_at": "2026-12-19T08:42:07Z"
     },
     {
       "name": "Daily Mail / MailOnline",
-      "status": "not_checked",
-      "checked_at": null,
-      "note": "No fresh subscriber article-body check in this snapshot."
-    },
-    {
-      "name": "Private correspondence and recordings",
-      "status": "not_checked",
-      "checked_at": null,
-      "note": "Private source material is not reproduced on this public site. This row describes the public snapshot, not the full private briefing."
-    },
-    {
-      "name": "Claude contribution delivery",
-      "status": "checked",
-      "checked_at": "2026-12-18T17:26:19Z",
-      "note": "Work independently read the fresh manual test submission in Notion and verified the saved 07:45 cloud task and recurring Notion permission. Timed execution remains unverified."
+      "status": "unavailable",
+      "note": "No signed-in browser connection. No article bodies read.",
+      "checked_at": "2026-12-19T08:42:07Z"
     }
   ],
   "sources": [
     {
-      "id": "cosy-terms",
-      "title": "Cosy Carpets: affiliate terms",
-      "url": "https://www.cosycarpets.co.uk/terms-and-conditions",
+      "id": "grant",
+      "title": "Broadland Development Grant",
+      "url": "https://www.southnorfolkandbroadland.gov.uk/business/broadland-business-builder-programme/development-grant",
       "published_date": null,
-      "checked_at": "2026-12-18T14:21:48Z"
+      "checked_at": "2026-12-19T08:36:53Z"
     },
     {
-      "id": "broadland-faq",
-      "title": "Broadland Windows: guide prices and accurate quotations",
-      "url": "https://www.broadlandwindows.co.uk/frequently-asked-questions/",
-      "published_date": null,
-      "checked_at": "2026-12-18T14:21:48Z"
+      "id": "aug",
+      "title": "Business Builder funding announcement",
+      "url": "https://www.southnorfolkandbroadland.gov.uk/news/council-launches-new-two-year-funding-package-to-help-local-businesses-start-grow-and-thrive",
+      "published_date": "2026-08-12",
+      "checked_at": "2026-12-19T08:36:53Z"
     },
     {
-      "id": "sanders-terms",
-      "title": "Sanders Coaches: hire terms and scope changes",
-      "url": "https://www.sanderscoaches.com/private-hire-terms-conditions",
+      "id": "courses",
+      "title": "Broadland Business Builder provision",
+      "url": "https://www.southnorfolkandbroadland.gov.uk/business/broadland-business-builder-programme",
       "published_date": null,
-      "checked_at": "2026-12-18T14:21:48Z"
+      "checked_at": "2026-12-19T08:36:53Z"
     },
     {
-      "id": "google-leads",
-      "title": "Google Ads: qualified and converted leads",
-      "url": "https://support.google.com/google-ads/answer/11459091",
+      "id": "examples",
+      "title": "Broadland case studies",
+      "url": "https://www.southnorfolkandbroadland.gov.uk/business/broadland-business-builder-programme/broadland-business-builder-case-studies",
       "published_date": null,
-      "checked_at": "2026-12-18T14:21:48Z"
+      "checked_at": "2026-12-19T08:36:53Z"
     },
     {
-      "id": "ai-ad-paper",
-      "title": "AI in disguise: advertising performance manuscript",
-      "url": "https://business.columbia.edu/sites/default/files-efs/citation_file_upload/ssrn-5096969.pdf",
-      "published_date": "2025-01-14",
-      "checked_at": "2026-12-18T14:21:48Z"
+      "id": "tech",
+      "title": "TechFirst Local regional terms",
+      "url": "https://techeducators.co.uk/business/techfirst-local",
+      "published_date": null,
+      "checked_at": "2026-12-19T08:36:53Z"
+    },
+    {
+      "id": "job",
+      "title": "Project Blackbook | Change and Communications Consultant, 17040407",
+      "url": "https://join.com/companies/projectblackbook/17040407-change-and-communications-consultant-ai-adoption-contract-role",
+      "published_date": null,
+      "checked_at": "2026-12-19T08:36:53Z"
+    },
+    {
+      "id": "open",
+      "title": "Project Blackbook | Open positions",
+      "url": "https://join.com/companies/projectblackbook",
+      "published_date": null,
+      "checked_at": "2026-12-19T08:36:53Z"
+    },
+    {
+      "id": "tutor",
+      "title": "Media Training | Freelance AI Skills Tutor",
+      "url": "https://uk.linkedin.com/jobs/view/freelance-ai-skills-tutor-at-media-training-ltd-4497674162",
+      "published_date": null,
+      "checked_at": "2026-12-19T08:36:53Z"
+    },
+    {
+      "id": "training",
+      "title": "Media Training | AI for Marketing timetable",
+      "url": "https://mediatraining.ltd.uk/courses/ai-for-marketing-courses",
+      "published_date": null,
+      "checked_at": "2026-12-19T08:36:53Z"
+    },
+    {
+      "id": "asa",
+      "title": "ASA ruling on Q-Park Ltd",
+      "url": "https://www.asa.org.uk/rulings/q-park-ltd.html",
+      "published_date": "2026-12-16",
+      "checked_at": "2026-12-19T08:36:53Z"
+    },
+    {
+      "id": "gift",
+      "title": "North Norfolk Railway | Gift vouchers, page timestamp 25 November",
+      "url": "https://nnrailway.co.uk/portfolio-items/gift-vouchers/",
+      "published_date": null,
+      "checked_at": "2026-12-19T08:36:53Z"
+    },
+    {
+      "id": "redeem",
+      "title": "North Norfolk Railway | Redeeming a gift voucher",
+      "url": "https://nnrailway.co.uk/redeeming-a-gift-voucher/",
+      "published_date": null,
+      "checked_at": "2026-12-19T08:36:53Z"
+    },
+    {
+      "id": "paper",
+      "title": "Exner and colleagues | AI in Disguise, Marketing Science abstract",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2025.0547",
+      "published_date": "2026-12-14",
+      "checked_at": "2026-12-19T08:36:53Z"
+    },
+    {
+      "id": "wp",
+      "title": "Columbia Business School | AI in Disguise, working paper citation",
+      "url": "https://business.columbia.edu/faculty/research/ai-disguise-how-ai-generated-ads-visual-cues-shape-consumer-perception-and",
+      "published_date": "2026-12-18",
+      "checked_at": "2026-12-19T08:36:53Z"
+    },
+    {
+      "id": "nb",
+      "title": "Nielsen & Brown | Training and pricing",
+      "url": "https://nielsenandbrown.com/pricing",
+      "published_date": null,
+      "checked_at": "2026-12-19T08:36:53Z"
+    },
+    {
+      "id": "results",
+      "title": "Nielsen & Brown | Client results",
+      "url": "https://nielsenandbrown.com/results",
+      "published_date": null,
+      "checked_at": "2026-12-19T08:36:53Z"
+    },
+    {
+      "id": "sng",
+      "title": "South Norfolk Development Grant",
+      "url": "https://www.southnorfolkandbroadland.gov.uk/business/south-norfolk-business-builder-programme/south-norfolk-development-grant-support",
+      "published_date": null,
+      "checked_at": "2026-12-19T08:36:53Z"
+    },
+    {
+      "id": "org",
+      "title": "Media Training | Trainer opportunities",
+      "url": "https://mediatraining.ltd.uk/trainer-opportunities",
+      "published_date": null,
+      "checked_at": "2026-12-19T08:36:53Z"
     }
   ]
 }
