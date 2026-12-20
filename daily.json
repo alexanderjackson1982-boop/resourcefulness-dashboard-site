@@ -1,147 +1,140 @@
 {
   "schema_version": 1,
   "status": "published",
-  "briefing_date": "2026-12-19",
-  "published_at": "2026-12-19T08:42:34Z",
+  "briefing_date": "2026-12-20",
+  "published_at": "2026-12-20T08:34:14Z",
   "timezone": "Europe/London",
   "publication": {
     "method": "scheduled",
-    "scheduled_run_verified_at": null
+    "scheduled_run_verified_at": "2026-12-19T08:44:00Z"
   },
-  "summary": "A January consultancy brief has a firm travel requirement. Norfolk grant applications are paused. For businesses selling experiences, separate calls that complete a booking from calls that correct an expectation.",
+  "summary": "Before buying more advertising, check whether a customer can get the answer needed to place an order. Norfolk Christmas deadlines illustrate why ordering, dispatch and collection need separate answers.",
   "priorities": [
     {
-      "title": "Check the London requirement first",
-      "why": "A live freelance communications brief specifies two days on site each week. The estimated day rate is only one part of the decision.",
-      "next_action": "Confirm attendance, weekly volume and the January start before preparing a pitch.",
+      "title": "Find the question that decides the sale",
+      "why": "One Norfolk farm lists different order deadlines for courier delivery and collection. Another supplier distinguishes dispatch from Christmas arrival. Both examples show how the customer’s decision depends on the route.",
+      "next_action": "Ask a colleague to answer a time-sensitive enquiry from the published information. Check what is confirmed, what depends on stock and who can resolve an exception.",
       "source_ids": [
-        "job",
-        "open"
+        "farm",
+        "dispatch"
       ]
     },
     {
-      "title": "Check the local funding route before costing a course",
-      "why": "Broadland and South Norfolk intend to reopen applications in early January. Approval and reimbursement take time.",
-      "next_action": "Check current capacity, eligible costs, quotation requirements and who selects the trainer.",
+      "title": "Check what a whole team needs to decide",
+      "why": "A funded regional series limits initial attendance to one person per firm. A council provider also offers tailored sessions. A private format is a weak distinction on its own.",
+      "next_action": "Identify one decision a trained colleague cannot settle alone before designing a team workshop.",
       "source_ids": [
-        "grant",
-        "sng",
-        "aug"
-      ]
-    },
-    {
-      "title": "Ask what the call achieved",
-      "why": "A customer can call because the process requires it. Counting every call as a failure can penalise a good service.",
-      "next_action": "Compare the advertised promise with the receipt and the booking options for one type of voucher.",
-      "source_ids": [
-        "asa",
-        "gift",
-        "redeem"
+        "jan",
+        "feb",
+        "custom",
+        "course"
       ]
     }
   ],
   "social": [
     {
-      "title": "What did the customer think they bought?",
+      "title": "What did the chatbot replace?",
       "platform": "LinkedIn",
-      "audience": "Owners and marketing leads at visitor attractions and experience businesses",
-      "purpose": "Find out how teams distinguish booking calls from corrections.",
-      "draft": "Hypothetical example. Two attractions each sell 100 gift vouchers.\n\nOne takes 20 calls asking “Is my date booked?” The other takes five. At six minutes a call, that’s 90 minutes apart.\n\nI’d listen to the answer before rewriting the advert.\n\n“Let’s choose a date” might be exactly how the booking works. “Sorry, that date was never reserved” is a different conversation.\n\nPut the advert, the receipt and the booking screen side by side. Do they tell the same story?\n\nWhich calls would you want to keep?",
+      "audience": "Owners and commercial directors of businesses selling online",
+      "purpose": "Ask what the customer could do before the technology changed.",
+      "draft": "A 16.3% sales increase sounds like a good reason to buy a chatbot.\n\nThen you read what the other customers got.\n\nIn one online retail experiment, they were told live help was unavailable. The test tells us something useful about answering questions before a sale. It doesn’t tell us to replace a good sales team.\n\nThe same researchers found no clear sales effect from rewriting Google ad titles with AI.\n\nBefore spending more on copy, I’d ask the people answering enquiries one question.\n\nWhat do customers still need to know before they can say yes?\n\nFrom Fang and colleagues, CESifo Working Paper 12201, Table 4, 16 June 2026.",
       "review_status": "draft",
-      "source_ids": [],
-      "evidence_note": "Original hypothetical example. All figures are illustrative, not client results.",
+      "source_ids": [
+        "paper",
+        "pdf"
+      ],
+      "evidence_note": "Measured estimates from separate tests at one retailer. No client results or local forecasts.",
       "asset": {
-        "url": "voucher-enquiries-2026-12-19.png",
-        "alt_text": "Two hypothetical businesses each sell 100 gift vouchers. At six minutes a call, 20 date enquiries take 120 minutes and five take 30 minutes. The 90-minute difference is unexplained.",
-        "note": "Original illustration. The time difference is not a cash saving."
+        "url": "retail-sales-2026-12-20.png",
+        "alt_text": "Sales estimates from one online retailer. Pre-sale chatbot +16.3% versus no live help, search refinement +2.9%, descriptions +2.1%. Push messages +1.6% and Google ad titles −4.5% were statistically inconclusive.",
+        "note": "Original chart of Table 4. Estimates use different control groups. Grey bars are inconclusive."
       }
     },
     {
-      "title": "A voucher or a booking?",
+      "title": "Can it get here by Friday?",
       "platform": "Facebook",
-      "audience": "Norfolk businesses selling experience gifts",
-      "purpose": "Invite examples of wording that helps gift recipients.",
-      "draft": "Imagine opening a gift voucher on Christmas morning. You can see what you’re doing. Can you tell whether a date is booked?\n\nIf you sell experiences, try handing a sample voucher to someone who hasn’t seen your website. Ask them what they’d do next.\n\nA phone call might be part of the treat. Having to ring twice because the instructions disagree probably isn’t.\n\nWhat’s the one line you’d want on the voucher?\n\nThis is a made-up example.",
+      "audience": "Norfolk businesses taking Christmas orders",
+      "purpose": "Prompt a quick check of the difference between dispatch and arrival.",
+      "draft": "Imagine a customer asking, “Can I have it by Friday?”\n\n“We can post it on Thursday” sounds helpful. But they still don’t know whether to order.\n\nIf you sell locally, try asking someone to find the last delivery date, the last collection date and what happens if stock runs out.\n\nCan they work it out before paying?\n\nA made-up example for the Christmas rush. What question do your customers ask most often?",
       "review_status": "draft",
-      "source_ids": [],
-      "evidence_note": "Original hypothetical example. All figures are illustrative, not client results.",
-      "asset": {
-        "url": "voucher-enquiries-2026-12-19.png",
-        "alt_text": "Two hypothetical businesses each sell 100 gift vouchers. At six minutes a call, 20 date enquiries take 120 minutes and five take 30 minutes. The 90-minute difference is unexplained.",
-        "note": "Original illustration. The time difference is not a cash saving."
-      }
+      "source_ids": [
+        "farm",
+        "dispatch"
+      ],
+      "evidence_note": "Fictional customer exchange. No client result or service fault implied."
     }
   ],
   "prospects": [
     {
-      "name": "North Norfolk Railway",
-      "location": "North Norfolk",
-      "signal": "The gift voucher page carries a 25 November 2026 timestamp. It anticipates 2027 dining and driver dates by year end. Redemption instructions distinguish two code formats.",
-      "fit": "A local example of the difference between buying a gift and choosing a date. No fault, buying need or budget established.",
+      "name": "Morton’s Farm",
+      "location": "Skeyton, Norfolk",
       "qualification": "candidate",
-      "next_action": "Use the published process as a comparison. A required phone booking belongs in a separate category from a correction.",
+      "signal": "Its Christmas 2026 FAQ gives 18 December for courier orders and 20 December for collection orders, subject to availability. Collection itself is 23 or 24 December.",
+      "fit": "Public example of how stock and deadlines affect the answer a customer needs. No service failure, buyer or budget identified.",
+      "next_action": "Use as a desk comparison for distinguishing order and collection dates. No outreach recommended.",
       "outreach_draft": "",
       "source_ids": [
-        "gift",
-        "redeem"
+        "farm"
       ]
-    }
-  ],
-  "opportunities": [
+    },
     {
-      "title": "Freelance change and communications consultant",
-      "organisation": "Project Blackbook",
-      "scope": "January 2027, three months or more supporting a pharmaceutical Gemini rollout. Event logistics, staff guides, slides and internal communications. Two days on site in London each week.",
-      "rate": "Estimated £360 to £500 per day. Advertised outside IR35.",
-      "deadline": "No closing date shown. Check the start date as the form also says as soon as possible.",
-      "fit": "Suitable for an independent consultant with evidence of communications and event delivery. This is an advertised brief, not a confirmed engagement.",
-      "next_action": "Check attendance, dates, fee, expenses and preparation time. Draft for review only.",
-      "response_draft": "Hello, I’m interested in the communications work on the Gemini rollout, particularly turning use cases into short guides for staff. Is the January start still open, how many days a week do you need, and are both London days fixed every week? I’d like to check the practical fit before submitting a proposal.",
+      "name": "Ben Burgess",
+      "location": "Norfolk",
+      "qualification": "candidate",
+      "signal": "The 15 December notice distinguishes the recommended 18 December order cut-off from dispatch until 1pm on 23 December. Christmas arrival is not guaranteed after the recommended cut-off.",
+      "fit": "Useful example of a conditional delivery promise. No buying need established.",
+      "next_action": "Compare a dispatch question with a request for a guaranteed arrival date.",
+      "outreach_draft": "",
       "source_ids": [
-        "job",
-        "open"
+        "dispatch"
       ]
     }
   ],
+  "opportunities": [],
   "direction": [
     {
-      "title": "How much work follows a click?",
-      "hypothesis": "An experience operator could learn more by tracing an offer to redemption than by asking whether the advert looks machine-made.",
-      "evidence": "A 16 December ASA ruling examined what pre-booking meant to a consumer. Separately, a 14 December marketing study found no detectable average click disadvantage for AI images across 4,633 comparable ads. The related working paper is not a second independent result.",
-      "counterargument": "A click is not a completed booking. Extra calls can reflect necessary steps, availability or good service. Neither source establishes AI caused a service problem.",
-      "next_test": "With permission, compare ten similar purchases before and after a single wording change. Track necessary calls, corrections, repeat contacts, refunds, redemptions and handling time. Reject a change that cuts calls but reduces redemption.",
+      "title": "Test help before purchase alongside advertising",
+      "hypothesis": "A retailer could gain more from resolving a specific pre-sale uncertainty than from generating more advertising variants.",
+      "evidence": "In a 16 June working paper the chatbot comparison was against no live assistance. Search refinement and descriptions also showed sales gains. Push messages and Google ad titles had inconclusive sales estimates. The outcomes reported for returns and ratings did not deteriorate.",
+      "counterargument": "Different trials at one large online retailer do not rank investments for a Norfolk firm. A stock problem, late order or simple wording change may explain the issue.",
+      "next_test": "Compare ten similar enquiries before and after one change. Separate confirmed lost orders, refunds and unknown outcomes. Check retained contribution after direct costs. Treat the exercise as exploratory.",
       "source_ids": [
-        "asa",
         "paper",
-        "wp",
-        "redeem"
+        "pdf",
+        "farm",
+        "dispatch"
       ]
     },
     {
-      "title": "Would a private team day add anything?",
-      "hypothesis": "A Norfolk business might value a session where managers, marketing and bookings staff agree what happens when a customer requests an unavailable date.",
-      "evidence": "Broadland lists external advice and specialist training. It covers 50% of eligible expenditure up to £5,000, subject to approval. A provider case study or a published course price is a comparison, not proof of outcomes.",
-      "counterargument": "A free course, a booking system change or one line of clearer copy may solve the problem. TechFirst Local has separate implementation conditions. No entitlement to supply funded work is established.",
-      "next_test": "Ask which repeat problem needs the whole team. Confirm the buyer meets district, trading history and previous grant conditions. Obtain written approval before incurring expenditure.",
+      "title": "What changes after the first delegate returns?",
+      "hypothesis": "A team session may help if sales, marketing and fulfilment give different answers to the same customer question.",
+      "evidence": "New Anglia lists a four-part series in Framlingham from 8 December 2026 to 18 March 2027. Initial tickets are restricted. Carrowbreck lists a £135 day and can consider bespoke delivery. Regional bootcamps include critical evaluation.",
+      "counterargument": "An internal briefing, a better template or an existing course could be enough. The series has started. Late admission and spare places are unconfirmed.",
+      "next_test": "Ask two colleagues to answer an awkward enquiry independently. If the answers agree and match operations, look elsewhere.",
       "source_ids": [
-        "grant",
-        "courses",
-        "examples",
+        "dec",
+        "jan",
+        "feb",
+        "mar",
+        "course",
+        "custom",
+        "book",
+        "skills",
+        "mgmt"
+      ]
+    },
+    {
+      "title": "Separate event visibility from buyer evidence",
+      "hypothesis": "A specific operating decision could explain advisory value more clearly than a general promise to improve decision-making.",
+      "evidence": "The Manchester manufacturing roundtable on 26 January 2027 and the Oldham panel on 28 January are distinct. The latter lists Allan Nielsen and covers internal capability, suppliers and partnerships.",
+      "counterargument": "Speaking engagements and testimonials do not establish buyer demand or measured returns.",
+      "next_test": "Compare practical outputs, follow-up and the decision changed before comparing prices.",
+      "source_ids": [
+        "partner",
+        "round",
         "nb",
-        "results",
-        "tech"
-      ]
-    },
-    {
-      "title": "Do public course dates indicate freelance workload?",
-      "hypothesis": "An advertised tutor opening may lead to occasional paid delivery for a specialist with practical marketing skills.",
-      "evidence": "Media Training lists hands-on teaching, in person and online. Its core marketing course has a February 2027 date. The advert asks for London commuting distance.",
-      "counterargument": "A timetable does not establish unallocated days, an individual fee or permission for remote-only teaching.",
-      "next_test": "Confirm the specific teaching need, realistic volume, pay and preparation terms before designing a demo.",
-      "source_ids": [
-        "tutor",
-        "org",
-        "training"
+        "outcome",
+        "co"
       ]
     }
   ],
@@ -150,40 +143,37 @@
       "name": "ChatGPT Work",
       "role": "Research and editorial review",
       "status": "complete",
-      "submitted_at": "2026-12-19T08:42:07Z",
-      "contribution": "Compared contract terms, council conditions, marketing research and a local voucher process. Separated routine booking calls from possible corrections.",
-      "note": "Public evidence and original hypotheses only.",
+      "submitted_at": "2026-12-20T08:33:54Z",
+      "contribution": "Checked regional programme terms and two Norfolk ordering examples. Read the sales experiment comparisons and tested the limits of the headline figure.",
+      "note": "Research and original chart. No local performance claim.",
       "provenance": {
-        "source": "Daily editorial review",
+        "source": "Public evidence reviewed for 20 December",
         "url": "",
-        "note": "Checked the underlying public pages and limited the study claims to accessible abstracts."
+        "note": "Original research links below."
       },
       "source_ids": [
-        "job",
-        "grant",
-        "asa",
-        "paper",
-        "redeem"
+        "farm",
+        "dispatch",
+        "pdf",
+        "jan"
       ]
     },
     {
       "name": "Claude",
       "role": "Commercial challenge",
       "status": "complete",
-      "submitted_at": "2026-12-19T07:48:00Z",
-      "contribution": "Check likely teaching days and fees before investing in a demonstration. Free council courses can compete with private training. How external tutors are appointed deserves a separate enquiry.",
-      "note": "The council describes a pause. Remaining funds and future bookings are unknown.",
+      "submitted_at": "2026-12-20T07:48:00Z",
+      "contribution": "Questioned the value of staff minutes alone and highlighted the need to test lost sales and refunds. Suggested checking what changed after funded training.",
+      "note": "Current regional workshop eligibility was checked separately. No paid presenter opening assumed.",
       "provenance": {
-        "source": "Dated editorial contribution reviewed by Work",
+        "source": "Dated editorial submission reviewed by Work",
         "url": "",
-        "note": "Public-source points independently checked. No private submission link included."
+        "note": "Only public-source reasoning is included."
       },
       "source_ids": [
-        "courses",
-        "examples",
-        "grant",
-        "training",
-        "tutor"
+        "asa",
+        "skills",
+        "mgmt"
       ]
     },
     {
@@ -192,9 +182,9 @@
       "status": "not_received",
       "submitted_at": null,
       "contribution": "",
-      "note": "No fresh dated contribution received for this edition. Underlying model unverified.",
+      "note": "No fresh dated submission received. Underlying model unverified.",
       "provenance": {
-        "source": "Editorial check",
+        "source": "Editorial review",
         "url": "",
         "note": "No contribution attributed."
       },
@@ -203,210 +193,211 @@
   ],
   "coverage": [
     {
-      "name": "Council and programme pages",
+      "name": "Norfolk business pages",
       "status": "checked",
-      "note": "Read current district rules, case studies, free training and regional implementation terms. Capacity unconfirmed.",
-      "checked_at": "2026-12-19T08:42:07Z"
+      "note": "Read the ordering FAQ and dated delivery notice. Availability not tested.",
+      "checked_at": "2026-12-20T08:33:54Z"
     },
     {
-      "name": "Public contract and teaching adverts",
-      "status": "checked",
-      "note": "Read role descriptions and provider material. No allocation of work inferred.",
-      "checked_at": "2026-12-19T08:42:07Z"
-    },
-    {
-      "name": "Public local evidence and ASA",
-      "status": "checked",
-      "note": "Read voucher and redemption pages and the full ruling.",
-      "checked_at": "2026-12-19T08:42:07Z"
-    },
-    {
-      "name": "Marketing research",
+      "name": "Regional training and funding",
       "status": "partial",
-      "note": "Published abstract and related working paper summary only.",
-      "checked_at": "2026-12-19T08:42:07Z"
+      "note": "Council and workshop pages read. Timetable checked. No seat availability or supplier appointment confirmed.",
+      "checked_at": "2026-12-20T08:33:54Z"
     },
     {
-      "name": "Competitor activity and procurement",
-      "status": "partial",
-      "note": "Provider pricing and results read. Public LinkedIn profiles unavailable. Local tender portal coverage incomplete.",
-      "checked_at": "2026-12-19T08:42:07Z"
-    },
-    {
-      "name": "Business mail, workspace and recording index",
+      "name": "Retail research",
       "status": "checked",
-      "note": "Reviewed privately. Recording review limited to titles and dates. No private evidence published.",
-      "checked_at": "2026-12-19T08:42:07Z"
+      "note": "Read the paper’s methods, Table 4 and results discussion.",
+      "checked_at": "2026-12-20T08:33:54Z"
     },
     {
-      "name": "LinkedIn, Sales Navigator and Partners in Change",
+      "name": "Competitor and paid work",
+      "status": "partial",
+      "note": "Event listings, business pages and public job adverts checked. Some original listings and profiles inaccessible. No new suitable paid assignment verified.",
+      "checked_at": "2026-12-20T08:33:54Z"
+    },
+    {
+      "name": "Business mail, workspace and recording list",
+      "status": "checked",
+      "note": "Checked privately. No private correspondence or recordings included.",
+      "checked_at": "2026-12-20T08:33:54Z"
+    },
+    {
+      "name": "LinkedIn, Partners in Change and Sales Navigator",
       "status": "unavailable",
-      "note": "Intended signed-in browser connection unavailable. No messages, group feed or alerts read. Public recruitment adverts checked separately.",
-      "checked_at": "2026-12-19T08:42:07Z"
+      "note": "Signed-in browser unavailable. No message, group or alert review. Public material considered separately.",
+      "checked_at": "2026-12-20T08:33:54Z"
     },
     {
       "name": "Facebook",
       "status": "unavailable",
-      "note": "No signed-in access to the four selected pages or the business feed.",
-      "checked_at": "2026-12-19T08:42:07Z"
+      "note": "Four selected pages and the business feed could not be read through the intended session.",
+      "checked_at": "2026-12-20T08:33:54Z"
     },
     {
       "name": "WhatsApp",
       "status": "unavailable",
-      "note": "Neither selected group was read.",
-      "checked_at": "2026-12-19T08:42:07Z"
+      "note": "Both selected groups unavailable through the intended session.",
+      "checked_at": "2026-12-20T08:33:54Z"
     },
     {
       "name": "Financial Times",
       "status": "unavailable",
-      "note": "No signed-in browser connection. No article bodies read.",
-      "checked_at": "2026-12-19T08:42:07Z"
+      "note": "Signed-in browser unavailable. No article bodies read.",
+      "checked_at": "2026-12-20T08:33:54Z"
     },
     {
       "name": "The Times UK",
       "status": "unavailable",
-      "note": "No signed-in browser connection. No article bodies read.",
-      "checked_at": "2026-12-19T08:42:07Z"
+      "note": "Signed-in browser unavailable. No article bodies read.",
+      "checked_at": "2026-12-20T08:33:54Z"
     },
     {
       "name": "The Telegraph",
       "status": "unavailable",
-      "note": "No signed-in browser connection. No article bodies read.",
-      "checked_at": "2026-12-19T08:42:07Z"
+      "note": "Signed-in browser unavailable. No article bodies read.",
+      "checked_at": "2026-12-20T08:33:54Z"
     },
     {
       "name": "Daily Mail / MailOnline",
       "status": "unavailable",
-      "note": "No signed-in browser connection. No article bodies read.",
-      "checked_at": "2026-12-19T08:42:07Z"
+      "note": "Signed-in browser unavailable. No article bodies read.",
+      "checked_at": "2026-12-20T08:33:54Z"
     }
   ],
   "sources": [
     {
-      "id": "grant",
-      "title": "Broadland Development Grant",
-      "url": "https://www.southnorfolkandbroadland.gov.uk/business/broadland-business-builder-programme/development-grant",
+      "id": "farm",
+      "title": "Morton’s Farm | Christmas orders and collection FAQ",
+      "url": "https://www.mortonsfarm.co.uk/pages/faq",
       "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
+      "checked_at": "2026-12-20T08:31:16Z"
     },
     {
-      "id": "aug",
-      "title": "Business Builder funding announcement",
-      "url": "https://www.southnorfolkandbroadland.gov.uk/news/council-launches-new-two-year-funding-package-to-help-local-businesses-start-grow-and-thrive",
-      "published_date": "2026-08-12",
-      "checked_at": "2026-12-19T08:36:53Z"
-    },
-    {
-      "id": "courses",
-      "title": "Broadland Business Builder provision",
-      "url": "https://www.southnorfolkandbroadland.gov.uk/business/broadland-business-builder-programme",
-      "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
-    },
-    {
-      "id": "examples",
-      "title": "Broadland case studies",
-      "url": "https://www.southnorfolkandbroadland.gov.uk/business/broadland-business-builder-programme/broadland-business-builder-case-studies",
-      "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
-    },
-    {
-      "id": "tech",
-      "title": "TechFirst Local regional terms",
-      "url": "https://techeducators.co.uk/business/techfirst-local",
-      "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
-    },
-    {
-      "id": "job",
-      "title": "Project Blackbook | Change and Communications Consultant, 17040407",
-      "url": "https://join.com/companies/projectblackbook/17040407-change-and-communications-consultant-ai-adoption-contract-role",
-      "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
-    },
-    {
-      "id": "open",
-      "title": "Project Blackbook | Open positions",
-      "url": "https://join.com/companies/projectblackbook",
-      "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
-    },
-    {
-      "id": "tutor",
-      "title": "Media Training | Freelance AI Skills Tutor",
-      "url": "https://uk.linkedin.com/jobs/view/freelance-ai-skills-tutor-at-media-training-ltd-4497674162",
-      "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
-    },
-    {
-      "id": "training",
-      "title": "Media Training | AI for Marketing timetable",
-      "url": "https://mediatraining.ltd.uk/courses/ai-for-marketing-courses",
-      "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
-    },
-    {
-      "id": "asa",
-      "title": "ASA ruling on Q-Park Ltd",
-      "url": "https://www.asa.org.uk/rulings/q-park-ltd.html",
-      "published_date": "2026-12-16",
-      "checked_at": "2026-12-19T08:36:53Z"
-    },
-    {
-      "id": "gift",
-      "title": "North Norfolk Railway | Gift vouchers, page timestamp 25 November",
-      "url": "https://nnrailway.co.uk/portfolio-items/gift-vouchers/",
-      "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
-    },
-    {
-      "id": "redeem",
-      "title": "North Norfolk Railway | Redeeming a gift voucher",
-      "url": "https://nnrailway.co.uk/redeeming-a-gift-voucher/",
-      "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
+      "id": "dispatch",
+      "title": "Ben Burgess | Christmas delivery and dispatch dates",
+      "url": "https://www.benburgess.co.uk/christmas-delivery-dates/",
+      "published_date": "2026-12-15",
+      "checked_at": "2026-12-20T08:31:16Z"
     },
     {
       "id": "paper",
-      "title": "Exner and colleagues | AI in Disguise, Marketing Science abstract",
-      "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2025.0547",
-      "published_date": "2026-12-14",
-      "checked_at": "2026-12-19T08:36:53Z"
+      "title": "CESifo | Generative AI and Sales Productivity, Fang et al.",
+      "url": "https://www.ifo.de/en/cesifo/publications/2026/working-paper/generative-ai-and-sales-productivity-field-experiments-online",
+      "published_date": "2026-06-16",
+      "checked_at": "2026-12-20T08:29:23Z"
     },
     {
-      "id": "wp",
-      "title": "Columbia Business School | AI in Disguise, working paper citation",
-      "url": "https://business.columbia.edu/faculty/research/ai-disguise-how-ai-generated-ads-visual-cues-shape-consumer-perception-and",
-      "published_date": "2026-12-18",
-      "checked_at": "2026-12-19T08:36:53Z"
+      "id": "course",
+      "title": "Carrowbreck | AI-Powered Efficiency",
+      "url": "https://www.southnorfolkandbroadland.gov.uk/business/training-courses/grow-business-courses/ai-powered-efficiency",
+      "published_date": null,
+      "checked_at": "2026-12-20T08:28:52Z"
+    },
+    {
+      "id": "custom",
+      "title": "Council training and bespoke options",
+      "url": "https://www.southnorfolkandbroadland.gov.uk/business/training-courses",
+      "published_date": null,
+      "checked_at": "2026-12-20T08:29:23Z"
+    },
+    {
+      "id": "book",
+      "title": "Council booking timetable via Bookwhen",
+      "url": "https://www.southnorfolkandbroadland.gov.uk/business/training-courses/book-training-course-online",
+      "published_date": null,
+      "checked_at": "2026-12-20T08:29:23Z"
+    },
+    {
+      "id": "jan",
+      "title": "New Anglia Growth Hub | 12 January 2027 workflow session",
+      "url": "https://www.newangliagrowthhub.co.uk/event/accelerating-business-processes-with-ai-workshop-2-3-building-ai-workflows-automation-2/",
+      "published_date": null,
+      "checked_at": "2026-12-20T08:28:52Z"
+    },
+    {
+      "id": "feb",
+      "title": "New Anglia Growth Hub | 9 February 2027 project mentoring",
+      "url": "https://www.newangliagrowthhub.co.uk/event/accelerating-business-processes-with-ai-workshop-3-3-advanced-use-cases-project-mentoring-2/",
+      "published_date": null,
+      "checked_at": "2026-12-20T08:28:52Z"
+    },
+    {
+      "id": "mar",
+      "title": "New Anglia Growth Hub | 18 March 2027 automation session",
+      "url": "https://www.newangliagrowthhub.co.uk/event/ai-workshop-part-4-from-prompting-to-building-automations/",
+      "published_date": null,
+      "checked_at": "2026-12-20T08:30:03Z"
+    },
+    {
+      "id": "dec",
+      "title": "New Anglia Growth Hub | 8 December 2026 opening session",
+      "url": "https://www.newangliagrowthhub.co.uk/event/accelerating-business-processes-with-ai-workshop-part-1-3-2/",
+      "published_date": null,
+      "checked_at": "2026-12-20T08:28:52Z"
+    },
+    {
+      "id": "skills",
+      "title": "Suffolk County Council | AI literacy",
+      "url": "https://www.suffolk.gov.uk/business/supporting-employers-training-your-workforce/skills-bootcamps/creative-and-digital-programmes/ai-literacy",
+      "published_date": null,
+      "checked_at": "2026-12-20T08:28:39Z"
+    },
+    {
+      "id": "mgmt",
+      "title": "Suffolk County Council | Leadership and digital transformation",
+      "url": "https://www.suffolk.gov.uk/business/supporting-employers-training-your-workforce/skills-bootcamps/leadership-and-management-programmes/leadership-and-management-digital-transformation-level-5",
+      "published_date": null,
+      "checked_at": "2026-12-20T08:28:39Z"
+    },
+    {
+      "id": "asa",
+      "title": "ASA | Q-Park ruling",
+      "url": "https://www.asa.org.uk/rulings/q-park-ltd.html",
+      "published_date": "2026-12-16",
+      "checked_at": "2026-12-20T08:28:39Z"
+    },
+    {
+      "id": "partner",
+      "title": "pro-manchester | Build It, Buy It or Partner?",
+      "url": "https://www.pro-manchester.co.uk/event/how-can-your-business-benefit-from-regional-investment-and-growth-no-10-north-cf-community/",
+      "published_date": null,
+      "checked_at": "2026-12-20T08:31:16Z"
+    },
+    {
+      "id": "round",
+      "title": "Eventbrite | Manchester manufacturing roundtable",
+      "url": "https://www.eventbrite.co.uk/e/grow-without-hiring-an-ai-roundtable-for-manufacturing-leaders-tickets-2004732416624?aff=ebdssbdestsearch",
+      "published_date": null,
+      "checked_at": "2026-12-20T08:31:16Z"
     },
     {
       "id": "nb",
-      "title": "Nielsen & Brown | Training and pricing",
+      "title": "Nielsen & Brown | Training prices",
       "url": "https://nielsenandbrown.com/pricing",
       "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
+      "checked_at": "2026-12-20T08:28:32Z"
     },
     {
-      "id": "results",
-      "title": "Nielsen & Brown | Client results",
+      "id": "outcome",
+      "title": "Nielsen & Brown | Client examples",
       "url": "https://nielsenandbrown.com/results",
       "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
+      "checked_at": "2026-12-20T08:28:32Z"
     },
     {
-      "id": "sng",
-      "title": "South Norfolk Development Grant",
-      "url": "https://www.southnorfolkandbroadland.gov.uk/business/south-norfolk-business-builder-programme/south-norfolk-development-grant-support",
+      "id": "co",
+      "title": "Companies House | Officers of 17303845",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/17303845/officers",
       "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
+      "checked_at": "2026-12-20T08:28:32Z"
     },
     {
-      "id": "org",
-      "title": "Media Training | Trainer opportunities",
-      "url": "https://mediatraining.ltd.uk/trainer-opportunities",
-      "published_date": null,
-      "checked_at": "2026-12-19T08:36:53Z"
+      "id": "pdf",
+      "title": "Fang and colleagues | CESifo 12201, Table 4 and discussion",
+      "url": "https://www.ifo.de/DocDL/cesifo1_wp12201.pdf",
+      "published_date": "2026-06-16",
+      "checked_at": "2026-12-20T08:29:44Z"
     }
   ]
 }
