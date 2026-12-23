@@ -1,125 +1,139 @@
 {
   "schema_version": 1,
   "status": "published",
-  "briefing_date": "2026-12-22",
-  "published_at": "2026-12-22T08:41:03Z",
+  "briefing_date": "2026-12-23",
+  "published_at": "2026-12-23T08:36:00Z",
   "timezone": "Europe/London",
   "publication": {
     "method": "scheduled",
     "scheduled_run_verified_at": "2026-12-19T08:44:00Z"
   },
-  "summary": "A quicker draft can leave the customer waiting just as long. Test where a quotation stalls. In the East of England, funded manufacturing support already covers much of the initial planning.",
+  "summary": "A quoted rise in win rate from 25% to 35% is a 40% relative improvement. Before paying for faster quotes, check which enquiries were counted and whether extra wins would earn a margin.",
   "priorities": [
     {
-      "title": "Check who commissions follow-on work",
-      "why": "Made Smarter reports 10% of regional roadmaps still available for 2026/27. That tells us nothing about the number of grants left. Oxford Innovation already delivers support.",
-      "next_action": "Check whether the programme commissions external reviews of sales and approval delays before preparing a proposal.",
+      "title": "Recalculate the supplier’s example",
+      "why": "One worked example describes 25% to 35% as a 50% gain. Its cited article does not establish that result for a particular business.",
+      "next_action": "Ask a commercial manager to separate repeat orders from new specifications. Compare both the number and the margin of orders won.",
       "source_ids": [
-        "east",
-        "gov",
-        "ox",
-        "record"
+        "rap",
+        "broad",
+        "survey",
+        "mill"
       ]
     },
     {
-      "title": "Measure the time to a usable quote",
-      "why": "A manufacturer in Salford reported faster quotes as information was brought together. A delay may sit between teams.",
-      "next_action": "Compare three similar quotes. Separate drafting, waiting, final checks and corrections.",
+      "title": "Check the scope of funded manufacturing help",
+      "why": "Regional advice already includes implementation and training. The national evaluation identified financial and technical barriers.",
+      "next_action": "Look for a specific unmet commercial need before proposing external support.",
       "source_ids": [
-        "atec",
-        "jms"
+        "report",
+        "eval",
+        "east"
+      ]
+    },
+    {
+      "title": "Hold off on preparing a Bootcamp bid",
+      "why": "Two copies of the same procurement record report a 30 October termination. The original 2027/28 notice was inaccessible in this review.",
+      "next_action": "Require a new invitation before investing time. Existing learner waiting lists are a separate matter.",
+      "source_ids": [
+        "term",
+        "reason",
+        "wave",
+        "suf",
+        "places"
       ]
     }
   ],
   "social": [
     {
-      "title": "A faster draft. The same four-hour wait.",
+      "title": "Is that really 50% more?",
       "platform": "LinkedIn",
-      "draft": "If AI cuts 15 minutes off a quote, when does the customer hear back?\n\nA hypothetical example. An enquiry lands at 09:00. The usual draft takes 20 minutes. With AI it takes five. The person who approves prices still checks both at 12:45. Each check takes 15 minutes.\n\nBoth quotes go out at 13:00.\n\nThe team has gained 15 minutes. The customer has gained none. Both facts matter.\n\nBefore buying another tool, I’d ask who can approve a routine quote and when. Which takes longer in your business, writing the quote or waiting for a decision?",
-      "audience": "SME owners and sales managers",
-      "purpose": "Discuss staff capacity and customer turnaround.",
+      "draft": "A sales software example says a win rate rising from 25% to 35% is a 50% improvement.\n\nTry it with a hypothetical 200 quotes.\n\nAt 25%, you win 50 orders.\nAt 35%, you win 70.\nThat’s 20 more orders, a 40% increase.\n\nA 50% increase would mean 75 orders.\n\nThe bigger question is which quotes went into the calculation. Were the fast ones repeat orders with drawings already on file? Were the slow ones complex new jobs?\n\nBefore buying a tool, I’d ask to see comparable work, the margin on the orders won and how often a price had to be corrected.\n\nWhat would you want a supplier to show you?",
+      "audience": "SME owners and sales directors",
+      "purpose": "Show how to check a supplier’s win-rate example.",
       "review_status": "draft",
       "source_ids": [
-        "atec"
+        "rap",
+        "broad"
       ],
-      "evidence_note": "Original hypothetical example. All minutes and times are illustrative, not client results. The case study is background only.",
+      "evidence_note": "Original hypothetical example using 200 comparable quotes. The rates illustrate arithmetic. All order counts are illustrative, not client results.",
       "asset": {
-        "url": "assets/quote-2026-12-22.png",
-        "alt_text": "Hypothetical quotes from 09:00 to 13:00. Drafting falls from 20 to 5 minutes, waiting rises from 205 to 220 minutes and the final check stays at 15 minutes. Both take four hours.",
-        "note": "Original illustration. Both routes take 240 minutes. Staff time falls from 35 to 20 minutes in this fictional example."
+        "url": "assets/win-rates-2026-12-23.png",
+        "alt_text": "Illustrative comparison for 200 quotes. A 25% win rate gives 50 orders. At 35% it gives 70, a 40% increase. A 50% increase would mean 75 orders and a 37.5% win rate.",
+        "note": "Original chart. The example uses 200 quotes for every bar. No outcomes are forecast."
       }
     },
     {
-      "title": "What holds up a price?",
+      "title": "Would 20 more orders pay?",
       "platform": "Facebook",
-      "draft": "Imagine asking for a price at 9 am. The quote is ready to check by 9.05 instead of 9.20. You still get it at 1 pm because prices are checked at 12.45.\n\nThat’s a made-up example. The business saves 15 minutes, but you wait just as long.\n\nIf you run a small business, what usually holds up a quote? Getting a supplier price, finding someone to sign it off, or something else?",
-      "audience": "Local small businesses",
-      "purpose": "Identify common causes of quotation delays.",
+      "draft": "Imagine sending 200 quotes and winning 50 jobs. Next time you win 70 from the same number of quotes.\n\nThat’s 40% more jobs. Would you buy a tool on that evidence?\n\nI’d want to know whether the extra jobs paid well and whether the team had room to do them.\n\nA made-up example, but a useful question for anyone buying business software.",
+      "audience": "Local business owners",
+      "purpose": "Ask whether additional work would be profitable.",
       "review_status": "draft",
       "source_ids": [
-        "atec"
+        "rap",
+        "broad"
       ],
-      "evidence_note": "Original hypothetical example. All minutes and times are illustrative, not client results. The case study is background only.",
+      "evidence_note": "Original hypothetical example using 200 comparable quotes. The rates illustrate arithmetic. All order counts are illustrative, not client results.",
       "asset": {
-        "url": "assets/quote-2026-12-22.png",
-        "alt_text": "Hypothetical quotes from 09:00 to 13:00. Drafting falls from 20 to 5 minutes, waiting rises from 205 to 220 minutes and the final check stays at 15 minutes. Both take four hours.",
-        "note": "Original illustration. Both routes take 240 minutes. Staff time falls from 35 to 20 minutes in this fictional example."
+        "url": "assets/win-rates-2026-12-23.png",
+        "alt_text": "Illustrative comparison for 200 quotes. A 25% win rate gives 50 orders. At 35% it gives 70, a 40% increase. A 50% increase would mean 75 orders and a 37.5% win rate.",
+        "note": "Original chart. The example uses 200 quotes for every bar. No outcomes are forecast."
       }
     }
   ],
   "prospects": [
     {
-      "name": "Oxford Innovation Advice",
-      "location": "East of England programme",
-      "signal": "The delivery partner announced its regional work on 19 May 2025. A procurement summary dated 2 June 2026 records an award to Oxford Innovation Services Limited.",
-      "fit": "The regional programme lead could clarify whether commercial reviews are commissioned separately. No purchasing need or vacancy confirmed.",
+      "name": "Milltech",
+      "location": "Norwich, Norfolk",
+      "signal": "Its guide, reviewed on 9 July 2026, describes typical turnaround of 24 to 48 hours after drawings and requirements arrive. Complex work can take longer.",
+      "fit": "A commercial or estimating lead could explain how the starting point is defined. Research candidate only. No performance problem or demand inferred.",
       "qualification": "candidate",
-      "next_action": "Verify the current programme lead and buying route before any approach. Draft for review only.",
-      "outreach_draft": "I saw Oxford Innovation’s East of England Made Smarter work. When a manufacturer wants faster quotes, who checks whether the delay sits in drafting, stock information or approval? Do you ever commission that commercial review externally, or does your existing team cover it?",
+      "next_action": "Verify the appropriate role and any previous contact before use. Draft for review only.",
+      "outreach_draft": "I read Milltech’s July guide to quoting, particularly the distinction between a straightforward part and a complex assembly. I’m looking at how businesses measure turnaround fairly. Do you start the clock at first enquiry, or when the drawing and specification are complete?",
       "source_ids": [
-        "ox",
-        "record",
-        "east"
+        "mill"
       ]
     }
   ],
   "opportunities": [],
   "direction": [
     {
-      "title": "Separate staff effort from customer waiting time",
-      "hypothesis": "Moving a routine approval earlier may reduce the wait even if the draft takes just as long.",
-      "evidence": "Atec reported a fall from four weeks to three for its own quotations. A Fakenham supplier case describes linking prices, drawings and confirmations. Neither is a current buyer signal.",
-      "counterargument": "A supplier price, technical check or missing specification might be the real constraint. A writing experiment found genuine time gains. Survey evidence also suggests some work passes to recipients.",
-      "next_test": "If the same avoidable delay occurs twice in three cases, trial an earlier review. Check for rework and customer response time.",
+      "title": "Count enquiries as well as quotes",
+      "hypothesis": "A higher win rate can disguise fewer orders if the business issues fewer quotations.",
+      "evidence": "In a hypothetical comparison, 50 wins from 200 quotes give 25%. A team winning 49 from 140 reports 35%. Local firms ask for different information at the outset.",
+      "counterargument": "Declining unprofitable enquiries may be a good decision. More wins alone cannot prove an improvement.",
+      "next_test": "Review three repeat requests and three bespoke requests. Capture first contact, complete requirements, first valid price, checking time and result. Test whether the split changes a decision.",
       "source_ids": [
-        "atec",
-        "jms",
-        "science",
+        "mill",
+        "thur",
+        "van",
         "survey"
       ]
     },
     {
-      "title": "Check eligibility before making funding claims",
-      "hypothesis": "An employer with a team need may suit Future Skills North Norfolk.",
-      "evidence": "The programme expects awards of £1,000 to £5,000, up to 50% of eligible costs. At the maximum rate, a £1,000 award would require £2,000 of eligible spend.",
-      "counterargument": "The expected range does not establish a strict minimum. The predecessor scheme had different conditions. Town centre courses also offer free alternatives in selected locations.",
-      "next_test": "Confirm the award minimum and supplier rules before quoting. Do not pad a project to fit.",
+      "title": "Include the time spent checking",
+      "hypothesis": "Complex tasks may deliver less extra capacity than simpler searches.",
+      "evidence": "HMRC’s December evaluation found reported benefits were weaker where extra checking was needed. Manufacturing support research also highlights technical needs.",
+      "counterargument": "Self-reported time gains in public administration cannot predict commercial results in engineering.",
+      "next_test": "Include both the author and reviewer in a comparison. Record corrections separately from genuine specification changes.",
       "source_ids": [
-        "skills",
-        "district",
-        "table",
-        "town"
+        "hm",
+        "report"
       ]
     },
     {
-      "title": "Choose a measure that matches the decision",
-      "hypothesis": "Businesses may value a check on the outcome of an advert or draft.",
-      "evidence": "The December advertising study found no detectable average click-through disadvantage for AI images. Nielsen & Brown publishes practical team training and follow-up materials.",
-      "counterargument": "Click rates do not measure paid orders or trust. Existing providers may already cover the need.",
-      "next_test": "Ask which customer outcome changed and what extra work the recipient had to do.",
+      "title": "Compare what a team can use after training",
+      "hypothesis": "An existing local workshop may answer an individual’s needs. A shared approval decision may need a different format.",
+      "evidence": "January listings cover practical workflow automation and individual tool setup. Existing suppliers also offer team patterns and manufacturing demonstrations.",
+      "counterargument": "A waiting list for subsidised places does not establish willingness to pay for a private day.",
+      "next_test": "Ask which team decision remains unresolved, who owns it and whether a follow-up is required.",
       "source_ids": [
-        "ads",
-        "nb"
+        "hub",
+        "cham",
+        "peer",
+        "ev",
+        "suf"
       ]
     }
   ],
@@ -128,285 +142,305 @@
       "name": "ChatGPT Work",
       "role": "Research and editorial decisions",
       "status": "complete",
-      "submitted_at": "2026-12-22T08:40:48Z",
-      "contribution": "Separated implementation funding from roadmap availability and tested the distinction between drafting time and customer waiting time.",
-      "note": "No paid assignment confirmed. The quotation chart is hypothetical.",
+      "submitted_at": "2026-12-23T08:35:46Z",
+      "contribution": "Checked the illustrative win rates, compared Norfolk quotation requirements and separated commissioning from learner access.",
+      "note": "No confirmed paid assignment included. The comparison chart is hypothetical.",
       "provenance": {
-        "source": "Editorial review of public evidence",
-        "note": "22 December 2026, London."
+        "source": "Editorial review of public sources",
+        "note": "23 December 2026, London."
       },
       "source_ids": [
-        "east",
-        "gov",
-        "atec",
-        "jms"
+        "rap",
+        "mill",
+        "van",
+        "term"
       ]
     },
     {
       "name": "Claude",
       "role": "Independent challenge",
       "status": "complete",
-      "submitted_at": "2026-12-22T07:49:00Z",
-      "contribution": "Compared older North Norfolk training support with current eligibility and flagged free local marketing workshops.",
-      "note": "Work checked the appendix. The 51 detailed entries and 64 grants in the overview have different counts. The current award minimum remains unresolved.",
+      "submitted_at": "2026-12-23T07:48:00Z",
+      "contribution": "Flagged a mismatch in the published win-rate calculation and questioned demand for commercial support alongside a funded programme.",
+      "note": "Work verified the arithmetic. Later productivity estimates in the evaluation need caution. The evidence does not rule out benefits.",
       "provenance": {
-        "source": "Dated scheduled submission reviewed by Work",
-        "note": "Editorial summary of public evidence only. The linked research supports the facts."
+        "source": "Dated scheduled contribution read by the editor",
+        "note": "Public findings summarised by Work. References support the research only."
       },
       "source_ids": [
-        "table",
-        "skills",
-        "town"
+        "report",
+        "rap",
+        "broad"
       ]
     },
     {
       "name": "SCOUT via Grok Bot",
       "role": "Additional research",
       "status": "complete",
-      "submitted_at": "2026-12-22T08:02:00Z",
-      "contribution": "Identified funded manufacturing support and suggested checking whether the existing provider commissions outside expertise.",
-      "note": "Work confirmed the programme and delivery route. External commissions remain unverified. Underlying model unverified.",
+      "submitted_at": "2026-12-23T08:02:00Z",
+      "contribution": "Identified a reported Bootcamp procurement termination and separate current limits on funded places.",
+      "note": "Work checked reproductions of the cancellation and the council’s learner pages. The original October notice was inaccessible. Underlying model unverified.",
       "provenance": {
-        "source": "Dated scheduled submission reviewed by Work",
-        "note": "Editorial summary of public evidence only. The linked research supports the facts."
+        "source": "Dated scheduled contribution read by the editor",
+        "note": "Public findings summarised by Work. References support the research only."
       },
       "source_ids": [
-        "east",
-        "gov",
-        "ox",
-        "record",
-        "ncc"
+        "term",
+        "reason",
+        "suf",
+        "places"
       ]
     }
   ],
   "coverage": [
     {
-      "name": "Regional funding and procurement",
+      "name": "Procurement and programme availability",
       "status": "partial",
-      "note": "Official programmes and delivery partner checked. Procurement summary read. Full award notice unavailable.",
-      "checked_at": "2026-12-22T08:36:00Z"
+      "note": "Council pages checked. Two reproductions of one October notice read. Direct 2027/28 notices unavailable.",
+      "checked_at": "2026-12-23T08:31:00Z"
     },
     {
-      "name": "Marketing and operations",
+      "name": "Supplier claims and local evidence",
       "status": "checked",
-      "note": "Case studies, two research abstracts and US survey summary reviewed.",
-      "checked_at": "2026-12-22T08:37:00Z"
+      "note": "Two vendor articles, a buyer survey, three Norfolk sites and public evaluations examined.",
+      "checked_at": "2026-12-23T08:33:00Z"
     },
     {
       "name": "Public competitor evidence",
       "status": "partial",
-      "note": "Price page and Companies House checked. Public LinkedIn content could not be read.",
-      "checked_at": "2026-12-22T08:35:00Z"
+      "note": "Service and event pages checked. Public LinkedIn profiles unavailable.",
+      "checked_at": "2026-12-23T08:32:00Z"
     },
     {
       "name": "Business email",
       "status": "partial",
-      "note": "Current search results could not be reconciled with prior coverage. No private material used.",
-      "checked_at": "2026-12-22T08:37:00Z"
+      "note": "Current results available. Earlier coverage gap unresolved. No correspondence published.",
+      "checked_at": "2026-12-23T08:33:00Z"
     },
     {
       "name": "Notion",
       "status": "checked",
-      "note": "Daily record and link verified. Private evidence excluded.",
-      "checked_at": "2026-12-22T08:40:00Z"
+      "note": "Briefing and link verified. No private records reproduced.",
+      "checked_at": "2026-12-23T08:35:00Z"
     },
     {
       "name": "PLAUD",
       "status": "checked",
-      "note": "Recording dates screened. No audio or transcript used.",
-      "checked_at": "2026-12-22T08:37:00Z"
+      "note": "Recording list screened. No audio or transcript used.",
+      "checked_at": "2026-12-23T08:30:00Z"
     },
     {
-      "name": "Research queue",
+      "name": "Overnight research",
       "status": "checked",
-      "note": "No new overnight evidence counted in this release.",
-      "checked_at": "2026-12-22T08:34:00Z"
+      "note": "Queue reviewed. No fresh overnight result counted.",
+      "checked_at": "2026-12-23T08:30:00Z"
     },
     {
-      "name": "LinkedIn activity and business previews",
+      "name": "LinkedIn and business previews",
       "status": "unavailable",
-      "checked_at": "2026-12-22T08:34:00Z",
-      "note": "The scheduled browser connection was unavailable. No signed-in content read."
+      "checked_at": "2026-12-23T08:30:00Z",
+      "note": "Scheduled browser connection unavailable. No signed-in content read."
     },
     {
       "name": "Sales Navigator",
       "status": "unavailable",
-      "checked_at": "2026-12-22T08:34:00Z",
-      "note": "The scheduled browser connection was unavailable. No signed-in content read."
+      "checked_at": "2026-12-23T08:30:00Z",
+      "note": "Scheduled browser connection unavailable. No signed-in content read."
     },
     {
-      "name": "Partners in Change Community",
+      "name": "Partners in Change",
       "status": "unavailable",
-      "checked_at": "2026-12-22T08:34:00Z",
-      "note": "The scheduled browser connection was unavailable. No signed-in content read."
+      "checked_at": "2026-12-23T08:30:00Z",
+      "note": "Scheduled browser connection unavailable. No signed-in content read."
     },
     {
       "name": "Facebook business page and feed",
       "status": "unavailable",
-      "checked_at": "2026-12-22T08:34:00Z",
-      "note": "The scheduled browser connection was unavailable. No signed-in content read."
+      "checked_at": "2026-12-23T08:30:00Z",
+      "note": "Scheduled browser connection unavailable. No signed-in content read."
     },
     {
       "name": "Facebook New Anglia Growth Hub",
       "status": "unavailable",
-      "checked_at": "2026-12-22T08:34:00Z",
-      "note": "The scheduled browser connection was unavailable. No signed-in content read."
+      "checked_at": "2026-12-23T08:30:00Z",
+      "note": "Scheduled browser connection unavailable. No signed-in content read."
     },
     {
       "name": "Facebook LSE Department of Management",
       "status": "unavailable",
-      "checked_at": "2026-12-22T08:34:00Z",
-      "note": "The scheduled browser connection was unavailable. No signed-in content read."
+      "checked_at": "2026-12-23T08:30:00Z",
+      "note": "Scheduled browser connection unavailable. No signed-in content read."
     },
     {
       "name": "Facebook ICO",
       "status": "unavailable",
-      "checked_at": "2026-12-22T08:34:00Z",
-      "note": "The scheduled browser connection was unavailable. No signed-in content read."
+      "checked_at": "2026-12-23T08:30:00Z",
+      "note": "Scheduled browser connection unavailable. No signed-in content read."
     },
     {
-      "name": "WhatsApp, two selected groups",
+      "name": "WhatsApp, two approved groups",
       "status": "unavailable",
-      "checked_at": "2026-12-22T08:34:00Z",
-      "note": "The scheduled browser connection was unavailable. No signed-in content read."
+      "checked_at": "2026-12-23T08:30:00Z",
+      "note": "Scheduled browser connection unavailable. No signed-in content read."
     },
     {
       "name": "Financial Times",
       "status": "unavailable",
-      "checked_at": "2026-12-22T08:34:00Z",
-      "note": "The scheduled browser connection was unavailable. No article body read."
+      "checked_at": "2026-12-23T08:30:00Z",
+      "note": "Scheduled browser connection unavailable. No article body read."
     },
     {
       "name": "The Times UK",
       "status": "unavailable",
-      "checked_at": "2026-12-22T08:34:00Z",
-      "note": "The scheduled browser connection was unavailable. No article body read."
+      "checked_at": "2026-12-23T08:30:00Z",
+      "note": "Scheduled browser connection unavailable. No article body read."
     },
     {
       "name": "The Telegraph",
       "status": "unavailable",
-      "checked_at": "2026-12-22T08:34:00Z",
-      "note": "The scheduled browser connection was unavailable. No article body read."
+      "checked_at": "2026-12-23T08:30:00Z",
+      "note": "Scheduled browser connection unavailable. No article body read."
     },
     {
       "name": "Daily Mail / MailOnline",
       "status": "unavailable",
-      "checked_at": "2026-12-22T08:34:00Z",
-      "note": "The scheduled browser connection was unavailable. No article body read."
+      "checked_at": "2026-12-23T08:30:00Z",
+      "note": "Scheduled browser connection unavailable. No article body read."
     }
   ],
   "sources": [
     {
-      "id": "east",
-      "title": "Made Smarter East of England, support and availability",
-      "url": "https://www.madesmarter.uk/adoption/in-my-region/east-of-england/",
-      "published_date": null,
-      "checked_at": "2026-12-22T08:35:00Z"
+      "id": "rap",
+      "title": "RAPFlow, The True Cost of Manual Quote Generation",
+      "url": "https://rapidautomation.ai/blog/true-cost-manual-quote-generation-manufacturing",
+      "published_date": "2025-12-10",
+      "checked_at": "2026-12-23T08:31:04Z"
     },
     {
-      "id": "gov",
-      "title": "GOV.UK, manufacturing implementation support",
-      "url": "https://www.gov.uk/business-finance-support/made-smarter-east-of-england",
-      "published_date": "2026-11-05",
-      "checked_at": "2026-12-22T08:35:00Z"
-    },
-    {
-      "id": "ncc",
-      "title": "Norfolk County Council, regional programme plans",
-      "url": "https://www.norfolk.gov.uk/article/74521/Made-Smarter-funding-for-region-s-manufacturing-businesses-set-to-double",
-      "published_date": "2025-12-23",
-      "checked_at": "2026-12-22T08:35:00Z"
-    },
-    {
-      "id": "ox",
-      "title": "Oxford Innovation Advice, East of England delivery",
-      "url": "https://oxfordinnovationadvice.co.uk/programme-win-made-smarter-east-of-england/",
-      "published_date": "2025-05-19",
-      "checked_at": "2026-12-22T08:36:00Z"
-    },
-    {
-      "id": "record",
-      "title": "GvtCx, procurement summary for Made Smarter Consultancy, secondary source",
-      "url": "https://gvtcx.com/procurement/fts/ocds-h6vhtk-05f2ed/made-smarter-consultancy",
-      "published_date": "2026-06-02",
-      "checked_at": "2026-12-22T08:36:00Z"
-    },
-    {
-      "id": "skills",
-      "title": "Norfolk County Council, Future Skills North Norfolk",
-      "url": "https://www.norfolk.gov.uk/article/81786/Future-Skills-North-Norfolk",
-      "published_date": null,
-      "checked_at": "2026-12-22T08:35:00Z"
-    },
-    {
-      "id": "district",
-      "title": "North Norfolk, workforce support launch",
-      "url": "https://www.north-norfolk.gov.uk/news/2026/november/helping-businesses-invest-in-their-workforce-and-skill-up-for-future-growth/",
-      "published_date": "2026-11-12",
-      "checked_at": "2026-12-22T08:35:00Z"
-    },
-    {
-      "id": "table",
-      "title": "North Norfolk District Council, Appendix 6, Future Skills Now 2024/25",
-      "url": "https://modgov.north-norfolk.gov.uk/documents/s20733/Appendix%2B6%2B-%2BPeople%2Band%2BSkills.pdf",
-      "published_date": null,
-      "checked_at": "2026-12-22T08:36:00Z"
-    },
-    {
-      "id": "atec",
-      "title": "Made Smarter, Atec Engineering case study, Salford",
-      "url": "https://www.madesmarter.uk/resources/case-study-atec-engineering-solutions/",
-      "published_date": null,
-      "checked_at": "2026-12-22T08:35:00Z"
-    },
-    {
-      "id": "jms",
-      "title": "Joinerysoft, historical supplier case study in Fakenham",
-      "url": "https://www.joinerysoft.com/en-gb/news/jms-proves-essential-rudd-joinery",
-      "published_date": null,
-      "checked_at": "2026-12-22T08:36:00Z"
-    },
-    {
-      "id": "science",
-      "title": "Noy and Zhang, professional writing experiment, abstract",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/37440646/",
-      "published_date": "2023-07-14",
-      "checked_at": "2026-12-22T08:36:00Z"
+      "id": "broad",
+      "title": "broadn, fast quoting and win rates",
+      "url": "https://www.broadn.io/blogs/fast-quoting-increases-manufacturing-win-rates",
+      "published_date": "2025-08-19",
+      "checked_at": "2026-12-23T08:31:21Z"
     },
     {
       "id": "survey",
-      "title": "BetterUp and Stanford Social Media Lab, September 2025 US survey",
-      "url": "https://www.betterup.com/workslop",
+      "title": "McKinsey, B2B customer experience survey",
+      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/digital-blog/to-improve-b2b-customer-experience-get-the-digital-analog-balance-right",
+      "published_date": "2018-02-22",
+      "checked_at": "2026-12-23T08:32:21Z"
+    },
+    {
+      "id": "mill",
+      "title": "Milltech, CNC quotation turnaround, reviewed 9 July 2026",
+      "url": "https://www.milltechgroup.co.uk/insights/cnc-machining-quote-turnaround/",
       "published_date": null,
-      "checked_at": "2026-12-22T08:37:00Z"
+      "checked_at": "2026-12-23T08:32:29Z"
     },
     {
-      "id": "ads",
-      "title": "Exner and colleagues, AI imagery and clicks, abstract",
-      "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2025.0547",
-      "published_date": "2026-12-14",
-      "checked_at": "2026-12-22T08:36:00Z"
-    },
-    {
-      "id": "town",
-      "title": "North Norfolk District Council, town centre programmes",
-      "url": "https://www.north-norfolk.gov.uk/tasks/projects/invest-north-norfolk/business-support/supporting-town-centres",
+      "id": "thur",
+      "title": "Thurton Foundries, quotation requirements",
+      "url": "https://www.thurtonfoundries.co.uk/quotation/",
       "published_date": null,
-      "checked_at": "2026-12-22T08:35:00Z"
+      "checked_at": "2026-12-23T08:32:29Z"
     },
     {
-      "id": "nb",
-      "title": "Nielsen & Brown, published services and prices",
+      "id": "van",
+      "title": "Van Driel Engineering, enquiry form",
+      "url": "https://www.vandrielengineering.co.uk/request-a-quote.html",
+      "published_date": null,
+      "checked_at": "2026-12-23T08:32:29Z"
+    },
+    {
+      "id": "hm",
+      "title": "HMRC, Copilot trial evaluation",
+      "url": "https://www.gov.uk/government/publications/evaluation-report-phase-4-trial-of-microsoft-copilot/evaluating-the-impact-of-microsoft-copilot-in-hmrc",
+      "published_date": "2026-12-10",
+      "checked_at": "2026-12-23T08:32:37Z"
+    },
+    {
+      "id": "eval",
+      "title": "Government, Made Smarter evaluation, June 2025 report",
+      "url": "https://www.gov.uk/government/publications/made-smarter-adoption-impact-and-process-evaluation",
+      "published_date": "2026-07-30",
+      "checked_at": "2026-12-23T08:31:09Z"
+    },
+    {
+      "id": "report",
+      "title": "Ipsos, Made Smarter final evaluation, pages 44, 51 and 66",
+      "url": "https://assets.publishing.service.gov.uk/media/6a69b8434dda8076771a42a8/made-smarter-adoption-programme-final-impact-evaluation-june-2025.pdf",
+      "published_date": null,
+      "checked_at": "2026-12-23T08:31:40Z"
+    },
+    {
+      "id": "east",
+      "title": "Made Smarter East of England, regional support",
+      "url": "https://www.madesmarter.uk/adoption/in-my-region/east-of-england/",
+      "published_date": null,
+      "checked_at": "2026-12-23T08:31:21Z"
+    },
+    {
+      "id": "term",
+      "title": "OpenContracts, Bootcamps notice history through 30 October 2026",
+      "url": "https://opencontracts.uk/contract/norfolk-and-suffolk-skills-bootcamps-20272028-069992",
+      "published_date": null,
+      "checked_at": "2026-12-23T08:31:40Z"
+    },
+    {
+      "id": "reason",
+      "title": "Tender Notify, reproduction of 30 October 2026 cancellation",
+      "url": "https://tendernotify.co.uk/tenders/225172",
+      "published_date": null,
+      "checked_at": "2026-12-23T08:31:40Z"
+    },
+    {
+      "id": "wave",
+      "title": "Find a Tender, separate Wave 7 termination",
+      "url": "https://www.find-tender.service.gov.uk/Notice/010257-2026",
+      "published_date": "2026-02-05",
+      "checked_at": "2026-12-23T08:31:06Z"
+    },
+    {
+      "id": "suf",
+      "title": "Suffolk County Council, current availability",
+      "url": "https://www.suffolk.gov.uk/business/supporting-employers-training-your-workforce/skills-bootcamps",
+      "published_date": null,
+      "checked_at": "2026-12-23T08:31:06Z"
+    },
+    {
+      "id": "places",
+      "title": "Suffolk County Council, 2026/27 programme",
+      "url": "https://www.suffolk.gov.uk/business/supporting-employers-training-your-workforce/skills-bootcamps/what-are-skills-bootcamps",
+      "published_date": null,
+      "checked_at": "2026-12-23T08:31:06Z"
+    },
+    {
+      "id": "hub",
+      "title": "New Anglia Growth Hub, 12 January 2027 workshop",
+      "url": "https://www.newangliagrowthhub.co.uk/event/accelerating-business-processes-with-ai-workshop-2-3-building-ai-workflows-automation-2/",
+      "published_date": null,
+      "checked_at": "2026-12-23T08:31:40Z"
+    },
+    {
+      "id": "cham",
+      "title": "Norfolk Chambers, 21 January 2027 member event",
+      "url": "https://norfolkchamber.co.uk/member-events/start-2027-as-an-ai-power-user/",
+      "published_date": null,
+      "checked_at": "2026-12-23T08:31:40Z"
+    },
+    {
+      "id": "peer",
+      "title": "Nielsen & Brown, prices",
       "url": "https://nielsenandbrown.com/pricing",
       "published_date": null,
-      "checked_at": "2026-12-22T08:35:00Z"
+      "checked_at": "2026-12-23T08:31:06Z"
     },
     {
-      "id": "officers",
-      "title": "Companies House, Nielsen & Brown officers",
-      "url": "https://find-and-update.company-information.service.gov.uk/company/17303845/officers",
+      "id": "ev",
+      "title": "Eventbrite, 26 January 2027 manufacturing discussion",
+      "url": "https://www.eventbrite.co.uk/e/grow-without-hiring-an-ai-roundtable-for-manufacturing-leaders-tickets-2004732416624?aff=ebdssbdestsearch",
       "published_date": null,
-      "checked_at": "2026-12-22T08:35:00Z"
+      "checked_at": "2026-12-23T08:31:59Z"
     }
   ]
 }
