@@ -1,136 +1,137 @@
 {
   "schema_version": 1,
   "status": "published",
-  "briefing_date": "2026-12-24",
-  "published_at": "2026-12-24T08:39:42Z",
+  "briefing_date": "2026-12-25",
+  "published_at": "2026-12-25T08:42:15Z",
   "timezone": "Europe/London",
   "publication": {
     "method": "scheduled",
     "scheduled_run_verified_at": "2026-12-19T08:44:00Z"
   },
-  "summary": "Broadland has funded a second year of business support. The immediate question is whether an eligible project can wait for approval. A separate evaluation tender shows why the wording of a survey result matters.",
+  "summary": "A brochure request tells you someone is interested. It cannot tell you whether an extra reminder will pay for itself. Two Norfolk examples show where a comparison might help and where it may cost too much.",
   "priorities": [
     {
-      "title": "Check project terms before doing sample work",
-      "why": "A freelance marketing listing mentions both London and UK-wide remote work. Weekly payouts depend on a project and its conditions.",
-      "next_action": "Confirm location, paid calibration and first payout in writing.",
+      "title": "Separate requests from reminders",
+      "why": "Customers who ask for a brochure may already be more likely to book. Comparing them with existing customers mixes different starting points.",
+      "next_action": "Check whether an optional reminder is planned and how many extra completed bookings would cover its cost.",
       "source_ids": [
-        "ali",
-        "faq"
+        "sim",
+        "home",
+        "method"
       ]
     },
     {
-      "title": "Distinguish funding from an approved claim",
-      "why": "Broadland funding covers 2027/28. Both districts intend to reopen in early January. Individual grant decisions can take weeks.",
-      "next_action": "Check the application page and approval conditions before committing spend.",
+      "title": "Check whether several renewals justify a review",
+      "why": "NR8 lists a 15 January 2027 advertising deadline and entry prices from £43. A separate study may be disproportionate for one advert.",
+      "next_action": "Establish whether several advertisers can track completed jobs and whether the result changes a renewal decision.",
       "source_ids": [
-        "fund",
-        "bl",
-        "sn"
-      ]
-    },
-    {
-      "title": "Read beyond the January deadline",
-      "why": "The Money Charity expects to choose its evaluation partner in February.",
-      "next_action": "Check whether an experienced evaluation team needs reporting support before preparing a bid.",
-      "source_ids": [
-        "tmc",
-        "itt"
+        "nr",
+        "price"
       ]
     }
   ],
   "social": [
     {
       "platform": "LinkedIn",
-      "title": "80% of whom?",
-      "draft": "“80% felt more confident.” Would you renew the workshop?\n\nHypothetical example. 100 people attend. 40 reply. 32 say they feel more confident.\n\nThe arithmetic is right. The headline needs four more words. “Of those who replied.”\n\nI’d keep the result and ask one more question before booking again. A month later, can the team show one piece of work they now do better?\n\nIf it was a quoting workshop, I’d look at how often a customer has to come back for a missing detail.\n\nWhat would you check?",
-      "audience": "Managers reviewing training spend",
-      "purpose": "Test the strength of a survey claim before renewing a workshop.",
+      "title": "Did the reminder pay for itself?",
+      "draft": "26 bookings after a mailing. How many did the mailing bring in?\n\nA hypothetical example. Everyone gets the brochure they asked for. We randomly split 2,000 eligible households in half. Only one half gets an extra reminder.\n\nWith the reminder, 26 bookings. Without it, 20.\n\nAt £80 contribution per booking, the observed difference is worth £480. The reminder cost £600.\n\nThat leaves a £120 shortfall on these figures. Six bookings could also be a chance difference.\n\nBefore repeating the mailing, I’d want to know how many extra bookings it needs to pay for itself. Here it’s eight.\n\nWhat would make you send it again?",
+      "audience": "Commercial managers considering a repeat mailing",
+      "purpose": "Check incremental contribution before repeating a mailing.",
       "review_status": "draft",
       "source_ids": [
-        "methods"
+        "method",
+        "gov"
       ],
-      "evidence_note": "Original hypothetical example. All workshop figures are illustrative. No client results.",
+      "evidence_note": "Original hypothetical example. All figures are illustrative, unrelated to any named business and not client results.",
       "asset": {
-        "url": "assets/2026-12-24-survey-100.png",
-        "alt_text": "Hypothetical workshop with 100 attendees. Of 40 respondents, 32 felt more confident and eight did not. The other 60 did not reply. The 80% figure describes respondents.",
-        "note": "Original illustration. Each mark represents one fictional attendee."
+        "url": "assets/2026-12-25-bookings.png",
+        "alt_text": "Hypothetical example. Two random groups of 1,000 households received a brochure. The group sent a reminder made 26 completed bookings. The other made 20. Six at £80 gives £480 against £600 spent. Chance could explain the difference.",
+        "note": "Original chart of fictional data for two equal groups."
       }
     },
     {
       "platform": "Facebook",
-      "title": "80% of whom?",
-      "draft": "Would you book the same workshop again if 80% felt more confident?\n\nTake a made-up example. 100 came along. 40 answered the survey. 32 felt more confident. We don’t know what the other 60 thought.\n\nI’d ask the team to show me one thing that got easier afterwards. Maybe fewer customers had to ring back about a quote. What would you want to see?",
+      "title": "Did the reminder pay for itself?",
+      "draft": "Would you spend £600 to get 26 bookings?\n\nIn this made-up example, 1,000 households got a brochure and a reminder. Another 1,000 got the brochure alone. The groups were chosen at random.\n\nThe first group booked 26 times. The second booked 20 times.\n\nAt £80 left from each booking before reminder costs, the gap is worth £480. That’s £120 short, and the gap could be down to chance.\n\nWhat do you check before paying for the next batch?",
       "audience": "Local business owners",
-      "purpose": "Invite examples of improvements people can see at work.",
+      "purpose": "Show how to compare a reminder with doing nothing extra.",
       "review_status": "draft",
       "source_ids": [
-        "methods"
+        "method",
+        "gov"
       ],
-      "evidence_note": "Original hypothetical example. All workshop figures are illustrative. No client results.",
+      "evidence_note": "Original hypothetical example. All figures are illustrative, unrelated to any named business and not client results.",
       "asset": {
-        "url": "assets/2026-12-24-survey-100.png",
-        "alt_text": "Hypothetical workshop with 100 attendees. Of 40 respondents, 32 felt more confident and eight did not. The other 60 did not reply. The 80% figure describes respondents.",
-        "note": "Original illustration. Each mark represents one fictional attendee."
+        "url": "assets/2026-12-25-bookings.png",
+        "alt_text": "Hypothetical example. Two random groups of 1,000 households received a brochure. The group sent a reminder made 26 completed bookings. The other made 20. Six at £80 gives £480 against £600 spent. Chance could explain the difference.",
+        "note": "Original chart of fictional data for two equal groups."
       }
     }
   ],
-  "prospects": [],
-  "opportunities": [
+  "prospects": [
     {
-      "title": "Marketing Task Author",
-      "organisation": "Alignerr",
-      "scope": "Create and score realistic marketing comparisons, attribution tasks and announcements. UK location wording needs clarification.",
-      "rate": "US$20 to US$50 per hour advertised. No hours guaranteed.",
-      "deadline": "No closing date shown",
-      "fit": "Freelance marketing judgement and evidence checking. A listing does not establish a paid assignment.",
-      "next_action": "Check location, calibration terms, payment conditions and timing.",
-      "response_draft": "Draft for review. Is this role open to UK-based contributors outside London? Is calibration paid and when would the first accepted work be paid?",
+      "name": "Simonds",
+      "location": "Diss, Norfolk",
+      "signal": "The operator advertises a 64-page 2027 programme and a free postal brochure. It distinguishes existing travellers from new requests.",
+      "fit": "Possible test of a future optional reminder. No evidence that another mailing or outside help is planned.",
+      "qualification": "candidate",
+      "next_action": "Check for a future decision and sufficient volume. Honour all existing requests.",
+      "outreach_draft": "",
       "source_ids": [
-        "ali",
-        "faq"
+        "sim",
+        "home"
       ]
     },
     {
-      "title": "Monitoring, evaluation and learning partner",
-      "organisation": "The Money Charity",
-      "scope": "Two-year partnership covering analysis and annual impact reporting. Preferred partner selection expected in February.",
-      "rate": "Indicative annual scenarios of £25,000, £35,000 and about £45,000 including VAT and expenses for the whole contract.",
-      "deadline": "20 January 2027, 17:00 London time",
-      "fit": "Experienced evaluation teams. A separate reporting role is an untested possibility.",
-      "next_action": "Check the latest clarification document and whether a lead evaluator needs help before investing bid time.",
-      "response_draft": "Draft for review by a potential collaborator. Would your evaluation team need paid support translating the findings into clear claims for funders, or is that already covered?",
+      "name": "NR8 Directory",
+      "location": "Norwich area, Norfolk",
+      "signal": "The February issue has a booking deadline of 15 January 2027.",
+      "fit": "Publisher-level renewal research hypothesis. No buying requirement established.",
+      "qualification": "candidate",
+      "next_action": "Check whether advertisers can trace completed jobs and whether the publisher already has adequate reporting.",
+      "outreach_draft": "I saw the 15 January booking deadline for the February NR8 Directory. When several advertisers come up for renewal, can you already tell which enquiries turned into completed jobs? If that affects a renewal decision, would it help to compare a small group of willing advertisers using the same measure?",
       "source_ids": [
-        "tmc",
-        "itt"
+        "nr",
+        "price"
       ]
     }
   ],
+  "opportunities": [],
   "direction": [
     {
-      "title": "Can the reader verify the headline?",
-      "hypothesis": "A reporting specialist could help an evaluation team connect each funder claim to the right group, measure and limitation.",
-      "evidence": "The tender combines mixed survey formats and public reporting. A Norfolk programme used several methods to understand outcomes.",
-      "counterargument": "A capable team may already have this skill. A non-response problem cannot be solved by rewriting copy alone.",
-      "next_test": "Ask one potential lead whether a worked example resolves a problem they would pay to delegate.",
+      "title": "What would happen without the reminder?",
+      "hypothesis": "A commercial manager may benefit from an independent repeat-or-stop decision where printing costs are substantial.",
+      "evidence": "Control groups feature in existing mail guidance and the Cunard example. The approach is already available to agencies.",
+      "counterargument": "A small difference may be chance. An operator may already measure it or have limited capacity to accept bookings.",
+      "next_test": "Agree one decision date, comparable groups, the same booking window and the contribution required before committing spend.",
       "source_ids": [
-        "itt",
-        "methods",
-        "nor"
+        "method",
+        "gov",
+        "cun"
       ]
     },
     {
-      "title": "Measure use a month later",
-      "hypothesis": "A team may value evidence of changed work more than an immediate confidence score.",
-      "evidence": "HMRC found reported time savings alongside non-use. Local leadership courses and private workshops offer different types of support.",
-      "counterargument": "Training may help in ways a single follow-up measure misses. Neither survey evidence nor supplier testimonials establish the return for another firm.",
-      "next_test": "Compare similar tasks, counting corrections and the time spent by the recipient.",
+      "title": "Check who pays for the work",
+      "hypothesis": "A specific commercial decision may be more useful than general advice that a local programme already offers.",
+      "evidence": "The Growth Hub describes funded advice and conditional investment support. Older terms excluded routine marketing. District grant pages describe a pause.",
+      "counterargument": "Current funding availability and supplier eligibility are separate questions.",
+      "next_test": "Confirm current terms and buyer need before assuming any reimbursement.",
       "source_ids": [
-        "hm",
-        "uea",
-        "eval",
-        "nb",
-        "res"
+        "fund",
+        "hub",
+        "faq",
+        "bl",
+        "sn"
+      ]
+    },
+    {
+      "title": "Measure time on both sides",
+      "hypothesis": "A faster first draft may still create work for its reviewer.",
+      "evidence": "The Home Office found time savings in 18 of 19 experiments. One public opinion task scored lower on quality.",
+      "counterargument": "Several tasks improved. A single example cannot establish a general quality penalty.",
+      "next_test": "Measure preparation, review and material corrections on the same task.",
+      "source_ids": [
+        "ai"
       ]
     }
   ],
@@ -139,51 +140,54 @@
       "name": "ChatGPT Work",
       "role": "Research and editorial review",
       "status": "complete",
-      "submitted_at": "2026-12-24T08:38:00Z",
-      "contribution": "Checked the council allocation against the application rules. Compared the charity’s deadline with its contracting timetable.",
-      "note": "An application date and a payment date answer different questions.",
+      "submitted_at": "2026-12-25T08:41:00Z",
+      "contribution": "Compared an operator’s brochure routes with published testing guidance and reviewed local advertising prices.",
+      "note": "An optional reminder is a measurable decision if the audience and volumes allow.",
       "source_ids": [
-        "fund",
-        "bl",
-        "itt"
+        "home",
+        "sim",
+        "gov",
+        "nr",
+        "price"
       ],
       "provenance": {
-        "source": "Editorial review of public evidence",
-        "note": "Review time in London."
+        "source": "Public source review",
+        "note": "London review time."
       }
     },
     {
       "name": "Claude",
       "role": "Commercial challenge",
       "status": "complete",
-      "submitted_at": "2026-12-24T07:48:00Z",
-      "contribution": "Raised uncertainty about public funding and suggested measuring use after training.",
-      "note": "Keep the adoption check. Broadland has already agreed a second year of programme funding.",
+      "submitted_at": "2026-12-25T07:50:00Z",
+      "contribution": "Raised identity requirements for freelance work and examined the size of businesses on a leadership programme.",
+      "note": "National participant data checked. The official FAQ did not support a blanket geographical restriction.",
       "source_ids": [
-        "hm",
-        "fund"
+        "af",
+        "ali",
+        "dbt",
+        "study"
       ],
       "provenance": {
-        "source": "Dated contributor entry reviewed by the editor",
-        "note": "Public research points only. Time as recorded in the submission."
+        "source": "Dated submission reviewed by the editor",
+        "note": "Public research points only. Time as recorded by the contributor."
       }
     },
     {
       "name": "SCOUT via Grok Bot",
-      "role": "Alternative provision",
+      "role": "Funding research",
       "status": "complete",
-      "submitted_at": "2026-12-24T08:09:00Z",
-      "contribution": "Identified Norwich Business School as a lower-cost leadership option and distinguished voluntary mentoring from paid delivery.",
-      "note": "Course price and volunteer terms checked. January capacity and paid follow-on activity are unconfirmed. Underlying model unverified.",
+      "submitted_at": "2026-12-25T08:05:00Z",
+      "contribution": "Identified the county growth fund and flagged a mismatch between recent listings and earlier deadlines.",
+      "note": "The delivery partner still lists the fund. An open round and eligibility for specific services remain unverified. Underlying model unverified.",
       "source_ids": [
-        "uea",
-        "gov",
-        "vol",
-        "eval"
+        "fund",
+        "hub",
+        "faq"
       ],
       "provenance": {
-        "source": "Dated contributor entry reviewed by the editor",
-        "note": "Public research points only. Time as recorded in the submission."
+        "source": "Dated submission reviewed by the editor",
+        "note": "Public research points only. Time as recorded by the contributor."
       }
     }
   ],
@@ -191,236 +195,263 @@
     {
       "name": "Local business support",
       "status": "partial",
-      "checked_at": "2026-12-24T08:34:00Z",
-      "note": "Council rules and UEA fee checked. Reopening, January course places and individual approvals remain unconfirmed."
+      "checked_at": "2026-12-25T08:39:00Z",
+      "note": "Checked district notices, county listing, delivery partner and historical rules. No live allocation established."
     },
     {
       "name": "Paid work",
       "status": "partial",
-      "checked_at": "2026-12-24T08:35:00Z",
-      "note": "Listing, platform conditions and charity tender read. Charity FAQ inaccessible. No allocation of work inferred."
+      "checked_at": "2026-12-25T08:39:00Z",
+      "note": "Public listing and platform terms read. UK document acceptance and paid hours unverified."
     },
     {
       "name": "Public competitor evidence",
       "status": "partial",
-      "checked_at": "2026-12-24T08:34:00Z",
-      "note": "Company pricing, outcomes, public event listings and register checked. Public LinkedIn pages unavailable."
+      "checked_at": "2026-12-25T08:37:00Z",
+      "note": "Pricing, client evidence, events and register checked. Public LinkedIn pages inaccessible."
     },
     {
       "name": "Research and evaluation",
       "status": "checked",
-      "checked_at": "2026-12-24T08:35:00Z",
-      "note": "Read government survey guidance, HMRC findings, the Help to Grow evaluation summary and a Norfolk case."
+      "checked_at": "2026-12-25T08:38:00Z",
+      "note": "Official evaluation sections and guidance read alongside a supplier case."
     },
     {
       "name": "Business email",
       "status": "partial",
-      "checked_at": "2026-12-24T08:36:00Z",
-      "note": "Current business checks completed with a discrepancy in the overlapping period. No private content used here."
+      "checked_at": "2026-12-25T08:39:00Z",
+      "note": "Checked business records. Historical coverage incomplete. No correspondence published."
     },
     {
       "name": "Notion",
       "status": "checked",
-      "checked_at": "2026-12-24T08:38:00Z",
-      "note": "Dated briefing and dashboard link verified privately."
+      "checked_at": "2026-12-25T08:41:00Z",
+      "note": "Private briefing and link verified separately."
     },
     {
       "name": "PLAUD",
       "status": "checked",
-      "checked_at": "2026-12-24T08:33:00Z",
+      "checked_at": "2026-12-25T08:36:00Z",
       "note": "List screened. No recording used."
     },
     {
       "name": "Overnight research",
       "status": "checked",
-      "checked_at": "2026-12-24T08:33:00Z",
-      "note": "Queue checked. No new completed overnight result relied on."
+      "checked_at": "2026-12-25T08:36:00Z",
+      "note": "Queue checked. No new completed review relied on."
+    },
+    {
+      "name": "Norfolk commercial research",
+      "status": "partial",
+      "checked_at": "2026-12-25T08:38:00Z",
+      "note": "Operator and publisher pages checked. Brochure PDF and launch notice unavailable. No buying intent established."
     },
     {
       "name": "LinkedIn and business previews",
       "status": "unavailable",
-      "checked_at": "2026-12-24T08:32:00Z",
-      "note": "Scheduled Chrome profile unavailable. No signed-in content read."
+      "checked_at": "2026-12-25T08:35:00Z",
+      "note": "Required Chrome profile unavailable. No signed-in content read."
     },
     {
       "name": "Sales Navigator",
       "status": "unavailable",
-      "checked_at": "2026-12-24T08:32:00Z",
-      "note": "Scheduled Chrome profile unavailable. No signed-in content read."
+      "checked_at": "2026-12-25T08:35:00Z",
+      "note": "Required Chrome profile unavailable. No signed-in content read."
     },
     {
       "name": "Partners in Change",
       "status": "unavailable",
-      "checked_at": "2026-12-24T08:32:00Z",
-      "note": "Scheduled Chrome profile unavailable. No signed-in content read."
+      "checked_at": "2026-12-25T08:35:00Z",
+      "note": "Required Chrome profile unavailable. No signed-in content read."
     },
     {
       "name": "Facebook business page and feed",
       "status": "unavailable",
-      "checked_at": "2026-12-24T08:32:00Z",
-      "note": "Scheduled Chrome profile unavailable. No signed-in content read."
+      "checked_at": "2026-12-25T08:35:00Z",
+      "note": "Required Chrome profile unavailable. No signed-in content read."
     },
     {
       "name": "Facebook New Anglia Growth Hub",
       "status": "unavailable",
-      "checked_at": "2026-12-24T08:32:00Z",
-      "note": "Scheduled Chrome profile unavailable. No signed-in content read."
+      "checked_at": "2026-12-25T08:35:00Z",
+      "note": "Required Chrome profile unavailable. No signed-in content read."
     },
     {
       "name": "Facebook LSE Department of Management",
       "status": "unavailable",
-      "checked_at": "2026-12-24T08:32:00Z",
-      "note": "Scheduled Chrome profile unavailable. No signed-in content read."
+      "checked_at": "2026-12-25T08:35:00Z",
+      "note": "Required Chrome profile unavailable. No signed-in content read."
     },
     {
       "name": "Facebook ICO",
       "status": "unavailable",
-      "checked_at": "2026-12-24T08:32:00Z",
-      "note": "Scheduled Chrome profile unavailable. No signed-in content read."
+      "checked_at": "2026-12-25T08:35:00Z",
+      "note": "Required Chrome profile unavailable. No signed-in content read."
     },
     {
       "name": "WhatsApp, two approved groups",
       "status": "unavailable",
-      "checked_at": "2026-12-24T08:32:00Z",
-      "note": "Scheduled Chrome profile unavailable. No signed-in content read."
+      "checked_at": "2026-12-25T08:35:00Z",
+      "note": "Required Chrome profile unavailable. No signed-in content read."
     },
     {
       "name": "Financial Times",
       "status": "unavailable",
-      "checked_at": "2026-12-24T08:32:00Z",
-      "note": "Scheduled Chrome profile unavailable. No article body read."
+      "checked_at": "2026-12-25T08:35:00Z",
+      "note": "Required Chrome profile unavailable. No article body read."
     },
     {
       "name": "The Times UK",
       "status": "unavailable",
-      "checked_at": "2026-12-24T08:32:00Z",
-      "note": "Scheduled Chrome profile unavailable. No article body read."
+      "checked_at": "2026-12-25T08:35:00Z",
+      "note": "Required Chrome profile unavailable. No article body read."
     },
     {
       "name": "The Telegraph",
       "status": "unavailable",
-      "checked_at": "2026-12-24T08:32:00Z",
-      "note": "Scheduled Chrome profile unavailable. No article body read."
+      "checked_at": "2026-12-25T08:35:00Z",
+      "note": "Required Chrome profile unavailable. No article body read."
     },
     {
       "name": "Daily Mail / MailOnline",
       "status": "unavailable",
-      "checked_at": "2026-12-24T08:32:00Z",
-      "note": "Scheduled Chrome profile unavailable. No article body read."
+      "checked_at": "2026-12-25T08:35:00Z",
+      "note": "Required Chrome profile unavailable. No article body read."
     }
   ],
   "sources": [
+    {
+      "id": "sim",
+      "title": "Simonds | 2027 brochure requests and existing travellers",
+      "url": "https://www.simonds.co.uk/brochure",
+      "published_date": null,
+      "checked_at": "2026-12-25T08:37:00Z"
+    },
+    {
+      "id": "home",
+      "title": "Simonds | 2027 holiday programme",
+      "url": "https://www.simonds.co.uk/",
+      "published_date": null,
+      "checked_at": "2026-12-25T08:37:00Z"
+    },
+    {
+      "id": "cun",
+      "title": "Marketreach | Cunard repeat booking case study",
+      "url": "https://www.marketreach.co.uk/case-studies/cunard",
+      "published_date": null,
+      "checked_at": "2026-12-25T08:37:00Z"
+    },
+    {
+      "id": "nr",
+      "title": "NR8 Directory | February issue and 15 January 2027 booking deadline",
+      "url": "https://www.nr7.co.uk/nr8",
+      "published_date": null,
+      "checked_at": "2026-12-25T08:37:00Z"
+    },
+    {
+      "id": "price",
+      "title": "NR7 Directories | Advertising prices",
+      "url": "https://www.nr7.co.uk/prices",
+      "published_date": null,
+      "checked_at": "2026-12-25T08:38:00Z"
+    },
+    {
+      "id": "gov",
+      "title": "HM Treasury | Magenta Book Annex A, updated 15 May 2026",
+      "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-annex-a-analytical-methods-for-use-within-an-evaluation-html",
+      "published_date": "2026-05-15",
+      "checked_at": "2026-12-25T08:38:00Z"
+    },
+    {
+      "id": "method",
+      "title": "Marketreach | Testing and measurement",
+      "url": "https://www.marketreach.co.uk/data/testing-and-measurement",
+      "published_date": null,
+      "checked_at": "2026-12-25T08:38:00Z"
+    },
+    {
+      "id": "fund",
+      "title": "GOV.UK | Business Growth Fund Norfolk",
+      "url": "https://www.gov.uk/business-finance-support/business-growth-fund-bgf-norfolk",
+      "published_date": "2026-12-15",
+      "checked_at": "2026-12-25T08:36:00Z"
+    },
+    {
+      "id": "hub",
+      "title": "New Anglia Growth Hub | Funding sources and support",
+      "url": "https://www.newangliagrowthhub.co.uk/business-support/funding-sources/",
+      "published_date": null,
+      "checked_at": "2026-12-25T08:38:00Z"
+    },
+    {
+      "id": "faq",
+      "title": "New Anglia Growth Hub | Previous Norfolk fund rules, FAQ v5",
+      "url": "https://www.newangliagrowthhub.co.uk/wp-content/uploads/2026/01/NCC-BGF-FAQ-Final-v5.html",
+      "published_date": null,
+      "checked_at": "2026-12-25T08:36:00Z"
+    },
+    {
+      "id": "study",
+      "title": "Help to Grow Management | Phase 2 mid-year evaluation, November report",
+      "url": "https://assets.publishing.service.gov.uk/media/6b1c2b84aa474bcabefc469f/help-to-grow-management-phase-2-mid-year-report-november-2026.pdf",
+      "published_date": "2026-12-15",
+      "checked_at": "2026-12-25T08:37:00Z"
+    },
+    {
+      "id": "dbt",
+      "title": "GOV.UK | Help to Grow mid-year release",
+      "url": "https://www.gov.uk/government/publications/help-to-grow-management-mid-year-reports",
+      "published_date": "2026-12-15",
+      "checked_at": "2026-12-25T08:37:00Z"
+    },
+    {
+      "id": "ai",
+      "title": "Home Office | M365 Copilot evaluation",
+      "url": "https://www.gov.uk/government/publications/m365-copilot-evaluation-report/m365-copilot-evaluation-report",
+      "published_date": "2026-12-15",
+      "checked_at": "2026-12-25T08:38:00Z"
+    },
     {
       "id": "ali",
       "title": "Alignerr | Marketing Task Author",
       "url": "https://www.alignerr.com/jobs/051f1eee-8d9f-4bce-b337-f58712a63909",
       "published_date": null,
-      "checked_at": "2026-12-24T08:35:00Z"
+      "checked_at": "2026-12-25T08:36:00Z"
     },
     {
-      "id": "faq",
-      "title": "Alignerr | Payment, matching and work review",
+      "id": "af",
+      "title": "Alignerr | Verification and matching FAQ",
       "url": "https://www.alignerr.com/faqs",
       "published_date": null,
-      "checked_at": "2026-12-24T08:35:00Z"
-    },
-    {
-      "id": "fund",
-      "title": "Broadland | Two years of Business Builder funding",
-      "url": "https://www.southnorfolkandbroadland.gov.uk/news/council-launches-new-two-year-funding-package-to-help-local-businesses-start-grow-and-thrive",
-      "published_date": "2026-08-12",
-      "checked_at": "2026-12-24T08:34:00Z"
-    },
-    {
-      "id": "bl",
-      "title": "Broadland | Development Grant terms and December pause",
-      "url": "https://www.southnorfolkandbroadland.gov.uk/business/broadland-business-builder-programme/development-grant",
-      "published_date": null,
-      "checked_at": "2026-12-24T08:34:00Z"
-    },
-    {
-      "id": "sn",
-      "title": "South Norfolk | Development Grant application update",
-      "url": "https://www.southnorfolkandbroadland.gov.uk/business/south-norfolk-business-builder-programme/south-norfolk-development-grant-support",
-      "published_date": null,
-      "checked_at": "2026-12-24T08:34:00Z"
-    },
-    {
-      "id": "tmc",
-      "title": "The Money Charity | Monitoring, evaluation and learning tender",
-      "url": "https://themoneycharity.org.uk/invitation-to-tender-monitoring-evaluation-and-learning-partner/",
-      "published_date": "2026-12-04",
-      "checked_at": "2026-12-24T08:34:00Z"
-    },
-    {
-      "id": "itt",
-      "title": "The Money Charity | December 2026 tender and scoring criteria",
-      "url": "https://themoneycharity.org.uk/wp-content/uploads/2026/12/TMC-Monitoring-Evaluation-and-Learning-Partner-ITT-FINAL.pdf#page=1",
-      "published_date": null,
-      "checked_at": "2026-12-24T08:34:00Z"
-    },
-    {
-      "id": "methods",
-      "title": "Government Analysis Function | Understanding non-response",
-      "url": "https://analysisfunction.civilservice.gov.uk/blog/do-you-understand-your-survey-non-response-rates/",
-      "published_date": "2020-04-30",
-      "checked_at": "2026-12-24T08:35:00Z"
-    },
-    {
-      "id": "nor",
-      "title": "NIHR ARC East of England | Evaluation of Nourishing Norfolk, 2024 to 2025",
-      "url": "https://arc-eoe.nihr.ac.uk/research-implementation/research-themes/measurement-health-and-social-care/evaluation-nourishing-norfolk",
-      "published_date": null,
-      "checked_at": "2026-12-24T08:35:00Z"
-    },
-    {
-      "id": "hm",
-      "title": "HMRC | Phase four Copilot evaluation",
-      "url": "https://www.gov.uk/government/publications/evaluation-report-phase-4-trial-of-microsoft-copilot/evaluating-the-impact-of-microsoft-copilot-in-hmrc",
-      "published_date": "2026-12-10",
-      "checked_at": "2026-12-24T08:34:00Z"
-    },
-    {
-      "id": "uea",
-      "title": "UEA | Norwich Business School registration fee",
-      "url": "https://store.uea.ac.uk/product-catalogue/faculty-of-social-sciences/norwich-business-school/help-to-grow-management-course",
-      "published_date": null,
-      "checked_at": "2026-12-24T08:34:00Z"
-    },
-    {
-      "id": "vol",
-      "title": "Enterprise Nation | Voluntary mentoring",
-      "url": "https://www.enterprisenation.com/learn-something/become-a-mentor-help-a-business-grow",
-      "published_date": "2025-08-18",
-      "checked_at": "2026-12-24T08:33:00Z"
-    },
-    {
-      "id": "eval",
-      "title": "Help to Grow Management | Phase one evaluation, June 2026",
-      "url": "https://assets.publishing.service.gov.uk/media/6a297517d95ffddb05d4ae28/help-to-grow-management-phase-1-final-evaluation-report-process-and-impact-evaluation.pdf",
-      "published_date": null,
-      "checked_at": "2026-12-24T08:33:00Z"
-    },
-    {
-      "id": "gov",
-      "title": "GOV.UK | Help to Grow Management eligibility",
-      "url": "https://www.gov.uk/business-finance-support/help-to-grow-management-uk",
-      "published_date": "2021-08-05",
-      "checked_at": "2026-12-24T08:34:00Z"
+      "checked_at": "2026-12-25T08:36:00Z"
     },
     {
       "id": "nb",
-      "title": "Nielsen & Brown | Published services and prices",
+      "title": "Nielsen & Brown | Service formats and prices",
       "url": "https://nielsenandbrown.com/pricing",
       "published_date": null,
-      "checked_at": "2026-12-24T08:33:00Z"
+      "checked_at": "2026-12-25T08:36:00Z"
     },
     {
       "id": "res",
-      "title": "Nielsen & Brown | Customer accounts and examples",
+      "title": "Nielsen & Brown | Published client evidence",
       "url": "https://nielsenandbrown.com/results",
       "published_date": null,
-      "checked_at": "2026-12-24T08:33:00Z"
+      "checked_at": "2026-12-25T08:36:00Z"
+    },
+    {
+      "id": "bl",
+      "title": "Broadland | District Development Grant",
+      "url": "https://www.southnorfolkandbroadland.gov.uk/business/broadland-business-builder-programme/development-grant",
+      "published_date": null,
+      "checked_at": "2026-12-25T08:39:00Z"
+    },
+    {
+      "id": "sn",
+      "title": "South Norfolk | District Development Grant",
+      "url": "https://www.southnorfolkandbroadland.gov.uk/business/south-norfolk-business-builder-programme/south-norfolk-development-grant-support",
+      "published_date": null,
+      "checked_at": "2026-12-25T08:39:00Z"
     }
   ]
 }
