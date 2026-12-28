@@ -1,163 +1,161 @@
 {
   "schema_version": 1,
   "status": "published",
-  "briefing_date": "2026-12-27",
-  "published_at": "2026-12-27T08:39:49Z",
+  "briefing_date": "2026-12-28",
+  "published_at": "2026-12-28T08:42:04Z",
   "timezone": "Europe/London",
   "publication": {
     "method": "scheduled",
     "scheduled_run_verified_at": "2026-12-19T08:44:00Z"
   },
-  "summary": "Who checks the promise in a customer proposal? Count the time spent getting it right. Norfolk offers funded support, but two public descriptions give different entry tests.",
+  "summary": "Approving a finished advert and agreeing how it will be made are separate decisions. A marketing insurance form gives agency owners a practical way to test their brief.",
   "priorities": [
     {
-      "title": "Before paying for advice, identify the gap",
-      "why": "The Norfolk provider offers diagnostic work, a plan and help with implementation. Its checklist differs from the national description.",
-      "next_action": "When the Hub reopens on 4 January, establish which criteria apply and whether an adviser will review a live document in time.",
+      "title": "Can the writer find the client’s instructions?",
+      "why": "Hiscox marketing form 23056, section 3.9, asks about prior client agreement to AI use and human checking before use. This is one form. Requirements vary.",
+      "next_action": "Take one redacted job and trace what was agreed before drafting, who checked the claims and what the client approved.",
       "source_ids": [
-        "gov",
-        "hub",
-        "open"
+        "form",
+        "index",
+        "gall",
+        "zur"
       ]
     },
     {
-      "title": "Check the scope of Music Hub marketing",
-      "why": "The notice estimates another tender notice in September 2027. It does not guarantee another marketing intake.",
-      "next_action": "Check whether a specialist can supply 1e alone before the January enquiry deadline.",
+      "title": "Check the Norfolk supplier route",
+      "why": "The council describes free directory listings and expressly disclaims preferred supplier status. The portal and current programme describe different funding sources.",
+      "next_action": "When the Growth Hub reopens on 4 January, confirm whether advisers use the directory and how paid delivery partners are appointed.",
       "source_ids": [
-        "music",
-        "june",
-        "dec"
+        "portal",
+        "reg",
+        "fund",
+        "open"
       ]
     }
   ],
   "social": [
     {
       "platform": "LinkedIn",
-      "title": "Who got the ten minutes?",
-      "draft": "The proposal took ten minutes less to write. Who got those ten minutes?\n\nA fictional example. A sales manager normally spends 20 minutes drafting and a colleague spends five checking. With AI, drafting takes ten minutes. The colleague spends 15 tracing a delivery promise back to the original quote.\n\nBoth routes took 25 minutes. The second could still be better if it caught a mistake the first missed.\n\nFor the next proposal, I’d record drafting time, checking time and what changed before sign-off. Which figure does your team already know?",
-      "audience": "Sales managers and consultancy directors",
-      "purpose": "Measure the work through to approval.",
+      "title": "Before the writer starts",
+      "draft": "The client approved the ad at 11. What did they agree before 9?\n\nA fictional campaign. At 9, the writer uses AI to draft the copy. At 10, an editor checks the claims. At 11, the client approves the final proof.\n\nThe team can find the last two records. Nobody can find what was agreed about using AI at the start. That agreement might already be in the client contract.\n\nI’d look there first. Then I’d put a link to the relevant instruction in the next brief so the writer can see it before starting.\n\nWhere would a freelancer joining your team tomorrow find that instruction?",
+      "audience": "Agency directors and account managers",
+      "purpose": "Check that freelancers can find agreed instructions.",
       "review_status": "draft",
       "source_ids": [],
-      "evidence_note": "Original hypothetical example. The numbers are illustrative, not client results.",
+      "evidence_note": "Original hypothetical example. Times are illustrative, not client results.",
       "asset": {
-        "url": "assets/2026-12-27-proposal-time.png",
-        "alt_text": "Illustrative proposal times. Usual draft 20 minutes and checks 5. AI-assisted draft 10 minutes and checks 15. Both total 25 minutes including corrections.",
-        "note": "Original chart. All figures are illustrative and do not represent client results."
+        "url": "assets/2026-12-28-client-agreement.png",
+        "alt_text": "Fictional campaign timeline. At 09:00 AI drafting begins with no prior decision located. At 10:00 the editor records claim checks. At 11:00 the client approves the final proof.",
+        "note": "Original fictional example. Times are illustrative and do not represent client work."
       }
     },
     {
       "platform": "Facebook",
-      "title": "What did Friday mean?",
-      "draft": "Imagine a quote that says “delivery on Friday”. The supplier actually promised to confirm the date on Friday.\n\nIn this made-up example, AI saved ten minutes writing the quote. Checking the promise took an extra ten. The useful bit was catching the difference before the customer made plans.\n\nWhen you check a quote, which promise do you always go back to the original for?",
+      "title": "One line for your next brief",
+      "draft": "Imagine you’ve asked someone to write an advert. You’re happy for them to use AI to tidy the wording, but you want every customer quote left exactly as supplied.\n\nThat’s a made-up example. Would the person writing the ad know your preference before they started?\n\nOne useful line for the next brief is “You can use AI for ___, but please leave ___ to us.”",
       "audience": "Local business owners",
-      "purpose": "Invite examples of promises worth checking.",
+      "purpose": "Make preferences clear before commissioning copy.",
       "review_status": "draft",
       "source_ids": [],
-      "evidence_note": "Original hypothetical example. The numbers are illustrative, not client results.",
+      "evidence_note": "Original hypothetical example. Times are illustrative, not client results.",
       "asset": {
-        "url": "assets/2026-12-27-proposal-time.png",
-        "alt_text": "Illustrative proposal times. Usual draft 20 minutes and checks 5. AI-assisted draft 10 minutes and checks 15. Both total 25 minutes including corrections.",
-        "note": "Original chart. All figures are illustrative and do not represent client results."
+        "url": "assets/2026-12-28-client-agreement.png",
+        "alt_text": "Fictional campaign timeline. At 09:00 AI drafting begins with no prior decision located. At 10:00 the editor records claim checks. At 11:00 the client approves the final proof.",
+        "note": "Original fictional example. Times are illustrative and do not represent client work."
       }
     }
   ],
   "prospects": [],
-  "opportunities": [
-    {
-      "title": "Media and marketing, sub-lot 1e",
-      "organisation": "Norfolk County Council for Norfolk and Suffolk Music Hub",
-      "scope": "Potential supplier framework. The £900,000 estimate covers all infrastructure. No work is guaranteed. Estimated start 1 May 2027.",
-      "rate": "No separate marketing fee identified.",
-      "deadline": "Enquiries 15 January 2027 at 10:00 GMT. Tenders 29 January 2027 at 10:00 GMT.",
-      "fit": "Unconfirmed. The codes cover security and events. The earlier award groups nine identifiers within Lot 1, without an identifiable marketing count.",
-      "next_action": "Establish whether a communications review is eligible and whether 1e is included in the estimated 1 September 2027 notice.",
-      "response_draft": "",
-      "source_ids": [
-        "music",
-        "june",
-        "dec"
-      ]
-    }
-  ],
+  "opportunities": [],
   "direction": [
     {
-      "title": "Time the whole proposal",
-      "hypothesis": "Some teams may gain more from catching a mistaken promise than from drafting faster.",
-      "evidence": "In 19 short Home Office exercises, average task time fell by 28%. The evaluation could not establish a wider productivity gain.",
-      "counterargument": "Average quality scores improved too. Existing sign-off could already cover the risk.",
-      "next_test": "Compare drafting, correction time and factual changes on similar proposals. Drop the extra check if it adds effort without preventing errors.",
+      "title": "Test one brief before commissioning more policy work",
+      "hypothesis": "An agency might value help making an existing client decision visible to everyone who works on the job.",
+      "evidence": "Industry templates, local consultancy and broader AI audits already exist. Insurer commentary highlights controls in everyday work.",
+      "counterargument": "The director may solve it in minutes by linking the existing agreement. A single job cannot prove consistent practice.",
+      "next_test": "Check whether someone new to the job can locate the instruction and source for a material claim. Measure clarification requests and checking time.",
       "source_ids": [
-        "eval"
+        "ipa",
+        "poll",
+        "nb",
+        "form",
+        "zur"
       ]
     },
     {
-      "title": "Check what funded support includes",
-      "hypothesis": "The most useful question for an owner is whether someone can help with the actual work before its deadline.",
-      "evidence": "The national listing asks for five staff and over three years trading. Local triage considers three active people including contractors, turnover, growth and plans. Separately, Go Digital warns of possible waiting lists and requires proof of purchase for reimbursement.",
-      "counterargument": "Different stages may explain the criteria. An adviser or a practical workshop may already cover the task.",
-      "next_test": "Ask which route applies and compare individual access, whole-team delivery and follow-up separately.",
+      "title": "Choose the right type of free support",
+      "hypothesis": "A free adoption plan may already answer the business owner’s question.",
+      "evidence": "Founderz describes a conversation with an AI coach. Dell advertises a free 30-minute session for its customers. The Norfolk Growth Hub describes implementation help.",
+      "counterargument": "The provider pages do not establish whole-team availability or review of a particular client file.",
+      "next_test": "Ask about delivery, access and the specific output before buying additional help.",
       "source_ids": [
         "gov",
-        "hub",
-        "digital",
-        "guide",
-        "training",
-        "nb"
+        "dir",
+        "ms",
+        "dell",
+        "hub"
+      ]
+    },
+    {
+      "title": "Look at the task behind a productivity average",
+      "hypothesis": "Research and summarisation may need different checks.",
+      "evidence": "The Home Office reported average time savings of 28% across 19 short experiments. Quality on one public-opinion research task scored 13% lower with Copilot.",
+      "counterargument": "Brief summaries improved. Short tests cannot establish a general effect on business output.",
+      "next_test": "Compare the time a recipient spends verifying the source and correcting the claim.",
+      "source_ids": [
+        "study"
       ]
     }
   ],
   "contributors": [
     {
       "name": "ChatGPT Work",
-      "submitted_at": "2026-12-27T08:39:28Z",
-      "contribution": "Compared the local screening criteria with national guidance and checked the earlier award and the next notice estimate.",
-      "note": "Editorial synthesis of public sources.",
+      "submitted_at": "2026-12-28T08:41:42Z",
+      "contribution": "Checked a marketing proposal form, the Norfolk supplier directory and provider descriptions against published guidance.",
+      "note": "Editorial synthesis of public evidence.",
       "source_ids": [
-        "hub",
-        "gov",
-        "music",
-        "june",
-        "dec"
+        "form",
+        "portal",
+        "reg",
+        "dell"
       ],
       "role": "Research and editorial review",
       "status": "complete",
       "provenance": {
-        "source": "Public evidence reviewed by Work",
+        "source": "Public sources reviewed by Work",
         "note": "Original analysis."
       }
     },
     {
       "name": "Claude",
-      "submitted_at": "2026-12-27T07:53:00Z",
-      "contribution": "Flagged overlap with funded Norfolk support, the previous Music Hub procurement and limits on inferring team gains from individual AI use.",
-      "note": "The extent of substitution and the number of marketing suppliers remain unclear.",
+      "submitted_at": "2026-12-28T07:48:00Z",
+      "contribution": "Suggested testing a professional indemnity renewal as a reason to review AI controls and tracing important claims back to evidence.",
+      "note": "Forms vary. No universal requirement or commercial benefit inferred.",
       "source_ids": [
-        "gov",
-        "june",
-        "eval"
+        "gall",
+        "trade"
       ],
       "role": "Independent contributor",
       "status": "complete",
       "provenance": {
         "source": "Dated contribution reviewed by Work",
-        "note": "Submission time as stated. Only public research summarised."
+        "note": "Time as stated. Public evidence only."
       }
     },
     {
       "name": "SCOUT via Grok Bot",
-      "submitted_at": "2026-12-27T08:10:00Z",
-      "contribution": "Highlighted the reopening provision and the mismatch between the 1e heading and its classification codes.",
-      "note": "The estimated date is not an intake guarantee. Underlying model unverified.",
+      "submitted_at": "2026-12-28T08:06:00Z",
+      "contribution": "Flagged national coaching and software offers as alternatives even where local funding is limited.",
+      "note": "Specific eligibility and delivery vary. Underlying model unverified.",
       "source_ids": [
-        "music"
+        "gov",
+        "dir"
       ],
       "role": "Independent contributor",
       "status": "complete",
       "provenance": {
         "source": "Dated contribution reviewed by Work",
-        "note": "Submission time as stated. Only public research summarised."
+        "note": "Time as stated. Public evidence only."
       }
     }
   ],
@@ -166,194 +164,243 @@
       "name": "LinkedIn activity and business previews",
       "status": "unavailable",
       "note": "Attended Chrome needed. Alexander profile unavailable. 20 Dec manual sample.",
-      "checked_at": "2026-12-27T08:31:00Z"
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "Sales Navigator leads and accounts",
       "status": "unavailable",
       "note": "Attended Chrome needed. Alexander profile unavailable. 20 Dec manual sample.",
-      "checked_at": "2026-12-27T08:31:00Z"
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "Partners in Change Community",
       "status": "unavailable",
       "note": "Attended Chrome needed. Alexander profile unavailable. 17 Dec group sample.",
-      "checked_at": "2026-12-27T08:31:00Z"
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "Facebook | Resourcefulness Independent AI Management and business feed",
       "status": "unavailable",
       "note": "Attended Chrome needed. Alexander profile unavailable. 20 Dec manual sample.",
-      "checked_at": "2026-12-27T08:31:00Z"
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "Facebook | New Anglia Growth Hub",
       "status": "unavailable",
       "note": "Attended Chrome needed. Alexander profile unavailable. 20 Dec manual sample.",
-      "checked_at": "2026-12-27T08:31:00Z"
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "Facebook | LSE Department of Management",
       "status": "unavailable",
       "note": "Attended Chrome needed. Alexander profile unavailable. 20 Dec manual sample.",
-      "checked_at": "2026-12-27T08:31:00Z"
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "Facebook | ICO",
       "status": "unavailable",
       "note": "Attended Chrome needed. Alexander profile unavailable. 20 Dec manual sample.",
-      "checked_at": "2026-12-27T08:31:00Z"
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "WhatsApp, two approved groups",
       "status": "unavailable",
       "note": "Attended Chrome needed. Alexander profile unavailable. No chat read. 20 Dec preview only.",
-      "checked_at": "2026-12-27T08:31:00Z"
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "Financial Times",
       "status": "unavailable",
       "note": "Attended Chrome needed. Alexander profile unavailable. No article body read. 20 Dec manual sample.",
-      "checked_at": "2026-12-27T08:31:00Z"
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "The Times UK",
       "status": "unavailable",
       "note": "Attended Chrome needed. Alexander profile unavailable. No article body read. 21 Dec interactive sample.",
-      "checked_at": "2026-12-27T08:31:00Z"
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "The Telegraph",
       "status": "unavailable",
       "note": "Attended Chrome needed. Alexander profile unavailable. No article body read. 20 Dec manual sample.",
-      "checked_at": "2026-12-27T08:31:00Z"
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "Daily Mail / MailOnline",
       "status": "unavailable",
       "note": "Attended Chrome needed. Alexander profile unavailable. No article body read. 20 Dec manual sample.",
-      "checked_at": "2026-12-27T08:31:00Z"
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "Business Gmail",
       "status": "partial",
-      "note": "Business connector checked. Historical completeness unresolved.",
-      "checked_at": "2026-12-27T08:39:28Z"
+      "note": "Business connector checked. Historical coverage incomplete.",
+      "checked_at": "2026-12-28T08:36:00Z"
     },
     {
       "name": "Notion",
       "status": "checked",
-      "note": "Dated evidence and delivery checked privately.",
-      "checked_at": "2026-12-27T08:39:28Z"
+      "note": "Evidence and delivery checked privately.",
+      "checked_at": "2026-12-28T08:41:00Z"
     },
     {
       "name": "PLAUD",
       "status": "checked",
       "note": "Title and date screening only.",
-      "checked_at": "2026-12-27T08:39:28Z"
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "Overnight research",
       "status": "partial",
-      "note": "No fresh completed delivery verified.",
-      "checked_at": "2026-12-27T08:39:28Z"
+      "note": "No fresh substantive delivery verified.",
+      "checked_at": "2026-12-28T08:35:00Z"
     },
     {
       "name": "Public research",
       "status": "partial",
-      "note": "Dated evidence and older context reviewed. No signed-in coverage. Only cloud Chrome was available.",
-      "checked_at": "2026-12-27T08:39:28Z"
+      "note": "Public documents and programme pages checked. No signed-in Chrome sources or newspaper bodies. Only cloud Chrome visible.",
+      "checked_at": "2026-12-28T08:39:00Z"
     },
     {
       "name": "Procurement and paid work",
       "status": "partial",
-      "note": "Public notices checked. Portal specification and separate freelance pack unavailable.",
-      "checked_at": "2026-12-27T08:39:28Z"
+      "note": "Directory and terms read. Some tender documents unavailable. No confirmed commission.",
+      "checked_at": "2026-12-28T08:38:00Z"
     },
     {
-      "name": "Competitor activity",
+      "name": "Competitor evidence",
       "status": "partial",
-      "note": "Public prices and results checked. Social authorship unverified.",
-      "checked_at": "2026-12-27T08:39:28Z"
+      "note": "Prices and results reviewed. Dynamic blog and social authorship unverified.",
+      "checked_at": "2026-12-28T08:37:00Z"
     }
   ],
   "sources": [
     {
-      "id": "gov",
-      "title": "Norfolk high growth support",
-      "url": "https://www.gov.uk/business-finance-support/high-growth-and-scaling-business-support-norfolk",
-      "published_date": "2026-12-15",
-      "checked_at": "2026-12-27T08:32:28Z"
-    },
-    {
-      "id": "hub",
-      "title": "Growth Hub Norfolk entry checklist",
-      "url": "https://www.newangliagrowthhub.co.uk/scale-up/grow-your-business-at-a-fast-rate/",
+      "id": "form",
+      "title": "Hiscox UK marketing proposal form 23056, June 2025, section 3.9",
+      "url": "https://www.hiscox.co.uk/sites/default/files/documents/2025-06/23056%20PF-PROF-UK-MCD-PI.pdf",
       "published_date": null,
-      "checked_at": "2026-12-27T08:33:09Z"
+      "checked_at": "2026-12-28T08:37:15Z"
     },
     {
-      "id": "open",
-      "title": "Growth Hub opening dates",
-      "url": "https://www.newangliagrowthhub.co.uk/",
+      "id": "index",
+      "title": "Hiscox broker forms, Media marketing",
+      "url": "https://www.hiscox.co.uk/broker/proposal-forms",
       "published_date": null,
-      "checked_at": "2026-12-27T08:33:09Z"
+      "checked_at": "2026-12-28T08:36:59Z"
     },
     {
-      "id": "digital",
-      "title": "Go Digital capacity update",
-      "url": "https://www.newangliagrowthhub.co.uk/go-digital/",
-      "published_date": "2026-12-01",
-      "checked_at": "2026-12-27T08:35:34Z"
+      "id": "gall",
+      "title": "Gallagher professional indemnity market update",
+      "url": "https://specialty.ajg.com/financial-services/pi-market-update-2026",
+      "published_date": "2026-12-07",
+      "checked_at": "2026-12-28T08:36:31Z"
     },
     {
-      "id": "guide",
-      "title": "Go Digital grant guide",
-      "url": "https://www.newangliagrowthhub.co.uk/wp-content/uploads/2026/06/Go-Digital-Grant-Guide-June-2026.html",
+      "id": "zur",
+      "title": "Zurich on AI in professional services",
+      "url": "https://www.zurich.co.uk/broker/articles/ai-and-professional-services",
+      "published_date": "2026-12-07",
+      "checked_at": "2026-12-28T08:36:31Z"
+    },
+    {
+      "id": "ipa",
+      "title": "IPA agency guidance and templates",
+      "url": "https://ipa.co.uk/membership/member-services/advice-support/legal/ai",
+      "published_date": "2026-11-17",
+      "checked_at": "2026-12-28T08:37:59Z"
+    },
+    {
+      "id": "poll",
+      "title": "Pollard Media, Norwich AI consultancy",
+      "url": "https://www.pollard-media.co.uk/ai-consultancy",
       "published_date": null,
-      "checked_at": "2026-12-27T08:36:01Z"
-    },
-    {
-      "id": "music",
-      "title": "Norfolk and Suffolk Music Hub framework",
-      "url": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=DEC689393&catID=",
-      "published_date": "2026-12-17",
-      "checked_at": "2026-12-27T08:32:28Z"
-    },
-    {
-      "id": "june",
-      "title": "Earlier Norfolk award notice",
-      "url": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=JUN624080&catID=",
-      "published_date": "2026-06-05",
-      "checked_at": "2026-12-27T08:35:47Z"
-    },
-    {
-      "id": "dec",
-      "title": "Earlier Norfolk contract details",
-      "url": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=DEC688846&catID=",
-      "published_date": "2026-12-16",
-      "checked_at": "2026-12-27T08:35:47Z"
-    },
-    {
-      "id": "eval",
-      "title": "Home Office evaluation of M365 Copilot",
-      "url": "https://www.gov.uk/government/publications/m365-copilot-evaluation-report/m365-copilot-evaluation-report",
-      "published_date": "2026-12-15",
-      "checked_at": "2026-12-27T08:35:19Z"
-    },
-    {
-      "id": "training",
-      "title": "Norwich workshop on 21 January 2027",
-      "url": "https://norfolkchamber.co.uk/member-events/start-2027-as-an-ai-power-user/",
-      "published_date": null,
-      "checked_at": "2026-12-27T08:35:34Z"
+      "checked_at": "2026-12-28T08:37:15Z"
     },
     {
       "id": "nb",
-      "title": "Nielsen & Brown prices",
+      "title": "Nielsen & Brown published prices",
       "url": "https://nielsenandbrown.com/pricing",
       "published_date": null,
-      "checked_at": "2026-12-27T08:32:12Z"
+      "checked_at": "2026-12-28T08:36:00Z"
+    },
+    {
+      "id": "portal",
+      "title": "Norfolk County Council supplier directory",
+      "url": "https://godigital.webapp.norfolk.gov.uk/",
+      "published_date": null,
+      "checked_at": "2026-12-28T08:36:48Z"
+    },
+    {
+      "id": "reg",
+      "title": "Norfolk supplier registration requirements",
+      "url": "https://godigital.webapp.norfolk.gov.uk/Home/Register",
+      "published_date": null,
+      "checked_at": "2026-12-28T08:36:59Z"
+    },
+    {
+      "id": "fund",
+      "title": "Growth Hub Go Digital capacity update",
+      "url": "https://www.newangliagrowthhub.co.uk/go-digital/",
+      "published_date": "2026-12-01",
+      "checked_at": "2026-12-28T08:37:52Z"
+    },
+    {
+      "id": "hub",
+      "title": "High Growth service, Norfolk",
+      "url": "https://www.newangliagrowthhub.co.uk/scale-up/grow-your-business-at-a-fast-rate/",
+      "published_date": null,
+      "checked_at": "2026-12-28T08:36:32Z"
+    },
+    {
+      "id": "open",
+      "title": "Growth Hub opening notice",
+      "url": "https://www.newangliagrowthhub.co.uk/",
+      "published_date": null,
+      "checked_at": "2026-12-28T08:37:59Z"
+    },
+    {
+      "id": "gov",
+      "title": "UK SME technology partnership",
+      "url": "https://www.gov.uk/government/news/up-to-95-discounts-offered-through-partnership-to-help-small-businesses-save-time-and-money-by-adopting-ai",
+      "published_date": "2026-12-01",
+      "checked_at": "2026-12-28T08:36:00Z"
+    },
+    {
+      "id": "dir",
+      "title": "UK government digital support directory",
+      "url": "https://www.business.gov.uk/campaign/digital",
+      "published_date": "2026-12-03",
+      "checked_at": "2026-12-28T08:36:00Z"
+    },
+    {
+      "id": "ms",
+      "title": "Copilot Coach by Founderz",
+      "url": "https://founderz.com/copilot-coach/",
+      "published_date": null,
+      "checked_at": "2026-12-28T08:36:59Z"
+    },
+    {
+      "id": "dell",
+      "title": "Dell AI Made Easy UK",
+      "url": "https://www.dell.com/en-gb/learn/services/lp/artificial-intelligence-services/ai-made-easy",
+      "published_date": null,
+      "checked_at": "2026-12-28T08:36:59Z"
+    },
+    {
+      "id": "study",
+      "title": "Home Office Copilot evaluation, section 3.2.6",
+      "url": "https://www.gov.uk/government/publications/m365-copilot-evaluation-report/m365-copilot-evaluation-report",
+      "published_date": "2026-12-15",
+      "checked_at": "2026-12-28T08:38:08Z"
+    },
+    {
+      "id": "trade",
+      "title": "Insurance Business UK",
+      "url": "https://www.insurancebusinessmag.com/uk/news/professional-liability/uk-pi-market-softens-but-ai-liability-and-transfer-slab-exposure-are-already-at-renewal-600271.aspx",
+      "published_date": "2026-12-08",
+      "checked_at": "2026-12-28T08:36:00Z"
     }
   ]
 }
