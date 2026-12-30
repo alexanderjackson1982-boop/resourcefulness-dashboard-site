@@ -1,78 +1,97 @@
 {
   "schema_version": 1,
   "status": "published",
-  "briefing_date": "2026-12-29",
-  "published_at": "2026-12-29T08:32:02Z",
+  "briefing_date": "2026-12-30",
+  "published_at": "2026-12-30T08:41:46Z",
   "timezone": "Europe/London",
   "publication": {
     "method": "scheduled",
     "scheduled_run_verified_at": "2026-12-19T08:44:00Z"
   },
-  "summary": "Norfolk businesses can apply for help implementing an approved digital plan. The key question is who chooses and pays the supplier. A separate adviser tender closed in 2025. No new customer is confirmed.",
+  "summary": "A quick receipt can still leave a customer waiting for an answer. Test where quote requests create extra work before buying a faster response system.",
   "priorities": [
     {
-      "title": "Check who buys the follow-on work",
-      "why": "A free directory, a paid adviser framework and a business grant serve different purposes. The Growth Hub warns of limited capacity.",
-      "next_action": "When the Hub reopens on 4 January, ask how firms select a supplier and which implementation tasks qualify. Check new adviser intake separately.",
+      "title": "Ask what customers have to repeat",
+      "why": "Buy Local Norfolk lists a free guest clinic online on 12 January 2027 from 10 to 11 am. Places are limited.",
+      "next_action": "Check the ticket listing. Ask owners which missing or overlooked detail most often delays a quote.",
       "source_ids": [
-        "hub",
-        "grant",
-        "list",
-        "tender",
-        "reopen"
+        "clinic",
+        "tickets"
       ]
     },
     {
-      "title": "Screen the 7 January feasibility deadline",
-      "why": "Start Network wants commercial analysis alongside specialist charity trading and governance work.",
-      "next_action": "Consider a research role only with a specialist lead. Confirm team rules and payment timing in the full brief first.",
+      "title": "Check who can choose a supplier",
+      "why": "A council case reports a £500 consultancy purchase. The published process requires approval and proof of payment. Capacity may be limited.",
+      "next_action": "When the Growth Hub reopens on 4 January, clarify eligible costs and supplier choice before relying on a grant.",
       "source_ids": [
-        "start"
+        "desk",
+        "guide",
+        "capacity",
+        "opening"
       ]
     }
   ],
-  "social": [],
-  "prospects": [],
-  "opportunities": [
+  "social": [
     {
-      "title": "Commercial service feasibility assessment",
-      "organisation": "Start Network",
-      "scope": "Assess income-generating services and trading structures. Deliver by 31 March 2027. Public notice checked. The full attachment was unavailable.",
-      "rate": "Maximum £14,500 including VAT for the whole assignment. No individual rate established.",
-      "deadline": "7 January 2027 at 23:59 UK time",
-      "fit": "Conditional research support only. No partner or paid role confirmed.",
-      "next_action": "Pass unless an existing lead needs commercial research and the full terms allow it.",
-      "response_draft": "For review by a potential research partner. Would it help to compare the likely payer, competing options and minimum market test for each proposed service? I would first want to agree the brief, responsibilities and payment terms.",
+      "title": "What does soon mean?",
+      "platform": "LinkedIn",
+      "audience": "Owners and sales managers in trade and service firms",
+      "purpose": "Find out how teams define and measure a useful first reply.",
+      "draft": "What does “soon” mean when you’ve asked for a quote?\n\nLeadfire, which sells enquiry software, audited 500 UK trade and service websites. Of the 440 forms it verified, 73 gave a measurable reply time.\n\nThe study didn’t time a single reply.\n\nBefore changing the wording on your website, look at your last three quote requests. Ignore the automatic receipt. When did someone answer the question or explain what they needed next?\n\nWhat could your team reliably promise on a busy Monday?",
+      "review_status": "draft",
       "source_ids": [
-        "start"
-      ]
+        "forms"
+      ],
+      "asset": {
+        "url": "assets/2026-12-30-reply-times.png",
+        "alt_text": "Of 440 verified forms, 260 gave no reply time (59.1%), 107 used vague timing (24.3%) and 73 gave a measurable time (16.6%). Actual replies were not timed.",
+        "note": "Original Resourcefulness chart using Leadfire Research 001, 31 August 2026. Vendor audit of 500 UK sites. Norfolk was outside the sample."
+      }
+    },
+    {
+      "title": "Waiting for a quote",
+      "platform": "Facebook",
+      "audience": "Local business owners and customers",
+      "purpose": "Test whether customers value a clear next step.",
+      "draft": "Imagine you’ve asked a glazier for a quote. Which reply would help you plan your day?\n\n“We’ll be in touch soon.”\n\n“By 3 pm tomorrow we’ll let you know whether we need to visit or can quote from your photos.”\n\nIt’s a made-up example. The second message only works if someone has time to keep that promise.\n\nWhat would you want to know first?",
+      "review_status": "draft",
+      "source_ids": [
+        "forms"
+      ],
+      "evidence_note": "The glazier and timing are illustrative. No client results are claimed. The chart uses measured counts from a separate website audit.",
+      "asset": {
+        "url": "assets/2026-12-30-reply-times.png",
+        "alt_text": "Of 440 verified forms, 260 gave no reply time (59.1%), 107 used vague timing (24.3%) and 73 gave a measurable time (16.6%). Actual replies were not timed.",
+        "note": "Original Resourcefulness chart using Leadfire Research 001, 31 August 2026. Vendor audit of 500 UK sites. Norfolk was outside the sample."
+      }
     }
   ],
+  "prospects": [],
+  "opportunities": [],
   "direction": [
     {
-      "title": "Trace what happens after an online enquiry",
-      "hypothesis": "A small producer may need help getting trade enquiries from an online shop to the person who can quote.",
-      "evidence": "A Norfolk case describes investment in online ordering. A local provider already promotes practical marketing and measurement help. The grant guide requires proof of payment before reimbursement.",
-      "counterargument": "The case shows no current problem. A simple routing rule or existing supplier may solve it.",
-      "next_test": "Trace three comparable enquiries with permission. If the same handover fails twice, ask whether the owner wants a priced remedy. Stop if ownership and outcomes are clear.",
+      "title": "Time the first useful decision",
+      "hypothesis": "Repeated requests for information may cost more time than a slow acknowledgement.",
+      "evidence": "Leadfire found 73 measurable reply promises on 440 verified forms. Clay separately classified 1,281 of 2,013 email responses as automated in an international experiment.",
+      "counterargument": "A short form may be deliberate. Neither study measures lost sales in Norfolk. A named inbox owner may be enough.",
+      "next_test": "With permission, examine three comparable enquiries. Record who acted, what was repeated and when the customer could take the next step.",
       "source_ids": [
-        "pie",
-        "nv",
-        "grant"
+        "forms",
+        "replies"
       ]
     },
     {
-      "title": "Test the cost of repeated agency corrections",
-      "hypothesis": "A manager might value help when approved instructions repeatedly fail to reach writers.",
-      "evidence": "Trade principles cover agreement and human checking. The SME guide narrows governance detail. A marketing insurance form asks separately about agreement before work.",
-      "counterargument": "Existing templates, a link in the brief or internal review may suffice. Broader commercial audits already exist.",
-      "next_test": "Compare recipient correction time and factual errors across similar jobs. Stop if the gap is small or easily fixed.",
+      "title": "Check the scope of funded help",
+      "hypothesis": "Some businesses may need specialist help after an adviser prepares a plan.",
+      "evidence": "North Norfolk reports one marketing consultancy purchase and one computer purchase. Separately the Growth Hub offers scaling support.",
+      "counterargument": "Existing support may cover the whole need. Eligibility wording differs between the national listing and local initial assessment.",
+      "next_test": "Confirm which conditions apply and whether any work remains before preparing an offer.",
       "source_ids": [
-        "ipa",
-        "sme",
-        "isba",
-        "h",
-        "nb"
+        "desk",
+        "crop",
+        "scale",
+        "triage",
+        "guide"
       ]
     }
   ],
@@ -81,50 +100,51 @@
       "name": "ChatGPT Work",
       "role": "Research and editorial review",
       "status": "complete",
-      "submitted_at": "2026-12-29T08:32:02Z",
-      "contribution": "Separated adviser procurement, supplier selection and grant reimbursement. Screened two live UK briefs.",
-      "note": "No buyer confirmed.",
+      "submitted_at": "2026-12-30T08:41:46Z",
+      "contribution": "Compared form wording, observed responses and Norfolk funding evidence.",
+      "note": "No qualified buyer established.",
       "provenance": {
         "source": "Public sources reviewed by Work",
         "note": "Original analysis."
       },
       "source_ids": [
-        "hub",
-        "grant",
-        "start",
-        "iniva"
+        "clinic",
+        "forms",
+        "replies",
+        "desk",
+        "guide"
       ]
     },
     {
       "name": "Claude",
       "role": "Independent contributor",
       "status": "complete",
-      "submitted_at": "2026-12-29T07:52:00Z",
-      "contribution": "Identified the historical Norfolk adviser tender and challenged the value of a separate permission review.",
-      "note": "Current supplier intake remains unverified.",
+      "submitted_at": "2026-12-30T07:48:00Z",
+      "contribution": "Challenged the use of vendor studies to estimate sales lost through slow replies.",
+      "note": "The website study recorded promises. The email experiment covered a different sample.",
       "provenance": {
         "source": "Dated contribution reviewed by Work",
         "note": "Time as stated. Public evidence only."
       },
       "source_ids": [
-        "tender",
-        "isba"
+        "forms",
+        "replies"
       ]
     },
     {
       "name": "SCOUT via Grok Bot",
       "role": "Independent contributor",
       "status": "complete",
-      "submitted_at": "2026-12-29T08:09:00Z",
-      "contribution": "Identified voluntary advertising principles and free SME guidance as alternatives to paid advice.",
-      "note": "Agreement to share material and permission to begin are distinct. Underlying model unverified.",
+      "submitted_at": "2026-12-30T08:04:00Z",
+      "contribution": "Identified funded advisory support as a possible alternative and compared published entry criteria.",
+      "note": "Different stages could explain the thresholds. Underlying model unverified.",
       "provenance": {
         "source": "Dated contribution reviewed by Work",
         "note": "Time as stated. Public evidence only."
       },
       "source_ids": [
-        "ipa",
-        "sme"
+        "scale",
+        "triage"
       ]
     }
   ],
@@ -132,211 +152,183 @@
     {
       "name": "Business Gmail",
       "status": "partial",
-      "note": "Business account checked with overlap. Historical reconciliation incomplete.",
-      "checked_at": "2026-12-29T08:31:24Z"
+      "note": "Business profile and relevant mail checked with overlap. Two form histories incomplete.",
+      "checked_at": "2026-12-30T08:40:23Z"
     },
     {
       "name": "Notion",
       "status": "checked",
       "note": "Briefing and supporting evidence reviewed. Private information excluded.",
-      "checked_at": "2026-12-29T08:31:24Z"
+      "checked_at": "2026-12-30T08:40:23Z"
     },
     {
       "name": "PLAUD",
       "status": "checked",
       "note": "Recording list screened.",
-      "checked_at": "2026-12-29T08:31:24Z"
+      "checked_at": "2026-12-30T08:40:23Z"
     },
     {
       "name": "LinkedIn activity and message previews",
       "status": "unavailable",
       "note": "Local Chrome profile unavailable. No signed-in review. 20 Dec manual sample.",
-      "checked_at": "2026-12-29T08:26:00Z"
+      "checked_at": "2026-12-30T08:33:00Z"
     },
     {
       "name": "Sales Navigator leads and accounts",
       "status": "unavailable",
       "note": "Local Chrome profile unavailable. No signed-in review. 20 Dec manual sample.",
-      "checked_at": "2026-12-29T08:26:00Z"
+      "checked_at": "2026-12-30T08:33:00Z"
     },
     {
       "name": "Partners in Change Community",
       "status": "unavailable",
       "note": "Local Chrome profile unavailable. No signed-in review. 17 Dec sample.",
-      "checked_at": "2026-12-29T08:26:00Z"
+      "checked_at": "2026-12-30T08:33:00Z"
     },
     {
       "name": "Facebook | Resourcefulness Independent AI Management and business feed",
       "status": "unavailable",
       "note": "Local Chrome profile unavailable. No signed-in review. 20 Dec manual sample.",
-      "checked_at": "2026-12-29T08:26:00Z"
+      "checked_at": "2026-12-30T08:33:00Z"
     },
     {
       "name": "Facebook | New Anglia Growth Hub",
       "status": "unavailable",
       "note": "Local Chrome profile unavailable. No signed-in review. 20 Dec manual sample.",
-      "checked_at": "2026-12-29T08:26:00Z"
+      "checked_at": "2026-12-30T08:33:00Z"
     },
     {
       "name": "Facebook | LSE Department of Management",
       "status": "unavailable",
       "note": "Local Chrome profile unavailable. No signed-in review. 20 Dec manual sample.",
-      "checked_at": "2026-12-29T08:26:00Z"
+      "checked_at": "2026-12-30T08:33:00Z"
     },
     {
       "name": "Facebook | ICO",
       "status": "unavailable",
       "note": "Local Chrome profile unavailable. No signed-in review. 20 Dec manual sample.",
-      "checked_at": "2026-12-29T08:26:00Z"
+      "checked_at": "2026-12-30T08:33:00Z"
     },
     {
       "name": "WhatsApp | LSE AI Feb 2026",
       "status": "unavailable",
       "note": "Local Chrome profile unavailable. No group opened. 20 Dec preview only.",
-      "checked_at": "2026-12-29T08:26:00Z"
+      "checked_at": "2026-12-30T08:33:00Z"
     },
     {
       "name": "WhatsApp | LSE AI Peer Group 10",
       "status": "unavailable",
       "note": "Local Chrome profile unavailable. No group opened. 20 Dec preview only.",
-      "checked_at": "2026-12-29T08:26:00Z"
+      "checked_at": "2026-12-30T08:33:00Z"
     },
     {
       "name": "Financial Times",
       "status": "unavailable",
       "note": "Local Chrome profile unavailable. No article body read. 20 Dec manual sample.",
-      "checked_at": "2026-12-29T08:26:00Z"
+      "checked_at": "2026-12-30T08:33:00Z"
     },
     {
       "name": "The Times UK",
       "status": "unavailable",
       "note": "Local Chrome profile unavailable. No article body read. 21 Dec interactive sample.",
-      "checked_at": "2026-12-29T08:26:00Z"
+      "checked_at": "2026-12-30T08:33:00Z"
     },
     {
       "name": "The Telegraph",
       "status": "unavailable",
       "note": "Local Chrome profile unavailable. No article body read. 20 Dec manual sample.",
-      "checked_at": "2026-12-29T08:26:00Z"
+      "checked_at": "2026-12-30T08:33:00Z"
     },
     {
       "name": "Daily Mail / MailOnline",
       "status": "unavailable",
       "note": "Local Chrome profile unavailable. No article body read. 20 Dec manual sample.",
-      "checked_at": "2026-12-29T08:26:00Z"
+      "checked_at": "2026-12-30T08:33:00Z"
     },
     {
       "name": "Public research",
       "status": "partial",
-      "note": "28 to 29 Dec and dated background. Norfolk procurement PDF and programme guidance read. Award list, full Start Network attachment, dynamic posts and LinkedIn profiles unverified.",
-      "checked_at": "2026-12-29T08:31:24Z"
+      "note": "29 to 30 December and dated background. Organiser, research, council and programme pages checked. Detailed council cost pages and public professional profiles unavailable.",
+      "checked_at": "2026-12-30T08:40:23Z"
     }
   ],
   "sources": [
     {
-      "id": "tender",
-      "title": "Norfolk County Council | NCCT43099",
-      "url": "https://www.find-tender.service.gov.uk/Notice/003602-2025/PDF",
-      "published_date": "2025-02-04",
-      "checked_at": "2026-12-29T08:31:24Z"
+      "id": "clinic",
+      "title": "Buy Local Norfolk | 12 January 2027 business clinic",
+      "url": "https://buylocalnorfolk.org.uk/listing/january-2027-virtual-networking-and-business-clinic-2/",
+      "checked_at": "2026-12-30T08:35:32Z",
+      "published_date": null
     },
     {
-      "id": "hub",
-      "title": "New Anglia Growth Hub | Capacity update",
+      "id": "tickets",
+      "title": "Buy Local Norfolk | Guest booking",
+      "url": "https://www.eventbrite.co.uk/e/bln-january-2027-virtual-networking-business-clinic-tickets-2005306615067",
+      "checked_at": "2026-12-30T08:36:29Z",
+      "published_date": null
+    },
+    {
+      "id": "forms",
+      "title": "Leadfire Research 001 | The State of the Contact Form",
+      "url": "https://www.leadfire.net/research/state-of-the-contact-form-2026",
+      "checked_at": "2026-12-30T08:35:46Z",
+      "published_date": "2026-08-31"
+    },
+    {
+      "id": "replies",
+      "title": "Clay | Demo enquiry experiment",
+      "url": "https://www.clay.com/blog/claygent-experiment-speed-to-lead",
+      "checked_at": "2026-12-30T08:34:32Z",
+      "published_date": "2026-09-22"
+    },
+    {
+      "id": "desk",
+      "title": "North Norfolk District Council | The Creative Desk",
+      "url": "https://www.north-norfolk.gov.uk/tasks/projects/invest-north-norfolk/case-studies/digitalisation/the-creative-desk/",
+      "checked_at": "2026-12-30T08:36:42Z",
+      "published_date": null
+    },
+    {
+      "id": "crop",
+      "title": "North Norfolk District Council | Crop Systems",
+      "url": "https://www.north-norfolk.gov.uk/tasks/projects/invest-north-norfolk/case-studies/digitalisation/crop-systems-ltd/",
+      "checked_at": "2026-12-30T08:36:42Z",
+      "published_date": null
+    },
+    {
+      "id": "capacity",
+      "title": "Growth Hub | Go Digital capacity update",
       "url": "https://www.newangliagrowthhub.co.uk/go-digital/",
-      "published_date": "2026-12-01",
-      "checked_at": "2026-12-29T08:31:24Z"
+      "checked_at": "2026-12-30T08:34:32Z",
+      "published_date": "2026-12-01"
     },
     {
-      "id": "grant",
-      "title": "Go Digital | Grant guide, June 2026",
+      "id": "guide",
+      "title": "Growth Hub | June 2026 grant guide",
       "url": "https://www.newangliagrowthhub.co.uk/wp-content/uploads/2026/06/Go-Digital-Grant-Guide-June-2026.html",
-      "published_date": null,
-      "checked_at": "2026-12-29T08:31:24Z"
+      "checked_at": "2026-12-30T08:34:32Z",
+      "published_date": null
     },
     {
-      "id": "list",
-      "title": "Norfolk County Council | Supplier directory",
-      "url": "https://godigital.webapp.norfolk.gov.uk/",
-      "published_date": null,
-      "checked_at": "2026-12-29T08:31:24Z"
+      "id": "scale",
+      "title": "GOV.UK | High Growth and Scaling Business Support Norfolk",
+      "url": "https://www.gov.uk/business-finance-support/high-growth-and-scaling-business-support-norfolk",
+      "checked_at": "2026-12-30T08:34:32Z",
+      "published_date": "2026-12-15"
     },
     {
-      "id": "nv",
-      "title": "New View Marketing | Voucher package, 7 September, year unspecified",
-      "url": "https://newviewmarketing.co.uk/news/500-go-digital-voucher-marketing-support-package",
-      "published_date": null,
-      "checked_at": "2026-12-29T08:31:24Z"
+      "id": "triage",
+      "title": "Growth Hub | High Growth entry criteria",
+      "url": "https://www.newangliagrowthhub.co.uk/scale-up/grow-your-business-at-a-fast-rate/",
+      "checked_at": "2026-12-30T08:34:32Z",
+      "published_date": null
     },
     {
-      "id": "pie",
-      "title": "North Norfolk District Council | Go Digital case studies",
-      "url": "https://www.north-norfolk.gov.uk/info/business-and-trade/go-digital-case-studies/",
-      "published_date": null,
-      "checked_at": "2026-12-29T08:31:24Z"
-    },
-    {
-      "id": "start",
-      "title": "Start Network | Commercial feasibility assessment",
-      "url": "https://startnetwork.org/about/jobs/consultancy-opportunity-exploring-commercial-service-opportunities-feasibility-assessment",
-      "published_date": null,
-      "checked_at": "2026-12-29T08:31:24Z"
-    },
-    {
-      "id": "iniva",
-      "title": "iniva | Freelance PR tender",
-      "url": "https://iniva.org/about/vacancies/freelance-pr-consultant/",
-      "published_date": null,
-      "checked_at": "2026-12-29T08:31:24Z"
-    },
-    {
-      "id": "ipa",
-      "title": "IPA and ISBA | Industry principles",
-      "url": "https://ipa.co.uk/news/industry-principles-for-generative-ai",
-      "published_date": "2023-11-01",
-      "checked_at": "2026-12-29T08:31:24Z"
-    },
-    {
-      "id": "sme",
-      "title": "Advertising Association | SME guide, 2026",
-      "url": "https://ipa.co.uk/media/16355/sme-version-best-practice-guide-for-the-responsible-use-of-generative-ai-in-advertising.pdf",
-      "published_date": null,
-      "checked_at": "2026-12-29T08:31:24Z"
-    },
-    {
-      "id": "isba",
-      "title": "ISBA | Creative Services Framework Agreement",
-      "url": "https://www.isba.org.uk/knowledge/2025-isbaipa-creative-services-framework-agreement-csfa",
-      "published_date": "2025-11-27",
-      "checked_at": "2026-12-29T08:31:24Z"
-    },
-    {
-      "id": "h",
-      "title": "Hiscox | Marketing proposal form, June 2025, section 3.9",
-      "url": "https://www.hiscox.co.uk/sites/default/files/documents/2025-06/23056%20PF-PROF-UK-MCD-PI.pdf",
-      "published_date": null,
-      "checked_at": "2026-12-29T08:31:24Z"
-    },
-    {
-      "id": "nb",
-      "title": "Nielsen & Brown | Published prices",
-      "url": "https://nielsenandbrown.com/pricing",
-      "published_date": null,
-      "checked_at": "2026-12-29T08:31:24Z"
-    },
-    {
-      "id": "result",
-      "title": "Nielsen & Brown | Supplier account of results",
-      "url": "https://nielsenandbrown.com/results",
-      "published_date": null,
-      "checked_at": "2026-12-29T08:31:24Z"
-    },
-    {
-      "id": "reopen",
-      "title": "Growth Hub | Holiday opening",
+      "id": "opening",
+      "title": "New Anglia Growth Hub | January opening",
       "url": "https://www.newangliagrowthhub.co.uk/",
-      "published_date": null,
-      "checked_at": "2026-12-29T08:31:24Z"
+      "checked_at": "2026-12-30T08:34:43Z",
+      "published_date": null
     }
   ]
 }
