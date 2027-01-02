@@ -1,114 +1,72 @@
 {
   "schema_version": 1,
   "status": "published",
-  "briefing_date": "2027-01-01",
-  "published_at": "2027-01-01T08:45:56Z",
+  "briefing_date": "2027-01-02",
+  "published_at": "2027-01-02T08:37:16Z",
   "timezone": "Europe/London",
   "publication": {
     "method": "scheduled",
     "scheduled_run_verified_at": "2026-12-19T08:44:00Z"
   },
-  "summary": "Should a trader take an extra day at no extra rent? A Norwich event offers a timely way to show how a single assumption can change a commercial recommendation.",
+  "summary": "A report needed 8 hours 45 minutes more revision time yet took 27 hours 15 minutes less overall. For the next piece of client work, measure the full job through approval.",
   "priorities": [
     {
-      "title": "Check the sales that would happen anyway",
-      "why": "The Norwich event ends on 3 January. Its trader page separates the original weekly charge from an optional extension for booked retailers.",
-      "next_action": "Use the illustrative shift calculation to test a recommendation before a debrief. Recalculate separately for a full season.",
+      "title": "Check who gained time and who lost it",
+      "why": "In one UK comparison, counting revisions alone would have reversed the conclusion on speed.",
+      "next_action": "Take two similar reports. Record time spent writing, reviewing and answering questions. Check the final versions against the same quality standard.",
       "source_ids": [
-        "show",
-        "terms"
-      ]
-    },
-    {
-      "title": "Test one agency question",
-      "why": "An exhibitor survey can capture intentions quickly. Establishing whether takings are additional takes more evidence.",
-      "next_action": "Ask whether a research director would commission a short review of one conclusion. No purchase intent established.",
-      "source_ids": [
-        "guide",
-        "index",
-        "norwich"
+        "review",
+        "writing"
       ]
     }
   ],
   "social": [
     {
+      "title": "Who spent the time?",
       "platform": "LinkedIn",
-      "title": "Which sales would you lose?",
-      "draft": "An extra trading day comes with no extra stall rent. Would you take it?\n\nA made-up example. Staff and travel cost £150. Each extra sale leaves £10 after stock and selling costs. Twenty sales appear to leave £50.\n\nThen you discover five customers would have ordered online anyway, at the same margin. Now you’re breaking even.\n\nBefore accepting a recommendation to stay open, I’d ask which sales we’d lose if we closed. What would you look at first?",
-      "audience": "Agency leads and commercial managers",
-      "purpose": "Show how one assumption changes a decision.",
+      "draft": "The draft took less time. The revisions took longer. Would you keep the AI?\n\nIn one UK government comparison, the AI-assisted report needed 27 hours of revisions. The human-only report needed 18 hours 15 minutes.\n\nStop there and you would pick the wrong report for speed. Including revisions, the AI-assisted review took 27 hours 15 minutes less overall.\n\nFor your next proposal, time the writer, the approver and whoever has to fix the answer. Then ask whether anything important slipped through. What would change your decision?\n\nGOV.UK, 23 April 2025, Table 4. https://www.gov.uk/government/publications/ai-assisted-vs-human-only-evidence-review/ai-assisted-vs-human-only-evidence-review-results-from-a-comparative-study",
+      "audience": "Agency directors and commercial managers",
+      "purpose": "Prompt teams to measure time through approval.",
       "review_status": "draft",
       "source_ids": [
-        "terms"
-      ],
-      "asset": {
-        "url": "assets/extra-shift-2027-01-01.png",
-        "alt_text": "Illustrative shift with no extra rent, £150 staffing and travel, and £10 contribution per additional sale. Ten extra sales leave a £50 shortfall, 15 break even and 20 leave £50.",
-        "note": "Original illustration. The amounts are invented for the example."
-      },
-      "evidence_note": "Hypothetical figures only. No client results. The public terms prompted the question."
+        "review"
+      ]
     },
     {
+      "title": "How long did the quote take?",
       "platform": "Facebook",
-      "title": "Would you work an extra day?",
-      "draft": "Would you work an extra day on a market stall if the pitch was free?\n\nImagine it costs £150 to staff it and get there. You keep £10 per sale after stock and fees. That’s 15 extra sales just to cover the day.\n\nIf a regular buys at the stall instead of ordering online for the same return, would you count that sale twice? I’d count it once across the business.\n\nIllustration only. What cost is easiest to forget?",
-      "audience": "Local owners and market traders",
-      "purpose": "Invite practical examples of overlooked costs.",
+      "draft": "Would you keep a tool if it gave you nearly nine extra hours of corrections?\n\nIn one UK study, the team still finished more than 27 hours ahead overall. Both figures are true.\n\nTry it on your next quote. Count the time spent writing it, checking it and answering the customer’s questions. Where did the work go?\n\nGOV.UK, 23 April 2025, Table 4. https://www.gov.uk/government/publications/ai-assisted-vs-human-only-evidence-review/ai-assisted-vs-human-only-evidence-review-results-from-a-comparative-study",
+      "audience": "Small business owners who prepare quotes",
+      "purpose": "Invite examples of work that moves from one person to another.",
       "review_status": "draft",
       "source_ids": [
-        "terms"
-      ],
-      "asset": {
-        "url": "assets/extra-shift-2027-01-01.png",
-        "alt_text": "Illustrative shift with no extra rent, £150 staffing and travel, and £10 contribution per additional sale. Ten extra sales leave a £50 shortfall, 15 break even and 20 leave £50.",
-        "note": "Original illustration. The amounts are invented for the example."
-      },
-      "evidence_note": "Hypothetical figures only. No client results. The public terms prompted the question."
-    }
-  ],
-  "prospects": [
-    {
-      "name": "Zing Insights",
-      "location": "Norwich, Norfolk",
-      "signal": "Its 22 September 2026 event research guide recommends an exhibitor survey three to five days after closure. Director Lisa Holt has also described using AI in early research tasks.",
-      "fit": "Test interest in reviewing a single commercial conclusion when time is short. No connection to the Norwich event is implied.",
-      "qualification": "candidate",
-      "next_action": "Review the opening. A public method is no evidence of a live requirement or budget.",
-      "outreach_draft": "Hi Lisa, your event research guide recommends asking exhibitors while the show is still fresh. One question I’d add for a trader is how many sales they’d have made anyway. I’ve put together a short fictional example showing when that changes the decision to stay open. Do you ever use paid freelance help to check commercial conclusions between the first results and a client debrief?",
-      "source_ids": [
-        "guide",
-        "index",
-        "role",
-        "holt",
-        "norwich"
+        "review"
       ]
     }
   ],
+  "prospects": [],
   "opportunities": [],
   "direction": [
     {
-      "title": "Put the decision on one page",
-      "hypothesis": "An agency might pay for a short challenge to one recommendation before a client meeting.",
-      "evidence": "Researchcraft describes using external specialists. Its July announcement and Sonder’s current team page support treating this as one route. Norfolk libraries offer free access to research databases.",
-      "counterargument": "The agency may already have the skills. Briefing an outsider might take longer than reviewing the work internally.",
-      "next_test": "Show the fictional shift example once. Continue only if a decision owner identifies a real brief and asks for paid scope.",
+      "title": "When a proposal promises more than the estimate covers",
+      "hypothesis": "A director may value an independent check when an important promise changes just before signature.",
+      "evidence": "Two East Anglian providers already set limits on revisions or charge for changes. Their terms show a practical way to manage the risk.",
+      "counterargument": "The team may only need a clearer template. Published terms say nothing about demand for outside help.",
+      "next_test": "Compare one draft with its estimate. If the usual approval step catches every material difference, keep it.",
       "source_ids": [
-        "agency",
-        "research",
-        "people",
-        "bipc"
+        "terms",
+        "scope"
       ]
     },
     {
-      "title": "Measure time to approval",
-      "hypothesis": "A real work sample can help a manager judge whether using AI improves the final decision.",
-      "evidence": "One comparison found that extra editing and a 23% time saving coexisted. The Redbox trial found a mixed checking burden.",
-      "counterargument": "The first study is one case. Redbox relied on self-reports. Existing workshops already teach critical review.",
-      "next_test": "Count time for the writer and everyone who checks or corrects the work. Test a fresh example for material errors.",
+      "title": "Choose the commercial measure first",
+      "hypothesis": "An advert can earn attention and still leave the sales team with more work.",
+      "evidence": "A study of advertising images found no detectable average click disadvantage for AI images.",
+      "counterargument": "Clicks alone cannot establish trust or profitable orders. A faster process may also improve quality.",
+      "next_test": "Compare accepted orders, correction time and cancellations across similar campaigns.",
       "source_ids": [
-        "review",
-        "dbt",
-        "lab"
+        "ad",
+        "writing"
       ]
     }
   ],
@@ -117,51 +75,48 @@
       "name": "ChatGPT Work",
       "role": "Research and editorial review",
       "status": "complete",
-      "submitted_at": "2027-01-01T08:45:44Z",
-      "contribution": "Checked the trader terms, built the illustrative calculation and compared alternative explanations.",
-      "note": "Original drafts await review.",
+      "submitted_at": "2027-01-02T08:37:16Z",
+      "contribution": "Checked the underlying time records and compared revision hours with the full cost in time. Prepared two drafts for review.",
+      "note": "The study is one comparison. The commercial tests are hypotheses.",
       "provenance": {
-        "source": "Public pages and original analysis",
-        "note": "Illustrative figures only."
+        "source": "Editorial review, 2 January 2027",
+        "note": "Original analysis using the linked public evidence."
       },
       "source_ids": [
+        "review",
         "terms",
-        "show",
-        "guide"
+        "scope"
       ]
     },
     {
       "name": "Claude",
       "role": "Commercial challenge",
       "status": "complete",
-      "submitted_at": "2027-01-01T07:52:00Z",
-      "contribution": "Flagged variable platform fees, distinguished the grant allocation from the wider pilot and questioned the timing of local funding.",
-      "note": "The closed programme offered £6.4m within a £7.4m pilot. Broadland gives an intended reopening, with no confirmation of availability. Check individual credit terms.",
+      "submitted_at": "2027-01-02T07:48:00Z",
+      "contribution": "Flagged the difference between a specialist day rate and a broader marketing benchmark.",
+      "note": "The rate guide distinguishes £372 a day for a market research consultant from the £418 category figure. A day rate cannot price a specific outcome on its own.",
       "provenance": {
-        "source": "Dated contribution reviewed on 1 January",
-        "note": "Public evidence independently checked. Summary only."
+        "source": "Dated contribution reviewed on 2 January 2027",
+        "note": "Public benchmark checked independently. The original submission remains private."
       },
       "source_ids": [
-        "fees",
-        "credits",
-        "grant",
-        "guidegov",
-        "evaluation"
+        "rates"
       ]
     },
     {
       "name": "SCOUT via Grok Bot",
       "role": "Alternative explanations",
       "status": "complete",
-      "submitted_at": "2027-01-01T08:03:00Z",
-      "contribution": "Identified free business research resources in Norfolk as a competing option for basic data gathering.",
-      "note": "Commercial reuse rights and local take-up remain unverified.",
+      "submitted_at": "2027-01-02T08:05:00Z",
+      "contribution": "Identified an existing network of more than 400 research specialists and flagged annual renewal terms.",
+      "note": "The group advertises membership at £120 plus VAT. Membership does not guarantee paid enquiries.",
       "provenance": {
-        "source": "Dated contribution reviewed on 1 January",
-        "note": "Underlying model unverified."
+        "source": "Dated contribution reviewed on 2 January 2027",
+        "note": "Public membership terms checked independently. Underlying model unverified."
       },
       "source_ids": [
-        "bipc"
+        "icg",
+        "join"
       ]
     }
   ],
@@ -169,239 +124,162 @@
     {
       "name": "Business mailbox",
       "status": "partial",
-      "checked_at": "2027-01-01T08:39:32Z",
-      "note": "Business account and relevant correspondence reviewed. Coverage partial."
+      "checked_at": "2027-01-02T08:27:57Z",
+      "note": "Business inbox, sent items, drafts and selected threads checked. Some history remains unresolved."
     },
     {
       "name": "Planning records",
       "status": "checked",
-      "checked_at": "2027-01-01T08:44:53Z",
-      "note": "Dated inputs and previous reports checked. Private material excluded."
+      "checked_at": "2027-01-02T08:36:27Z",
+      "note": "Planning records and dated submissions reviewed."
     },
     {
       "name": "Recording catalogue",
       "status": "checked",
-      "checked_at": "2027-01-01T08:37:00Z",
-      "note": "Recording list checked for the overlapping review period."
+      "checked_at": "2027-01-02T08:26:42Z",
+      "note": "Catalogue screened by date. No recording content used."
     },
     {
       "name": "Professional network",
       "status": "unavailable",
-      "checked_at": "2027-01-01T08:36:41Z",
-      "note": "Local Chrome unavailable. No signed-in content or unread conversations accessed."
+      "checked_at": "2027-01-02T08:26:00Z",
+      "note": "Required signed-in browser unavailable. No activity or message previews read."
     },
     {
       "name": "Sales alerts",
       "status": "unavailable",
-      "checked_at": "2027-01-01T08:36:41Z",
-      "note": "Local Chrome unavailable. No signed-in content or unread conversations accessed."
+      "checked_at": "2027-01-02T08:26:00Z",
+      "note": "Required signed-in browser unavailable. No lead or account alerts read."
     },
     {
       "name": "Private professional community",
       "status": "unavailable",
-      "checked_at": "2027-01-01T08:36:41Z",
-      "note": "Local Chrome unavailable. No signed-in content or unread conversations accessed."
+      "checked_at": "2027-01-02T08:26:00Z",
+      "note": "Required signed-in browser unavailable. No community posts read."
     },
     {
       "name": "Business page and feed",
       "status": "unavailable",
-      "checked_at": "2027-01-01T08:36:41Z",
-      "note": "Local Chrome unavailable. No signed-in content or unread conversations accessed."
+      "checked_at": "2027-01-02T08:26:00Z",
+      "note": "Required signed-in browser unavailable. No feed or page read."
     },
     {
       "name": "Regional business page",
       "status": "unavailable",
-      "checked_at": "2027-01-01T08:36:41Z",
-      "note": "Local Chrome unavailable. No signed-in content or unread conversations accessed."
+      "checked_at": "2027-01-02T08:26:00Z",
+      "note": "Required signed-in browser unavailable. No page posts read."
     },
     {
       "name": "Management research page",
       "status": "unavailable",
-      "checked_at": "2027-01-01T08:36:41Z",
-      "note": "Local Chrome unavailable. No signed-in content or unread conversations accessed."
+      "checked_at": "2027-01-02T08:26:00Z",
+      "note": "Required signed-in browser unavailable. No page posts read."
     },
     {
       "name": "Regulator page",
       "status": "unavailable",
-      "checked_at": "2027-01-01T08:36:41Z",
-      "note": "Local Chrome unavailable. No signed-in content or unread conversations accessed."
+      "checked_at": "2027-01-02T08:26:00Z",
+      "note": "Required signed-in browser unavailable. No page posts read."
     },
     {
       "name": "Private study group 1",
       "status": "unavailable",
-      "checked_at": "2027-01-01T08:36:41Z",
-      "note": "Local Chrome unavailable. No signed-in content or unread conversations accessed."
+      "checked_at": "2027-01-02T08:26:00Z",
+      "note": "Required signed-in browser unavailable. No chat opened."
     },
     {
       "name": "Private study group 2",
       "status": "unavailable",
-      "checked_at": "2027-01-01T08:36:41Z",
-      "note": "Local Chrome unavailable. No signed-in content or unread conversations accessed."
+      "checked_at": "2027-01-02T08:26:00Z",
+      "note": "Required signed-in browser unavailable. No chat opened."
     },
     {
       "name": "Financial Times",
       "status": "unavailable",
-      "checked_at": "2027-01-01T08:36:41Z",
-      "note": "Local Chrome unavailable. No signed-in article body read."
+      "checked_at": "2027-01-02T08:26:00Z",
+      "note": "Required browser unavailable. No subscriber article body read."
     },
     {
       "name": "The Times UK",
       "status": "unavailable",
-      "checked_at": "2027-01-01T08:36:41Z",
-      "note": "Local Chrome unavailable. No signed-in article body read."
+      "checked_at": "2027-01-02T08:26:00Z",
+      "note": "Required browser unavailable. No subscriber article body read."
     },
     {
       "name": "The Telegraph",
       "status": "unavailable",
-      "checked_at": "2027-01-01T08:36:41Z",
-      "note": "Local Chrome unavailable. No signed-in article body read."
+      "checked_at": "2027-01-02T08:26:00Z",
+      "note": "Required browser unavailable. No subscriber article body read."
     },
     {
       "name": "Daily Mail / MailOnline",
       "status": "unavailable",
-      "checked_at": "2027-01-01T08:36:41Z",
-      "note": "Local Chrome unavailable. No signed-in article body read."
+      "checked_at": "2027-01-02T08:26:00Z",
+      "note": "Required browser unavailable. No subscriber article body read."
     },
     {
       "name": "Public research",
       "status": "partial",
-      "checked_at": "2027-01-01T08:41:59Z",
-      "note": "Public company, event, research and programme pages checked. Some profile pages and dynamic posts inaccessible."
+      "checked_at": "2027-01-02T08:37:04Z",
+      "note": "Public research, rates, business terms and listings checked. Some pages and personal profiles were unavailable."
     }
   ],
   "sources": [
     {
-      "id": "show",
-      "title": "Winter Wonderland Norwich | 2026 season ending 3 January 2027",
-      "url": "https://winterwonderlandnorwich.com/",
-      "published_date": null,
-      "checked_at": "2027-01-01T08:40:15Z"
+      "id": "review",
+      "title": "UK government comparison of two evidence reviews, Table 4",
+      "url": "https://www.gov.uk/government/publications/ai-assisted-vs-human-only-evidence-review/ai-assisted-vs-human-only-evidence-review-results-from-a-comparative-study",
+      "published_date": "2025-04-23",
+      "checked_at": "2027-01-02T08:32:27Z"
+    },
+    {
+      "id": "writing",
+      "title": "Noy and Zhang on professional writing tasks",
+      "url": "https://www.science.org/doi/10.1126/science.adh2586",
+      "published_date": "2023-07-13",
+      "checked_at": "2027-01-02T08:31:13Z"
     },
     {
       "id": "terms",
-      "title": "Winter Wonderland Norwich | Retail trader terms",
-      "url": "https://winterwonderlandnorwich.com/tradewithus/",
+      "title": "Norwich design terms and revision limits",
+      "url": "https://www.lilyarundell.co.uk/terms-and-conditions",
       "published_date": null,
-      "checked_at": "2027-01-01T08:40:32Z"
+      "checked_at": "2027-01-02T08:28:18Z"
     },
     {
-      "id": "guide",
-      "title": "Zing Insights | Event and exhibition research",
-      "url": "https://zinginsights.com/insights/event-and-exhibition-research-guide/",
-      "published_date": "2026-09-22",
-      "checked_at": "2027-01-01T08:39:13Z"
-    },
-    {
-      "id": "index",
-      "title": "Zing Insights | Visitor guide and dated link to the event guide",
-      "url": "https://zinginsights.com/insights/visitor-research-guide/",
-      "published_date": "2026-09-29",
-      "checked_at": "2027-01-01T08:39:32Z"
-    },
-    {
-      "id": "holt",
-      "title": "Zing Insights | Lisa Holt on changes in research",
-      "url": "https://zinginsights.com/fifteen-years-whats-changed-in-research-and-what-stubbornly-hasnt/",
+      "id": "scope",
+      "title": "Ipswich design terms and change requests",
+      "url": "https://whatassociates.co.uk/terms-and-conditions/",
       "published_date": null,
-      "checked_at": "2027-01-01T08:40:15Z"
+      "checked_at": "2027-01-02T08:28:18Z"
     },
     {
-      "id": "role",
-      "title": "Companies House | Zing Insights officers",
-      "url": "https://find-and-update.company-information.service.gov.uk/company/07655364/officers",
+      "id": "rates",
+      "title": "YunoJuno 2026 marketing and communications benchmarks",
+      "url": "https://www.yunojuno.com/freelancer-rates-report/marketing-communications-contractor-rates",
       "published_date": null,
-      "checked_at": "2027-01-01T08:40:15Z"
+      "checked_at": "2027-01-02T08:37:04Z"
     },
     {
-      "id": "norwich",
-      "title": "Zing Insights | Norwich and approaches",
-      "url": "https://zinginsights.com/contacts/",
+      "id": "icg",
+      "title": "Independent Consultants Group network",
+      "url": "https://theicg.co.uk/",
       "published_date": null,
-      "checked_at": "2027-01-01T08:37:47Z"
+      "checked_at": "2027-01-02T08:27:32Z"
     },
     {
-      "id": "research",
-      "title": "Researchcraft | Joining Sonder",
-      "url": "https://www.researchcraft.com/news_views/37/researchcraft_becomes_part_of_sonder",
-      "published_date": "2026-07-02",
-      "checked_at": "2027-01-01T08:38:54Z"
-    },
-    {
-      "id": "people",
-      "title": "Sonder | Research team",
-      "url": "https://www.sonder-mr.com/people/",
+      "id": "join",
+      "title": "ICG annual membership terms",
+      "url": "https://theicg.co.uk/join/",
       "published_date": null,
-      "checked_at": "2027-01-01T08:39:32Z"
+      "checked_at": "2027-01-02T08:27:32Z"
     },
     {
-      "id": "agency",
-      "title": "Researchcraft | Freelancers and consultants",
-      "url": "https://www.researchcraft.com/about/join_the_team.aspx",
-      "published_date": null,
-      "checked_at": "2027-01-01T08:37:47Z"
-    },
-    {
-      "id": "bipc",
-      "title": "Norfolk County Council | Library research facilities",
-      "url": "https://www.norfolk.gov.uk/article/40321/Resources-and-facilities",
-      "published_date": null,
-      "checked_at": "2027-01-01T08:37:24Z"
-    },
-    {
-      "id": "review",
-      "title": "Behavioural Insights Team | Comparison of evidence reviews",
-      "url": "https://www.gov.uk/government/publications/ai-assisted-vs-human-only-evidence-review/ai-assisted-vs-human-only-evidence-review-results-from-a-comparative-study",
-      "published_date": "2025-04-23",
-      "checked_at": "2027-01-01T08:38:39Z"
-    },
-    {
-      "id": "dbt",
-      "title": "Redbox trial evaluation",
-      "url": "https://www.gov.uk/government/publications/redboxdbt-trial-evaluation-report",
-      "published_date": "2026-09-28",
-      "checked_at": "2027-01-01T08:39:13Z"
-    },
-    {
-      "id": "lab",
-      "title": "Growth Performance | Critical thinking course",
-      "url": "https://www.growthperformance.co.uk/ai-leadership/courses/critical-thinking-in-the-age-of-ai",
-      "published_date": null,
-      "checked_at": "2027-01-01T08:37:47Z"
-    },
-    {
-      "id": "fees",
-      "title": "Upwork | Freelancer service fee",
-      "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
-      "published_date": null,
-      "checked_at": "2027-01-01T08:37:47Z"
-    },
-    {
-      "id": "credits",
-      "title": "Upwork | Proposal credits",
-      "url": "https://support.upwork.com/hc/en-us/articles/211062898-About-Connects-costs-uses-balances-and-expiration",
-      "published_date": null,
-      "checked_at": "2027-01-01T08:37:47Z"
-    },
-    {
-      "id": "grant",
-      "title": "Broadland District Council | Development Grant",
-      "url": "https://www.southnorfolkandbroadland.gov.uk/business/broadland-business-builder-programme/development-grant",
-      "published_date": null,
-      "checked_at": "2027-01-01T08:37:47Z"
-    },
-    {
-      "id": "guidegov",
-      "title": "DSIT | Closed AI Upskilling Fund application guide",
-      "url": "https://www.gov.uk/government/publications/flexible-ai-upskilling-fund/ai-upskilling-fund-application-guide",
-      "published_date": null,
-      "checked_at": "2027-01-01T08:37:47Z"
-    },
-    {
-      "id": "evaluation",
-      "title": "Flexible AI Upskilling Fund evaluation",
-      "url": "https://www.gov.uk/government/publications/evaluation-of-the-flexible-ai-upskilling-fund/evaluation-of-the-flexible-ai-upskilling-fund",
-      "published_date": "2026-01-28",
-      "checked_at": "2027-01-01T08:38:29Z"
+      "id": "ad",
+      "title": "Marketing Science study on AI images and clicks, abstract",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2025.0547",
+      "published_date": "2026-12-14",
+      "checked_at": "2027-01-02T08:37:04Z"
     }
   ]
 }
